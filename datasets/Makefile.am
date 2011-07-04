@@ -1,0 +1,2 @@
+SUBDIRS = en cs tutorials @SQLTUTOR_OPTION_POSTGIS@
+
