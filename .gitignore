@@ -1,0 +1,31 @@
+# asciidoc QuickStart --> QuickStart.html
+QuickStart.html
+
+#
+*.lock
+*.[ao]
+*~
+*.aux
+*.cp
+*.cps
+*.fn
+*.ky
+*.log
+*.pg
+*.toc
+*.tp
+*.vr
+
+# stamp-h1
+stamp-*
+#
+Makefile
+Makefile.in
+aclocal.m4
+autom4te.cache/
+cgi.cpp/.deps/
+config.h
+config.h.in
+config.log
+config.status
+configure
