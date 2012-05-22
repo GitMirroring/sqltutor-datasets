@@ -288,6 +288,22 @@ SELECT insert_question('letadla', 617, 1, 'cs',
  letadlo a kapacitu.
 ');
 SELECT insert_answer  ('letadla', 617, 1,
+'SELECT spolecnost, vyrobce, letadlo, kapacita
+FROM   letecke_spolecnosti LS
+       JOIN letecke_flotily LF ON LS.id=LF.spolecnost_id
+       JOIN dopravni_letadla DL ON LF.letadlo_id = DL.id
+WHERE  svetadil=''Austrálie''
+AND    (spolecnost, kapacita) IN (
+SELECT spolecnost, max(kapacita)
+FROM   letecke_spolecnosti LS
+       join letecke_flotily LF ON LS.id=LF.spolecnost_id
+       join dopravni_letadla DL ON LF.letadlo_id = DL.id
+       WHERE  svetadil=''Austrálie''
+GROUP by spolecnost
+)
+ORDER BY spolecnost, vyrobce;
+');
+SELECT insert_answer  ('letadla', 617, 2,
 'SELECT DISTINCT LS.spolecnost AS "Dopravce", DL.vyrobce AS "Výrobce",
        letadlo, kapacita
   FROM letecke_spolecnosti  LS
