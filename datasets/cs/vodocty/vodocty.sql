@@ -31,7 +31,7 @@ Uveďte název stanice, datum a průměrnou hodnotu vodočtu na
 stanici (zaokrouhlete na celé centimetry).
 ');
 SELECT insert_answer  ('vodocty', 803, 1,
-'SELECT nazev, date(cas), avg(vodocet_cm)::numeric(8,2)
+'SELECT nazev, date(cas), avg(vodocet_cm)::numeric(8,0)
 FROM   stanice s
        JOIN vodocty v ON s.id=v.stanice_id
        JOIN toky t ON v.tok_id=t.id
@@ -41,7 +41,7 @@ ORDER BY nazev, date(cas)
 ');
 SELECT insert_answer  ('vodocty', 803, 2,
 'SELECT nazev, date(cas) AS datum,
-       AVG(vodocet_cm)::numeric(8,2) AS prumer
+       AVG(vodocet_cm)::numeric(8,0) AS prumer
   FROM toky
        JOIN
        vodocty
