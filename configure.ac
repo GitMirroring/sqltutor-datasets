@@ -23,15 +23,15 @@ AC_DEFINE_UNQUOTED([SQLTUTOR_WWW_EXEC], [$SQLTUTOR_WWW_EXEC], [SQLtutor user/sql
 AC_DEFINE_UNQUOTED([SQLTUTOR_PASSEXEC], [$SQLTUTOR_PASSEXEC], [SQLtutor user/sql user password])
 
 AC_ARG_ENABLE([postgis],
-          AC_HELP_STRING([--enable-postgis], 
+          AC_HELP_STRING([--enable-postgis],
           [enable PostGIS spatial database extension for PostgreSQL [[default=no]]]))
 AS_IF([test "x$enable_postgis" != "xyes"],
           [AC_SUBST([SQLTUTOR_OPTION_POSTGIS], [])],
           [AC_SUBST([SQLTUTOR_OPTION_POSTGIS], [postgis])])
 
-AC_OUTPUT([Makefile 
+AC_OUTPUT([Makefile
            datasets/Makefile
-	   datasets/en/Makefile
+           datasets/en/Makefile
            datasets/en/bbc/Makefile
            datasets/en/buses/Makefile
            datasets/en/computer_store/Makefile
@@ -50,4 +50,9 @@ AC_OUTPUT([Makefile
            datasets/cs/unesco/Makefile
            datasets/cs/vodocty/Makefile
            datasets/tutorials/Makefile
+
+           datasets/postgis/Makefile
+           datasets/postgis/en.postgis_demo/Makefile
+           datasets/postgis/cs.postgis_demo/Makefile
+           datasets/postgis/tutorials/Makefile
           ])
