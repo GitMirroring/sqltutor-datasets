@@ -1,5 +1,5 @@
 SELECT sqltutor.init_dataset('postgis_demo');
-SELECT sqltutor.add_ds_source('postgis_demo', 2010, 'Martin.landa@opengeolabs.cz');
+SELECT sqltutor.add_ds_source('postgis_demo', 2010, 'Martin.Landa@opengeolabs.cz');
 SELECT sqltutor.add_ds_table('postgis_demo', 1,  'cities',            'gid, geom, id, name, orp, region, nuts3, nuts4, popul91, popul01, popul02');
 SELECT sqltutor.add_ds_table('postgis_demo', 2,  'cities_p',          'gid, geom, id, name, popul91');
 SELECT sqltutor.add_ds_table('postgis_demo', 3,  'counties',          'gid, geom, name');
