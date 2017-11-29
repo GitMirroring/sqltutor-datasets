@@ -40,7 +40,8 @@ AC_OUTPUT([Makefile
            datasets/en/nobel/Makefile
            datasets/en/olympics/Makefile
            datasets/en/olympics/data/Makefile
-	   datasets/cs/Makefile
+           datasets/en/suppliers/Makefile
+           datasets/cs/Makefile
            datasets/cs/filmy/Makefile
            datasets/cs/letadla/Makefile
            datasets/cs/pracoviste/Makefile

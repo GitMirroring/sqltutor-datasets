@@ -5,4 +5,5 @@ SUBDIRS = \
 	countries \
 	movies \
 	nobel \
-	olympics
+	olympics \
+	suppliers
