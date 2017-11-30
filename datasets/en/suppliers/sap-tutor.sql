@@ -203,7 +203,7 @@ $$);
 select insert_problem ('suppliers', 10, 8, 'select');
 
 select insert_question('suppliers', 10, 1, 'en',
-'Show all pairs of supplier numbers whre both are based in the same city.');
+'Show all pairs of supplier numbers where both are based in the same city.');
 
 select insert_question('suppliers', 10, 1, 'de',
 'Erstellen Sie eine Liste von Paaren von Lieferantennummern,
@@ -313,7 +313,8 @@ $$);
 select insert_problem ('suppliers', 16, 2, 'select');
 
 select insert_question('suppliers', 16, 1, 'en',
-'Show all parts and how many of them have been delivered all together.');
+'Show the numbers of all parts and how many of them have been delivered
+ all together.');
 
 select insert_question('suppliers', 16, 1, 'de',
 'Erstellen Sie eine Liste mit Teilenummer und Gesamtmenge aus allen
@@ -345,6 +346,53 @@ GROUP BY pno
 HAVING COUNT(*) > 1
 $$);
 
+select insert_problem ('suppliers', 18, 4, 'select');
+
+select insert_question('suppliers', 18, 1, 'en',
+'Show all cities where suppliers are based or parts are stored.');
+
+select insert_question('suppliers', 18, 1, 'de',
+'Ermitteln Sie alle Städte, in denen Lieferanten ihren Firmensitz haben oder
+Teile gelagert werden.');
+
+select insert_answer('suppliers', 18, 1,
+$$
+SELECT city FROM suppliers
+UNION
+SELECT city FROM parts
+$$);
+
+select insert_problem ('suppliers', 19, 4, 'select');
+
+select insert_question('suppliers', 19, 1, 'en',
+'Show all cities where suppliers are based and parts are stored.');
+
+select insert_question('suppliers', 19, 1, 'de',
+'Ermitteln Sie alle Städte, in denen sowohl Lieferanten ihren Firmensitz haben
+ als auch Teile gelagert werden.');
+
+select insert_answer('suppliers', 19, 1,
+$$
+SELECT city FROM suppliers
+INTERSECT
+SELECT city FROM parts
+$$);
+
+select insert_problem ('suppliers', 20, 4, 'select');
+
+select insert_question('suppliers', 20, 1, 'en',
+'Show all cities where suppliers are based but no parts are stored.');
+
+select insert_question('suppliers', 20, 1, 'de',
+'Ermitteln Sie alle Städte, in denen Lieferanten ihren Firmensitz haben aber
+keine Teile gelagert werden.');
+
+select insert_answer('suppliers', 20, 1,
+$$
+SELECT city FROM suppliers
+EXCEPT
+SELECT city FROM parts
+$$);
 
 /* tutorial
  */
