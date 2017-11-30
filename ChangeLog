@@ -1,3 +1,10 @@
+2017-11-30  Ales Cepek  <cepek@gnu.org>
+
+	* Burkhardt Renz (mni.thm.de) added a new dataset "suppliers"
+	(Suppliers and Parts) with tutorial questions in German and
+	English
+
+
 2010-08-12  Ales Cepek  <cepek@gnu.org>
 
 	* cvs repository moved to git
@@ -37,15 +44,15 @@ $ git push --all  -v  cepek@git.sv.gnu.org:/srv/git/sqltutor.git
 	* in helper program `.quiz/quiz' precessing of comment lines
 	starting with # replaced by standard SQL comments /* ... */.  All
 	quiz files updated correspodingly.
-	
+
 	* updated licence for c++ codes and added to all *.sql and *.quiz
 	files
-	
+
 	* upgrade to PostgreSQL 8.3 (Debian 5.0 Lenny) C-style escape
 	characters we removed from all SQL constant strings
 
 2009-01-24  Ales Cepek  <cepek@gnu.org>
-	
+
 	* sqltutor moved from cvs.savannah.nognu.org to
 	cvs.savannah.gnu.org:/sources/sqltutor
 
@@ -61,7 +68,4 @@ $ git push --all  -v  cepek@git.sv.gnu.org:/srv/git/sqltutor.git
 
 2007-08-21  Ales Cepek  <cepek@gnu.org>
 
-	* start of the project 
-
-
-	
+	* start of the project
