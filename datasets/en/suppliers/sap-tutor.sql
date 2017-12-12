@@ -29,11 +29,11 @@ select add_ds_table ('suppliers',3, 'shipments', 'sno, pno, qty');
    sqltutor.add_ds_source (dataset text, year int, source text)
    add_ds_table           (dataset text, ord int, ds_table text, columns text)
    insert_problem         (dataset text, problem_id int, points int,
-                           category text)
+			   category text)
    insert_question        (dataset text, problem_id int, q_ord int,
-                           lang char(2), question text)s
+			   lang char(2), question text)s
    insert_answer          (dataset text, problem_id int, priority int,
-                           answer text)
+			   answer text)
 */
 
 /* The questions and answers
@@ -234,7 +234,7 @@ WHERE  sno IN (SELECT sno FROM shipments WHERE pno = 'P2')
 $$);
 
 
-select insert_problem ('suppliers', 12, 10, 'select');
+select insert_problem ('suppliers', 12, 8, 'select');
 
 select insert_question('suppliers', 12, 1, 'en',
 'Show the names of suppliers that deliver parts with color Red.');
@@ -256,7 +256,7 @@ $$
 SELECT sname
 FROM   suppliers
 WHERE  sno IN  (SELECT sno FROM shipments WHERE pno IN
-                       (SELECT pno FROM parts WHERE color = 'Red'))
+		       (SELECT pno FROM parts WHERE color = 'Red'))
 $$);
 
 
@@ -394,13 +394,7 @@ EXCEPT
 SELECT city FROM parts
 $$);
 
-/* tutorial
- */
-
 select init_tutorial('en', 'Suppliers and Parts');
-select insert_dataset('Suppliers and Parts', 'en', 'suppliers');
-
 select init_tutorial('de', 'Suppliers and Parts');
-select insert_dataset('Suppliers and Parts', 'de', 'suppliers');
 
 COMMIT;

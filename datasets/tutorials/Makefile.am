@@ -1,8 +1,10 @@
 CLEANFILES = cs.sqltutor.lock \
-             en.olympics.lock \
+             de.sqltutor.lock \
+             en.sqltutor.lock \
              en.sqlzoo.lock
 EXTRA_DIST = cs.sqltutor.sql \
-             en.olympics.sql \
+             de.sqltutor.sql \
+             en.sqltutor.sql \
              en.sqlzoo.sql
 
 install: $(CLEANFILES)

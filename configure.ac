@@ -50,6 +50,8 @@ AC_OUTPUT([Makefile
            datasets/cs/tramvaje/Makefile
            datasets/cs/unesco/Makefile
            datasets/cs/vodocty/Makefile
+	   datasets/de/Makefile
+	   datasets/de/wein/Makefile
            datasets/tutorials/Makefile
 
            datasets/postgis/Makefile
