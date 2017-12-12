@@ -394,7 +394,4 @@ EXCEPT
 SELECT city FROM parts
 $$);
 
-select init_tutorial('en', 'Suppliers and Parts');
-select init_tutorial('de', 'Suppliers and Parts');
-
 COMMIT;
