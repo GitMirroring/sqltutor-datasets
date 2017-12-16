@@ -150,18 +150,24 @@ SELECT insert_answer  ('ttws', 1204, 1,
   WHERE city = ''Barcelona'';
 ');
 
-SELECT insert_problem ('ttws', 1205, 3, 'join');
-SELECT insert_question('ttws', 1205, 1, 'en',
-'Women''s Singles Table Tennis Olympics Database:
-Show which city ''CHEN, Jing'' won medals. Show the city and the medal
-color.
-');
-SELECT insert_answer  ('ttws', 1205, 1,
-'SELECT city, color
-  FROM ttws JOIN games
-            ON (ttws.games=games.year)
-  WHERE who = ''CHEN, Jing'';
-');
+-- This QA is buggy, because it ignores category summer/winter
+-- and gives a false result of 4 records including winter olympics in Calgary.
+--
+-- reported by Josef Pudil
+-- removed  by Aleš Čepek 2017-12-16
+--
+-- SELECT insert_problem ('ttws', 1205, 3, 'join');
+-- SELECT insert_question('ttws', 1205, 1, 'en',
+-- 'Women''s Singles Table Tennis Olympics Database:
+-- Show which city ''CHEN, Jing'' won medals. Show the city and the medal
+-- color.
+-- ');
+-- SELECT insert_answer  ('ttws', 1205, 1,
+-- 'SELECT city, color
+--   FROM ttws JOIN games
+--             ON (ttws.games=games.year)
+--   WHERE who = ''CHEN, Jing'';
+-- ');
 
 SELECT insert_problem ('ttws', 1206, 3, 'join');
 SELECT insert_question('ttws', 1206, 1, 'en',
