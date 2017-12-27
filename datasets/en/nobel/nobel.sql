@@ -85,7 +85,7 @@ SELECT insert_problem ('nobel', 160, 13, 'aggregate|subselect|derivedtable');
 SELECT insert_question('nobel', 160, 1, 'en', 
 'Who won Nobel prize in more subjects? Select year, subject and winner.
 ');
-SELECT insert_answer  ('nobel', 160, 1,
+SELECT insert_answer  ('nobel', 160, 2,
 'SELECT A.year, A.subject, A.winner
   FROM nobel AS A
        JOIN 
@@ -95,6 +95,12 @@ SELECT insert_answer  ('nobel', 160, 1,
 HAVING count(distinct B.subject) > 1
  ORDER BY A.year;
 ');
+SELECT insert_answer  ('nobel', 160, 1,
+'SELECT DISTINCT A.year, A.subject, A.winner
+  FROM nobel AS A
+       JOIN
+       nobel AS B
+       ON A.winner=B.winner AND A.subject<>B.subject
+');
 
 COMMIT;
-
