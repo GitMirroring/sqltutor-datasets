@@ -2,7 +2,7 @@
 # Process this file with autoconf to produce a configure script.
 #
 AC_PREREQ(2.65)
-AC_INIT([sqltutor], [0.7e], [cepek@gnu.org])
+AC_INIT([sqltutor-datasets], [1.00], [cepek@gnu.org])
 AC_CONFIG_SRCDIR([.])
 AC_CONFIG_HEADER([config.h])
 AC_CONFIG_AUX_DIR([config.aux])
@@ -30,7 +30,10 @@ AS_IF([test "x$enable_postgis" != "xyes"],
           [AC_SUBST([SQLTUTOR_OPTION_POSTGIS], [postgis])])
 
 AC_OUTPUT([Makefile
+           version/Makefile
            datasets/Makefile
+           datasets/polyglot/Makefile
+           datasets/polyglot/twitter/Makefile
            datasets/en/Makefile
            datasets/en/bbc/Makefile
            datasets/en/buses/Makefile
@@ -50,8 +53,9 @@ AC_OUTPUT([Makefile
            datasets/cs/tramvaje/Makefile
            datasets/cs/unesco/Makefile
            datasets/cs/vodocty/Makefile
-	   datasets/de/Makefile
-	   datasets/de/wein/Makefile
+           datasets/de/Makefile
+           datasets/de/literatur/Makefile
+           datasets/de/wein/Makefile
            datasets/tutorials/Makefile
 
            datasets/postgis/Makefile

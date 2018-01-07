@@ -1,0 +1,29 @@
+DATASETS
+========
+
+Originally datasets were organized by iso code languages. Newly (2018)
+polyglot subdirectory was introduced to keep datasets implementing
+support for more than one language.
+
+Ideally multilingual datasets share common table/attribute names in
+English (see twitter dataset as an example). When table/attribute
+names are more convenient to be translated, VIEWs can be used.
+
+
+TUTORIALS
+=========
+
+All tutorials are implemented in 'tutorials' directory, with laguege
+iso codes used as prefix.
+
+Following PL/pgSQL functions are used for implementation of datasets:
+
+   init_dataset           (dsname text)
+   sqltutor.add_ds_source (dataset text, year int, source text)
+   add_ds_table           (dataset text, ord int, ds_table text, columns text)
+   insert_problem         (dataset text, problem_id int, points int,
+                           category text)
+   insert_question        (dataset text, problem_id int, q_ord int,
+                           lang char(2), question text)s
+   insert_answer          (dataset text, problem_id int, priority int,
+                           answer text)

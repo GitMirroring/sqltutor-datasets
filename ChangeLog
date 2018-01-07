@@ -1,3 +1,12 @@
+2018-01-07  Ales Cepek  <cepek@gnu.org>
+
+	* PL/pgSQL function datasets_version() ... redefines the function
+	returning null, defined during installation of sqltutor
+
+	* Burkhardt Renz (mni.thm.de) added a datasets de/literatur and
+	polyglot/twitter (languages en, de)
+
+
 2017-11-30  Ales Cepek  <cepek@gnu.org>
 
 	* Burkhardt Renz (mni.thm.de) added a new dataset "suppliers"

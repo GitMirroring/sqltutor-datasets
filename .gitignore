@@ -30,3 +30,5 @@ config.log
 config.status
 configure
 INSTALL
+
+*.tar.gz

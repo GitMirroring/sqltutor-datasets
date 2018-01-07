@@ -1,5 +1,5 @@
 CLEANFILES = computer_store.lock
-EXTRA_DIST = computer_store. sql
+EXTRA_DIST = computer_store.sql
 
 all :
 

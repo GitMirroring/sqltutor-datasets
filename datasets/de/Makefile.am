@@ -1,2 +1,1 @@
-SUBDIRS = wein
-
+SUBDIRS = literatur wein 
