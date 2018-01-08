@@ -13,6 +13,7 @@ SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'ttmd'         );
 SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'ttms'         );
 SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'ttws'         );
 SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'olympics'     );
+SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'twitter'      );
 
 SELECT sqltutor.insert_dataset('SQLtutor', 'cs', 'computer_store');
 

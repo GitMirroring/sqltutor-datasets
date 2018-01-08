@@ -15,7 +15,7 @@ SET search_path TO sqltutor;
 
 select init_dataset ('twitter');
 select add_ds_source('twitter', 2018, 'Burkhardt Renz');
-select add_ds_table ('twitter', 1, 'twitter', 'TwUser, Follower');
+select add_ds_table ('twitter', 1, 'twitter', 'twuser, follower');
 
 
 /* function parameters
@@ -34,165 +34,218 @@ select add_ds_table ('twitter', 1, 'twitter', 'TwUser, Follower');
 /* The questions and answers
 */
 
-select insert_problem ('suppliers', 1, 1, 'select');
+select insert_problem ('twitter', 1, 1, 'select');
 
-select insert_question('suppliers', 1, 1, 'en',
+select insert_question('twitter', 1, 1, 'en',
 $$	
 Find all followers of 'Jack.'
 $$);
 
-select insert_question('suppliers', 1, 1, 'de',
+select insert_question('twitter', 1, 1, 'de',
 $$
 Ermitteln Sie alle Follower von Jack.
 $$);
 
-select insert_answer('suppliers', 1, 1,
+select insert_question('twitter', 1, 1, 'cs',
+$$	
+Zjistite, které sledující má 'Jack'.
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 1, 1,
 $$
 SELECT Follower
-FROM   FollowedBy
+FROM   Twitter
 WHERE  TwUser = 'Jack'
 $$);
 
+/* ================================================================= */
 
-select insert_problem ('suppliers', 2, 2, 'select');
+select insert_problem ('twitter', 2, 2, 'select');
 
-select insert_question('suppliers', 2, 1, 'en',
+select insert_question('twitter', 2, 1, 'en',
 $$
 Retrieve all followers of the followers of 'Anne'.
 $$);
 
-select insert_question('suppliers', 2, 1, 'de',
+select insert_question('twitter', 2, 1, 'de',
 $$
 Ermitteln Sie die Follower der Follower von 'Anne'.
 $$);
 
-select insert_answer('suppliers', 2, 1,
+select insert_question('twitter', 2, 1, 'cs',
+$$
+Vyhledejte všechny sledující sledujících Anny ('Anne').
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 2, 1,
 $$
 SELECT F2.Follower
-FROM   FollowedBy F1, FollowedBy F2
+FROM   Twitter F1, Twitter F2
 WHERE  F1.Follower = F2.TwUser
   AND  F1.TwUser = 'Anne';
 $$);
 
-select insert_answer('suppliers', 2, 2,
+/* ================================================================= */
+
+select insert_answer('twitter', 2, 2,
 $$
 WITH FollowedByFollower
 AS   (SELECT F1.TwUser as T, F2.Follower as F
-      FROM FollowedBy F1, FollowedBy F2
+      FROM Twitter F1, Twitter F2
       WHERE F1.Follower = F2.TwUser)
   SELECT F
   FROM FollowedByFollower
   WHERE T = 'Anne'	
 $$);
 
-select insert_problem ('suppliers', 3, 4, 'select');
+select insert_problem ('twitter', 3, 4, 'select');
 
-select insert_question('suppliers', 3, 1, 'en',
+select insert_question('twitter', 3, 1, 'en',
 $$	
-Retrieve the twitter users and all followers of the followers of every one of them.
+Retrieve the twitter users and all followers of the followers of every
+one of them.
 $$);
 
-select insert_question('suppliers', 3, 1, 'de',
+select insert_question('twitter', 3, 1, 'de',
 $$	
 Ermitteln Sie die Twitter-User und die Follower der Follower von ihnen.
 $$);
 
-select insert_answer('suppliers', 3, 1,
+select insert_question('twitter', 3, 1, 'cs',
+$$
+Vyhledejte uživatele twitteru a všechny sledující sledujících každého
+z nich.
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 3, 1,
 $$
 SELECT F1.TwUser, F2.Follower
-FROM   FollowedBy F1, FollowedBy F2
+FROM   Twitter F1, Twitter F2
 WHERE  F1.Follower = F2.TwUser
 $$);
 
-select insert_answer('suppliers', 3, 2,
+select insert_answer('twitter', 3, 2,
 $$
 WITH FollowedByFollower
 AS   (SELECT F1.TwUser as T, F2.Follower as F
-      FROM FollowedBy F1, FollowedBy F2
+      FROM Twitter F1, Twitter F2
       WHERE F1.Follower = F2.TwUser)
   SELECT T, F
   FROM FollowedByFollower
 $$);
 
+/* ================================================================= */
 
-select insert_problem ('suppliers', 4, 8, 'select');
+select insert_problem ('twitter', 4, 8, 'select');
 
-select insert_question('suppliers', 4, 1, 'en',
+select insert_question('twitter', 4, 1, 'en',
 $$	
 Retrieve all followers of the followers of the followers ... of 'Anne'.
 $$);
 
-select insert_question('suppliers', 4, 1, 'de',
+select insert_question('twitter', 4, 1, 'de',
 $$
 Ermitteln Sie die Follower der Follower der Follower ... 'Anne'.
 $$);
 
-select insert_answer('suppliers', 4, 1,
+select insert_question('twitter', 4, 1, 'cs',
+$$	
+Vyhledejte všechny sledující sledujících sledujících uživatele 'Anne'.
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 4, 1,
 $$
 WITH RECURSIVE Follower(T,F)
-AS   (SELECT TwUser as T, Follower as F FROM FollowedBy
+AS   (SELECT TwUser as T, Follower as F FROM Twitter
 	    UNION
-      SELECT Follower.T, FollowedBy.Follower as F
-      FROM Follower, FollowedBy
-      WHERE Follower.F = FollowedBy.TWUser)
+      SELECT Follower.T, Twitter.Follower as F
+      FROM Follower, Twitter
+      WHERE Follower.F = Twitter.TWUser)
   SELECT F 
   FROM Follower
   WHERE T = 'Anne'	
 $$);
 
+/* ================================================================= */
 
-select insert_problem ('suppliers', 5, 8, 'select');
+select insert_problem ('twitter', 5, 8, 'select');
 
-select insert_question('suppliers', 5, 1, 'en',
+select insert_question('twitter', 5, 1, 'en',
 $$	
 Retrieve all followers of the followers of the followers ... of 'Jack'.
 $$);
 
-select insert_question('suppliers', 5, 1, 'de',
+select insert_question('twitter', 5, 1, 'de',
 $$
 Ermitteln Sie die Follower der Follower der Follower ... 'Jack'.
 $$);
 
-select insert_answer('suppliers', 5, 1,
+select insert_question('twitter', 5, 1, 'cs',
+$$	
+Vyhledejte všechny sledující sledujících sledujících uživatele 'Jack'.
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 5, 1,
 $$
 WITH RECURSIVE Follower(T,F)
-AS   (SELECT TwUser as T, Follower as F FROM FollowedBy
+AS   (SELECT TwUser as T, Follower as F FROM Twitter
 	    UNION
-      SELECT Follower.T, FollowedBy.Follower as F
-      FROM Follower, FollowedBy
-      WHERE Follower.F = FollowedBy.TWUser)
+      SELECT Follower.T, Twitter.Follower as F
+      FROM Follower, Twitter
+      WHERE Follower.F = Twitter.TWUser)
   SELECT F 
   FROM Follower
   WHERE T = 'Jack'	
 $$);
 
+/* ================================================================= */
 
-select insert_problem ('suppliers', 6, 12, 'select');
+select insert_problem ('twitter', 6, 12, 'select');
 
-select insert_question('suppliers', 6, 1, 'en',
+select insert_question('twitter', 6, 1, 'en',
 $$	
-Retrieve the twitter users and all followers of the followers of the followers ... 
-of them, i.e. the transitive closure of the relation.
+Retrieve the twitter users and all followers of the followers of the
+followers ...  of them, i.e. the transitive closure of the relation.
 $$);
 
-select insert_question('suppliers', 6, 1, 'de',
+select insert_question('twitter', 6, 1, 'de',
 $$
 Ermitteln Sie die Twitter-User und die Follower der Follower der Follower ... 
 von ihnen, d.h. den transitiven Abschluss der Relation.
 $$);
 
-select insert_answer('suppliers', 6, 1,
+select insert_question('twitter', 6, 1, 'cs',
+$$	
+Vyhledejte uživatele twitteru a všechny sledující sledujujících
+sledujících každého z nich, tj. transitivní uzávěr relace.
+$$);
+
+/* ----------------------------------------------------------------- */
+
+select insert_answer('twitter', 6, 1,
 $$
 WITH RECURSIVE Follower(T,F)
-AS   (SELECT TwUser as T, Follower as F FROM FollowedBy
+AS   (SELECT TwUser as T, Follower as F FROM Twitter
 	    UNION
-      SELECT Follower.T, FollowedBy.Follower as F
-      FROM Follower, FollowedBy
-      WHERE Follower.F = FollowedBy.TWUser)
+      SELECT Follower.T, Twitter.Follower as F
+      FROM Follower, Twitter
+      WHERE Follower.F = Twitter.TWUser)
   SELECT T, F 
   FROM Follower
   ORDER BY T
 $$);
+
+/* ================================================================= */
 
 -- /* tutorial
 --  */
