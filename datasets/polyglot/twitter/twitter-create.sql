@@ -161,4 +161,19 @@ insert into twitter (twuser, follower)
          ('Jill',     'Jack'    ),
          ('Sophia',   'Lily'    );
 
+
+/* restore original example
+delete from twitter;
+
+insert into twitter (twuser, follower)
+  values ('Jack', 'Sarah'),
+         ('Sarah', 'Justin'),
+         ('Sarah', 'Jenny'),
+         ('Justin', 'Jenny'),
+         ('Justin', 'Tommy'),
+         ('Tommy', 'Jack'),
+         ('Anne', 'Bob'),
+         ('Bob', 'Clara');
+*/
+
 COMMIT;

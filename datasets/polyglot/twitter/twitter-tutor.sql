@@ -37,7 +37,7 @@ select add_ds_table ('twitter', 1, 'twitter', 'twuser, follower');
 select insert_problem ('twitter', 1, 1, 'select');
 
 select insert_question('twitter', 1, 1, 'en',
-$$	
+$$
 Find all followers of 'Jack.'
 $$);
 
@@ -47,7 +47,7 @@ Ermitteln Sie alle Follower von Jack.
 $$);
 
 select insert_question('twitter', 1, 1, 'cs',
-$$	
+$$
 Zjistite, které sledující má 'Jack'.
 $$);
 
@@ -89,8 +89,6 @@ WHERE  F1.Follower = F2.TwUser
   AND  F1.TwUser = 'Anne';
 $$);
 
-/* ================================================================= */
-
 select insert_answer('twitter', 2, 2,
 $$
 WITH FollowedByFollower
@@ -99,26 +97,37 @@ AS   (SELECT F1.TwUser as T, F2.Follower as F
       WHERE F1.Follower = F2.TwUser)
   SELECT F
   FROM FollowedByFollower
-  WHERE T = 'Anne'	
+  WHERE T = 'Anne'
 $$);
+
+select insert_answer('twitter', 2, 3,
+$$
+SELECT F2.follower
+FROM   twitter AS F2
+       JOIN
+       twitter AS F1
+       ON F1.follower = F2.twuser AND F1.twuser = 'Anne';
+$$);
+
+/* ================================================================= */
 
 select insert_problem ('twitter', 3, 4, 'select');
 
 select insert_question('twitter', 3, 1, 'en',
-$$	
+$$
 Retrieve the twitter users and all followers of the followers of every
 one of them.
 $$);
 
 select insert_question('twitter', 3, 1, 'de',
-$$	
+$$
 Ermitteln Sie die Twitter-User und die Follower der Follower von ihnen.
 $$);
 
 select insert_question('twitter', 3, 1, 'cs',
 $$
-Vyhledejte uživatele twitteru a všechny sledující sledujících každého
-z nich.
+Vyhledejte uživatele twitteru a všechny sledující sledujících pro
+každého z nich.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -140,12 +149,20 @@ AS   (SELECT F1.TwUser as T, F2.Follower as F
   FROM FollowedByFollower
 $$);
 
+select insert_answer('twitter', 3, 3,
+$$
+SELECT TU.twuser, FF.follower
+FROM   twitter AS FF
+       JOIN twitter AS TU
+       ON TU.follower=FF.twuser;
+$$);
+
 /* ================================================================= */
 
 select insert_problem ('twitter', 4, 8, 'select');
 
 select insert_question('twitter', 4, 1, 'en',
-$$	
+$$
 Retrieve all followers of the followers of the followers ... of 'Anne'.
 $$);
 
@@ -155,8 +172,8 @@ Ermitteln Sie die Follower der Follower der Follower ... 'Anne'.
 $$);
 
 select insert_question('twitter', 4, 1, 'cs',
-$$	
-Vyhledejte všechny sledující sledujících sledujících uživatele 'Anne'.
+$$
+Pro uživatele 'Anne' vyhledejte všechny sledující a jejich sledující.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -165,13 +182,13 @@ select insert_answer('twitter', 4, 1,
 $$
 WITH RECURSIVE Follower(T,F)
 AS   (SELECT TwUser as T, Follower as F FROM Twitter
-	    UNION
+            UNION
       SELECT Follower.T, Twitter.Follower as F
       FROM Follower, Twitter
       WHERE Follower.F = Twitter.TWUser)
-  SELECT F 
+  SELECT F
   FROM Follower
-  WHERE T = 'Anne'	
+  WHERE T = 'Anne'
 $$);
 
 /* ================================================================= */
@@ -179,7 +196,7 @@ $$);
 select insert_problem ('twitter', 5, 8, 'select');
 
 select insert_question('twitter', 5, 1, 'en',
-$$	
+$$
 Retrieve all followers of the followers of the followers ... of 'Jack'.
 $$);
 
@@ -189,8 +206,8 @@ Ermitteln Sie die Follower der Follower der Follower ... 'Jack'.
 $$);
 
 select insert_question('twitter', 5, 1, 'cs',
-$$	
-Vyhledejte všechny sledující sledujících sledujících uživatele 'Jack'.
+$$
+Pro  uživatele 'Jack' vyhledejte všechny sledující a jejich sledujících.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -199,13 +216,13 @@ select insert_answer('twitter', 5, 1,
 $$
 WITH RECURSIVE Follower(T,F)
 AS   (SELECT TwUser as T, Follower as F FROM Twitter
-	    UNION
+            UNION
       SELECT Follower.T, Twitter.Follower as F
       FROM Follower, Twitter
       WHERE Follower.F = Twitter.TWUser)
-  SELECT F 
+  SELECT F
   FROM Follower
-  WHERE T = 'Jack'	
+  WHERE T = 'Jack'
 $$);
 
 /* ================================================================= */
@@ -213,21 +230,22 @@ $$);
 select insert_problem ('twitter', 6, 12, 'select');
 
 select insert_question('twitter', 6, 1, 'en',
-$$	
+$$
 Retrieve the twitter users and all followers of the followers of the
 followers ...  of them, i.e. the transitive closure of the relation.
 $$);
 
 select insert_question('twitter', 6, 1, 'de',
 $$
-Ermitteln Sie die Twitter-User und die Follower der Follower der Follower ... 
+Ermitteln Sie die Twitter-User und die Follower der Follower der Follower ...
 von ihnen, d.h. den transitiven Abschluss der Relation.
 $$);
 
 select insert_question('twitter', 6, 1, 'cs',
-$$	
-Vyhledejte uživatele twitteru a všechny sledující sledujujících
-sledujících každého z nich, tj. transitivní uzávěr relace.
+$$
+Pro každého uživatele twitteru vyhledejte jejich sledující
+a všechny sledující jejich sledujujících,
+tj. transitivní uzávěr relace.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -236,11 +254,11 @@ select insert_answer('twitter', 6, 1,
 $$
 WITH RECURSIVE Follower(T,F)
 AS   (SELECT TwUser as T, Follower as F FROM Twitter
-	    UNION
+            UNION
       SELECT Follower.T, Twitter.Follower as F
       FROM Follower, Twitter
       WHERE Follower.F = Twitter.TWUser)
-  SELECT T, F 
+  SELECT T, F
   FROM Follower
   ORDER BY T
 $$);
@@ -249,13 +267,13 @@ $$);
 
 -- /* tutorial
 --  */
--- 
+--
 -- select init_tutorial('en', 'SQLTutor');
 -- select insert_dataset('SQLTutor', 'en', 'twitter');
--- 
+--
 -- select init_tutorial('de', 'SQLTutor');
 -- select insert_dataset('SQLTutor', 'de', 'twitter');
--- 
+--
 -- moved to ../tutorials
 
 COMMIT;
