@@ -2,7 +2,7 @@
    International License.
 
    ---------------------------------------------------------------------------
-   Copyright (c) 2015 - 2017 by Burkhardt Renz. All rights reserved.
+   Copyright (c) 2015 - 2018 by Burkhardt Renz. All rights reserved.
    Datenbank Twitter für Beispiele von Rekusrion in SQL
    $Id: twitter-create.sql 4262 2017-12-14 07:47:34Z br $
    ---------------------------------------------------------------------------
@@ -27,6 +27,7 @@ create table twitter (
 /* The Twitter Database Content
 */
 
+/*
 -- added more names and shufled to hide the results
 insert into twitter (twuser, follower)
   values ('Harry',    'Jessica' ),
@@ -160,20 +161,50 @@ insert into twitter (twuser, follower)
          ('Oscar',    'Charlie' ),
          ('Jill',     'Jack'    ),
          ('Sophia',   'Lily'    );
+*/
 
-
-/* restore original example
 delete from twitter;
 
+/* the chain */
 insert into twitter (twuser, follower)
-  values ('Jack', 'Sarah'),
-         ('Sarah', 'Justin'),
-         ('Sarah', 'Jenny'),
-         ('Justin', 'Jenny'),
-         ('Justin', 'Tommy'),
-         ('Tommy', 'Jack'),
-         ('Anne', 'Bob'),
-         ('Bob', 'Clara');
-*/
+  values ('Anne', 'Bob'),
+         ('Bob', 'Clara'),
+         ('Clara', 'Dennis'),
+         ('Dennis', 'Eve'),
+         ('Eve', 'Frank'),
+         ('Frank', 'Gina');
+
+/* the binary tree */
+insert into twitter (twuser, follower)
+  values ('Adam', 'Brice'),
+         ('Adam', 'Brittany'),
+         ('Brice', 'Christian'),
+         ('Brice', 'Cameron'),
+         ('Brittany', 'Connor'),
+         ('Brittany', 'Chase'),
+         ('Christian', 'Destiny'),
+         ('Christian', 'Danielle'),
+         ('Cameron', 'Dacy'),
+         ('Cameron', 'Debbie'),
+         ('Connor', 'Deborah'),
+         ('Connor', 'Diana'),
+         ('Chase', 'Dona'),
+         ('Chase', 'Drucy');
+
+/* the cycle */
+insert into twitter (twuser, follower)
+  values ('Art', 'Benny'),
+         ('Benny', 'Count'),
+         ('Count', 'Dizzy'),
+         ('Dizzy', 'Earl'),
+         ('Earl', 'Frankie'),
+         ('Frankie', 'Gregory'),
+         ('Gregory', 'Hubert'),
+         ('Hubert', 'Ivie'),
+         ('Ivie', 'June'),
+         ('June', 'Karin'),
+         ('Karin', 'Louis'),
+         ('Louis', 'Miles'),
+         ('Miles', 'Art');
 
 COMMIT;
