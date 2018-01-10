@@ -289,9 +289,9 @@ $$);
 
 select insert_question('twitter', 7, 1, 'cs',
 $$
-Pro každého uživatele twitteru vyhledejte jejich sledující
-a všechny sledující jejich sledujujících,
-tj. transitivní uzávěr relace. ??
+Vyhledejte uživatele twitteru a uveďte počet jejich přímých a
+nepřímých sledujících. Uvažujte také uživatele, kteří nemají žádné
+sledující.
 $$);
 
 /* ----------------------------------------------------------------- */
