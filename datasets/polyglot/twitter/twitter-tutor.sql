@@ -48,7 +48,7 @@ $$);
 
 select insert_question('twitter', 1, 1, 'cs',
 $$
-Zjistite, které sledující má 'Adam'.
+Najděte všechny sledující uživatele 'Adam'.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -76,7 +76,7 @@ $$);
 
 select insert_question('twitter', 2, 1, 'cs',
 $$
-Vyhledejte všechny sledující sledujících Anny ('Anne').??
+Vyhledejte všechny sledující sledujících Adama ('Adam').
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -173,7 +173,7 @@ $$);
 
 select insert_question('twitter', 4, 1, 'cs',
 $$
-Pro uživatele 'Anne' vyhledejte všechny sledující a jejich sledující.
+Najděte všechny přímé a nepřímé sledující uživatele 'Anne'.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -211,7 +211,9 @@ $$);
 
 select insert_question('twitter', 5, 1, 'cs',
 $$
-Pro  uživatele 'Jack' vyhledejte všechny sledující a jejich sledujících. ??
+Spočítejte všechny přímé a nepřímé sledující uživatele 'Art'. Pokud se mezi
+nimi náhodou vyskytne někdo, koho sleduje 'Art', pak Arta
+nepočítejte mezi nepřímé sledující.
 $$);
 
 /* ----------------------------------------------------------------- */
@@ -249,9 +251,8 @@ $$);
 
 select insert_question('twitter', 6, 1, 'cs',
 $$
-Pro každého uživatele twitteru vyhledejte jejich sledující
-a všechny sledující jejich sledujujících,
-tj. transitivní uzávěr relace.
+Vyhledejte všechny uživatele twitteru a všechny jejich přímé a nepřímé
+sledující, tj. transitivní uzávěr relace twitter.
 $$);
 
 /* ----------------------------------------------------------------- */
