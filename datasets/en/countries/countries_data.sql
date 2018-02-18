@@ -8,8 +8,8 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE country_codes CASCADE;
-DROP TABLE national_capitals CASCADE;
+DROP TABLE IF EXISTS country_codes CASCADE;
+DROP TABLE IF EXISTS national_capitals CASCADE;
 
 CREATE TABLE country_codes 
 (
@@ -36,7 +36,7 @@ CREATE TABLE national_capitals
 );
 
 
-DROP TABLE un_regions CASCADE;
+DROP TABLE IF EXISTS un_regions CASCADE;
 CREATE TABLE un_regions
 (
    region integer PRIMARY KEY,
@@ -44,7 +44,7 @@ CREATE TABLE un_regions
 );
 
 
-DROP TABLE un_regions_countries CASCADE;
+DROP TABLE IF EXISTS un_regions_countries CASCADE;
 CREATE TABLE un_regions_countries
 (
    region  integer REFERENCES un_regions (region),

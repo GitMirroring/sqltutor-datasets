@@ -20,20 +20,20 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE ioc_codes CASCADE;
-DROP TABLE ioc_obsolete_codes CASCADE;
-DROP TABLE ioc_sports_status CASCADE;
-DROP TABLE ioc_sports CASCADE;
-DROP TABLE ioc_disciplines CASCADE;
-DROP TABLE ioc_events CASCADE;
-DROP VIEW  sports CASCADE;
-DROP TABLE olympics CASCADE;
-DROP TABLE athletes CASCADE;
-DROP TABLE medals CASCADE;
+DROP TABLE IF EXISTS ioc_codes CASCADE;
+DROP TABLE IF EXISTS ioc_obsolete_codes CASCADE;
+DROP TABLE IF EXISTS ioc_sports_status CASCADE;
+DROP TABLE IF EXISTS ioc_sports CASCADE;
+DROP TABLE IF EXISTS ioc_disciplines CASCADE;
+DROP TABLE IF EXISTS ioc_events CASCADE;
+DROP VIEW  IF EXISTS sports CASCADE;
+DROP TABLE IF EXISTS olympics CASCADE;
+DROP TABLE IF EXISTS athletes CASCADE;
+DROP TABLE IF EXISTS medals CASCADE;
 
-DROP FUNCTION ioc_insert_discipline(text, text);
-DROP FUNCTION ioc_insert_event(text, text);
-DROP FUNCTION ioc_insert (text, text, int, text, int, text, text);
+DROP FUNCTION IF EXISTS ioc_insert_discipline(text, text);
+DROP FUNCTION IF EXISTS ioc_insert_event(text, text);
+DROP FUNCTION IF EXISTS ioc_insert (text, text, int, text, int, text, text);
 
 
 CREATE TABLE ioc_codes (

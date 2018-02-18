@@ -8,9 +8,9 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE Pracoviste CASCADE;
-DROP TABLE Zamestnanci CASCADE;
-DROP TABLE Mzdy CASCADE;
+DROP TABLE IF EXISTS Pracoviste CASCADE;
+DROP TABLE IF EXISTS Zamestnanci CASCADE;
+DROP TABLE IF EXISTS Mzdy CASCADE;
 
 CREATE TABLE Pracoviste(
   kod char(2) PRIMARY KEY,

@@ -2,7 +2,7 @@
 # Process this file with autoconf to produce a configure script.
 #
 AC_PREREQ(2.65)
-AC_INIT([sqltutor-datasets], [1.00], [cepek@gnu.org])
+AC_INIT([sqltutor-datasets], [2.00], [cepek@gnu.org])
 AC_CONFIG_SRCDIR([.])
 AC_CONFIG_HEADER([config.h])
 AC_CONFIG_AUX_DIR([config.aux])

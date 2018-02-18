@@ -8,7 +8,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE dopravni_letadla CASCADE;
+DROP TABLE IF EXISTS dopravni_letadla CASCADE;
 
 CREATE TABLE dopravni_letadla (
     id           integer  PRIMARY KEY,

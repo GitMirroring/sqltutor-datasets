@@ -13,9 +13,12 @@ BEGIN;
 CREATE SCHEMA IF NOT EXISTS sqltutor_data;
 SET search_path TO sqltutor_data;
 
-DROP TABLE IF EXISTS Suppliers CASCADE;
-DROP TABLE IF EXISTS Parts     CASCADE;
-DROP TABLE IF EXISTS Shipments CASCADE;
+DROP TABLE IF EXISTS Artikel   CASCADE;
+DROP TABLE IF EXISTS Lieferant CASCADE;
+DROP TABLE IF EXISTS LieferBez CASCADE;
+DROP TABLE IF EXISTS Kunde     CASCADE;
+DROP TABLE IF EXISTS Auftrag   CASCADE;
+DROP TABLE IF EXISTS AuftrPos  CASCADE;
 
 
 /* Der Artikel mit der <ArtNr> trägt die Bezeichnung <Bez> und wird produziert

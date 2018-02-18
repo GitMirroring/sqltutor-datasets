@@ -10,7 +10,7 @@ SET search_path TO sqltutor_data;
 
 -- Světové kulturní a přírodní dědictví (UNESCO)
 
-DROP TABLE unesco CASCADE;
+DROP TABLE IF EXISTS unesco CASCADE;
 
 CREATE TABLE unesco (
    pamatka      VARCHAR(200) NOT NULL,

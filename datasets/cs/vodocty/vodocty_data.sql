@@ -1,18 +1,18 @@
-/* 
+/*
    This file is public domain.
 
    The data is a matter of public record, and comes from
-   http://hydro.chmi.cz/hpps/op_list.php   
+   http://hydro.chmi.cz/hpps/op_list.php
  */
 
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE toky      CASCADE;
-DROP TABLE stanice   CASCADE; 
-DROP TABLE cleneni   CASCADE;
-DROP TABLE limity_cm CASCADE;
-DROP TABLE vodocty   CASCADE;
+DROP TABLE IF EXISTS toky      CASCADE;
+DROP TABLE IF EXISTS stanice   CASCADE;
+DROP TABLE IF EXISTS cleneni   CASCADE;
+DROP TABLE IF EXISTS limity_cm CASCADE;
+DROP TABLE IF EXISTS vodocty   CASCADE;
 
 --
 -- PostgreSQL database dump
@@ -28,7 +28,7 @@ SET default_tablespace = '';
 SET default_with_oids = false;
 
 --
--- Name: toky; Type: TABLE; Schema: public; Owner: cepek; Tablespace: 
+-- Name: toky; Type: TABLE; Schema: public; Owner: cepek; Tablespace:
 --
 
 CREATE TABLE toky (
@@ -141,7 +141,7 @@ INSERT INTO toky VALUES (186, 'Želivka');
 
 
 --
--- Name: toky_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace: 
+-- Name: toky_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace:
 --
 
 ALTER TABLE ONLY toky
@@ -165,7 +165,7 @@ SET default_tablespace = '';
 SET default_with_oids = false;
 
 --
--- Name: stanice; Type: TABLE; Schema: public; Owner: cepek; Tablespace: 
+-- Name: stanice; Type: TABLE; Schema: public; Owner: cepek; Tablespace:
 --
 
 CREATE TABLE stanice (
@@ -378,7 +378,7 @@ INSERT INTO stanice VALUES (1143, 'Žleby');
 
 
 --
--- Name: stanice_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace: 
+-- Name: stanice_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace:
 --
 
 ALTER TABLE ONLY stanice
@@ -402,7 +402,7 @@ SET default_tablespace = '';
 SET default_with_oids = false;
 
 --
--- Name: cleneni; Type: TABLE; Schema: public; Owner: cepek; Tablespace: 
+-- Name: cleneni; Type: TABLE; Schema: public; Owner: cepek; Tablespace:
 --
 
 CREATE TABLE cleneni (
@@ -653,7 +653,7 @@ SET default_tablespace = '';
 SET default_with_oids = false;
 
 --
--- Name: limity_cm; Type: TABLE; Schema: public; Owner: cepek; Tablespace: 
+-- Name: limity_cm; Type: TABLE; Schema: public; Owner: cepek; Tablespace:
 --
 
 CREATE TABLE limity_cm (
@@ -880,7 +880,7 @@ SET default_tablespace = '';
 SET default_with_oids = false;
 
 --
--- Name: vodocty; Type: TABLE; Schema: public; Owner: cepek; Tablespace: 
+-- Name: vodocty; Type: TABLE; Schema: public; Owner: cepek; Tablespace:
 --
 
 CREATE TABLE vodocty (
@@ -2750,7 +2750,7 @@ INSERT INTO vodocty VALUES (195, 1190, '2007-09-07 19:00:00', 222);
 
 
 --
--- Name: vodocty_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace: 
+-- Name: vodocty_pkey; Type: CONSTRAINT; Schema: public; Owner: cepek; Tablespace:
 --
 
 ALTER TABLE ONLY vodocty
@@ -2776,4 +2776,3 @@ ALTER TABLE ONLY vodocty
 --
 -- PostgreSQL database dump complete
 --
-

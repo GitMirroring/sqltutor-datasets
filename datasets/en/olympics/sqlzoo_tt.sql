@@ -6,7 +6,7 @@
  */
 
 
-DROP   VIEW sqltutor_data.ttmd;
+DROP   VIEW IF EXISTS sqltutor_data.ttmd;
 CREATE VIEW sqltutor_data.ttmd (games, color, team, country)
 AS
 SELECT DISTINCT year, medal,
@@ -24,7 +24,7 @@ SELECT DISTINCT year, medal,
    AND event='doubles Men';
 
 
-DROP   VIEW sqltutor_data.team;
+DROP   VIEW IF EXISTS sqltutor_data.team;
 CREATE VIEW sqltutor_data.team(id, name)
 AS
 SELECT 1000*((year-1873)%10)
@@ -41,7 +41,7 @@ SELECT 1000*((year-1873)%10)
    AND event='doubles Men';
 
 
-DROP   VIEW sqltutor_data.ttms;
+DROP   VIEW IF EXISTS sqltutor_data.ttms;
 CREATE VIEW sqltutor_data.ttms(games, color, who, country)
 AS
 SELECT year, medal, upper(surname) || ', ' || forename, country_code
@@ -52,7 +52,7 @@ SELECT year, medal, upper(surname) || ', ' || forename, country_code
    AND event='singles Men';
 
 
-DROP   VIEW sqltutor_data.ttws;
+DROP   VIEW IF EXISTS sqltutor_data.ttws;
 CREATE VIEW sqltutor_data.ttws(games, color, who, country)
 AS
 SELECT year, medal, upper(surname) || ', ' || forename, country_code
@@ -63,14 +63,14 @@ SELECT year, medal, upper(surname) || ', ' || forename, country_code
    AND event='singles Women';
 
 
-DROP   VIEW sqltutor_data.games;
+DROP   VIEW IF EXISTS sqltutor_data.games;
 CREATE VIEW sqltutor_data.games(year, city, country)
 AS
 SELECT year, city, country_code
   FROM sqltutor_data.olympics;
 
 
-DROP   VIEW sqltutor_data.country;
+DROP   VIEW IF EXISTS sqltutor_data.country;
 CREATE VIEW sqltutor_data.country(id, name)
 AS
 SELECT country_code, country

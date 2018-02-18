@@ -8,7 +8,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE staty CASCADE;
+DROP TABLE IF EXISTS staty CASCADE;
 
 CREATE TABLE staty (
     stat     VARCHAR(40),

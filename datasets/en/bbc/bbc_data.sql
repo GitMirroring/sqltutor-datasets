@@ -1,4 +1,4 @@
-/* 
+/*
    This file is public domain.
 
    The data is a matter of public record, and comes from
@@ -9,17 +9,17 @@
 SET search_path TO sqltutor_data;
 
 --- createbbc, 1, 50
-DROP TABLE bbc; 
+DROP TABLE IF EXISTS bbc;
 CREATE TABLE bbc(
    name VARCHAR(50) NOT NULL
    ,region VARCHAR(60)
-   ,area DECIMAL(10) 		
-   ,population DECIMAL(11)	
-   ,gdp DECIMAL(14)		
+   ,area DECIMAL(10)
+   ,population DECIMAL(11)
+   ,gdp DECIMAL(14)
    ,PRIMARY KEY (name)
    );
 CREATE INDEX bbc_region ON bbc(region);
-GRANT SELECT ON bbc TO PUBLIC;	
+GRANT SELECT ON bbc TO PUBLIC;
 
 --- tabbbc, 1, 50
 insert into bbc values ('Afghanistan','South Asia',652225,26000000,NULL);

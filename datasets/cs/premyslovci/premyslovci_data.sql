@@ -8,7 +8,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE premyslovci CASCADE;
+DROP TABLE IF EXISTS premyslovci CASCADE;
 
 CREATE TABLE premyslovci (
     id integer PRIMARY KEY,

@@ -9,9 +9,9 @@
 SET search_path TO sqltutor_data;
 
 --- createmovie, 1, 50
-DROP TABLE casting;
-DROP TABLE movie;
-DROP TABLE actor;
+DROP TABLE IF EXISTS casting CASCADE;
+DROP TABLE IF EXISTS movie   CASCADE;
+DROP TABLE IF EXISTS actor   CASCADE;
 
 CREATE TABLE actor
 (id INTEGER NOT NULL

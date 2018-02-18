@@ -1,4 +1,4 @@
-DROP   VIEW sqltutor_data.laureati;
+DROP VIEW IF EXISTS sqltutor_data.laureati;
 CREATE VIEW sqltutor_data.laureati (rok, obor, laureat)
 AS
 SELECT year, CASE subject

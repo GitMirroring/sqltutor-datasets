@@ -6,8 +6,8 @@
  */
 
 
-DROP TABLE sqltutor_data.zastavky CASCADE;
-DROP TABLE sqltutor_data.linky    CASCADE;
+DROP TABLE IF EXISTS sqltutor_data.zastavky CASCADE;
+DROP TABLE IF EXISTS sqltutor_data.linky    CASCADE;
 
 CREATE TABLE sqltutor_data.zastavky (
         id       INTEGER PRIMARY KEY,

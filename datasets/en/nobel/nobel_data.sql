@@ -10,7 +10,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE nobel CASCADE;
+DROP TABLE IF EXISTS nobel CASCADE;
 CREATE TABLE nobel(
    year INT,
    subject VARCHAR(15) check (subject in ('Medicine', 'Chemistry', 'Physics',

@@ -8,7 +8,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE unesco_wh CASCADE;
+DROP TABLE IF EXISTS unesco_wh CASCADE;
 
 CREATE TABLE unesco_wh (
    description  VARCHAR(200) NOT NULL,

@@ -16,7 +16,7 @@ SELECT insert_question('ttms', 1201, 1, 'cs',
 Show the athelete (who) and the country name for medal winners in
 2000. */
 $$
-Stolní tenis (singly muži): 
+Stolní tenis (singly muži):
 Uveďte zemi a atlety (who), kteří získali olympijskou medaili v roce 2000.
 $$
 );
@@ -25,7 +25,7 @@ $$
 the color of the medal for the medal winners from 'Sweden'. */
 SELECT insert_question('ttms', 1202, 1, 'cs',
 $$
-Stolní tenis (singly muži): 
+Stolní tenis (singly muži):
 Kteří olympionici ze Švédska ('Sweden') získal medaili a jakou?
 $$
 );
@@ -35,7 +35,7 @@ $$
 which ''China'' won a ''gold'' medal. */
 SELECT insert_question('ttms', 1203, 1, 'cs',
 $$
-Stolní tenis (singly muži): 
+Stolní tenis (singly muži):
 Uveďte roky, ve kterých Čína ('China') získala zlatou medaili ('gold').
 $$
 );
@@ -44,27 +44,29 @@ $$
 Show who won medals in the ''Barcelona'' games.*/
 SELECT insert_question('ttws', 1204, 1, 'cs',
 $$
-Stolní tenis (singly ženy): 
+Stolní tenis (singly ženy):
 Kdo získal medaile na olympiádě v Barceloně?
 $$
 );
 
-/* Women''s Singles Table Tennis Olympics Database: Show which city
-''CHEN, Jing'' won medals. Show the city and the medal color. */
-SELECT insert_question('ttws', 1205, 1, 'cs',
-$$
-Stolní tenis (singly ženy): 
-Na kterých olympijských hrách získala 'CHEN, Jing' medaili?
-Uveďte město a medaili.
-$$
-);
+-- ambiquious
+--
+-- /* Women''s Singles Table Tennis Olympics Database: Show which city
+-- ''CHEN, Jing'' won medals. Show the city and the medal color. */
+-- SELECT insert_question('ttws', 1205, 1, 'cs',
+-- $$
+-- Stolní tenis (singly ženy):
+-- Na kterých olympijských hrách získala 'CHEN, Jing' medaili?
+-- Uveďte město a medaili.
+-- $$
+-- );
 
 
 /* Women''s Singles Table Tennis Olympics Database:
 Show who won the gold medal and the city. */
 SELECT insert_question('ttws', 1206, 1, 'cs',
 $$
-Stolní tenis (singly ženy): 
+Stolní tenis (singly ženy):
 Uveďte kdo získal zlato a ve kterém městě.
 $$
 );
@@ -108,7 +110,7 @@ BEGIN;
 /* Table Tennis (singles Men):
 Show the athelete and the country name for medal winners in
 2000. */
-SELECT insert_question('olympics', 1, 1, 'cs', 
+SELECT insert_question('olympics', 1, 1, 'cs',
 $$
 Discipline Table Tennis (event singles Men):
 Uveďte zemi a atlety (who), kteří získali olympijské medaile v roce 2000.
@@ -127,7 +129,7 @@ $$
 
 /* Table Tennis (singles Men):
 Show the years in which ''China'' won a ''gold'' medal. */
-SELECT insert_question('olympics', 3, 1, 'cs', 
+SELECT insert_question('olympics', 3, 1, 'cs',
 $$
 Discipline Table Tennis (event singles Men):
 Uveďte roky, ve kterých Čína ('China') získala zlatou medaili ('gold').
@@ -136,7 +138,7 @@ $$
 
 /* Table Tennis (singles Women):
 Show who won medals in the ''Barcelona'' olympics. */
-SELECT insert_question('olympics', 4, 1, 'cs', 
+SELECT insert_question('olympics', 4, 1, 'cs',
 $$
 Discipline Table Tennis (event singles Women):
 Kdo získal medaile na olympiádě v Barceloně?
@@ -148,14 +150,14 @@ medals. Show the city and the medal color. */
 SELECT insert_question('olympics', 5, 1, 'cs',
 $$
 Discipline Table Tennis (event singles Women):
-Na kterých olympijských hrách získala 'Chen, Jing' medaili? 
+Na kterých olympijských hrách získala 'Chen, Jing' medaili?
 Uveďte město a medaili.
 $$
 );
 
 
 /* Show who won the gold medal and the city. */
-SELECT insert_question('olympics', 6, 1, 'cs', 
+SELECT insert_question('olympics', 6, 1, 'cs',
 $$
 Discipline Table Tennis (event singles Women):
 Uveďte kdo získal zlato a ve kterém městě.

@@ -8,7 +8,7 @@
 
 SET search_path TO sqltutor_data;
 
-DROP TABLE letecke_spolecnosti CASCADE;
+DROP TABLE IF EXISTS letecke_spolecnosti CASCADE;
 
 CREATE TABLE letecke_spolecnosti (
     id          INTEGER PRIMARY KEY,
@@ -19,7 +19,7 @@ CREATE TABLE letecke_spolecnosti (
     zalozeno    INTEGER
 );
 
-DROP TABLE letecke_flotily CASCADE;
+DROP TABLE IF EXISTS letecke_flotily CASCADE;
 
 CREATE TABLE letecke_flotily (
     spolecnost_id  INTEGER REFERENCES letecke_spolecnosti(id),
