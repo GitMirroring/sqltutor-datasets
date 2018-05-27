@@ -2,9 +2,10 @@
    International License.
 
    ---------------------------------------------------------------------------
-   Copyright (c) 2017 by Burkhardt Renz. All rights reserved.
+   Copyright (c) 2017 - 2018 by Burkhardt Renz. All rights reserved.
    Database Wein with SQLTutor
-   $Id: wein-tutor.sql 4255 2017-12-06 08:02:17Z br $
+	 2017-12-06 first revision
+	 2018-05-25 bug fixes
    ---------------------------------------------------------------------------
 */
 
@@ -165,7 +166,7 @@ select insert_problem ('wein', 10, 4, 'select');
 
 select insert_question('wein', 10, 1, 'de',
 $$
-Ermitteln Sie alle Angaben zu Weißweinen oder Rotweinen,
+Ermitteln Sie alle Angaben zu beliebigen Weißweinen oder Rotweinen,
 die weniger als 15 Euro kosten.
 $$);
 
@@ -173,7 +174,7 @@ select insert_answer('wein', 10, 1,
 $$
 SELECT *
 FROM Artikel
-WHERE Farbe = 'weiß' OR Farbe = 'rot' AND Preis < 15.00
+WHERE Farbe = 'weiß' OR (Farbe = 'rot' AND Preis < 15.00)
 $$);
 
 select insert_problem ('wein', 11, 4, 'select');
@@ -195,7 +196,7 @@ select insert_problem ('wein', 12, 4, 'select');
 select insert_question('wein', 12, 1, 'de',
 $$
 Ermitteln Sie alle Angaben zu den Weinen aus den
-Jahrgängen 2004 - 2006
+Jahrgängen 2004 - 2006.
 $$);
 
 select insert_answer('wein', 12, 1,
@@ -315,7 +316,7 @@ $$
 Ermitteln Sie Bezeichnung und Preis des teuersten Artikels.
 $$);
 
-select insert_answer('wein', 19, 1,
+select insert_answer('wein', 20, 1,
 $$
 SELECT Bez, Preis
 FROM Artikel
@@ -330,7 +331,7 @@ Wieviele Weine pro Farbe sind im Angebot? Erstellen Sie ein Ergebnis mit
 Farbe und Anzahl.
 $$);
 
-select insert_answer('wein', 20, 1,
+select insert_answer('wein', 21, 1,
 $$
 SELECT Farbe, count(ArtNr)
 FROM Artikel
@@ -383,6 +384,7 @@ $$
 SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr
 FROM Kunde CROSS JOIN Auftrag
 $$);
+
 select insert_answer('wein', 24, 2,
 $$
 SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr
@@ -394,7 +396,7 @@ select insert_problem ('wein', 25, 2, 'join');
 select insert_question('wein', 25, 1, 'de',
 $$
 Ermitteln Sie KndNr, Name von Kunde und AuftrNr, Datum von Auftrag
-von den Kombinationen von Kunde und Auftrag, bei denen der Kunden den
+von den Kombinationen von Kunde und Auftrag, bei denen der Kunde den
 Auftrag tatsächlich gestellt hat.
 $$);
 
@@ -421,8 +423,8 @@ select insert_problem ('wein', 26, 3, 'join');
 
 select insert_question('wein', 26, 1, 'de',
 $$
-Ermitteln Sie ArtNr, Bez, Weingut und Jahrgang aller Wein des Auftrags mit
-der Auftrnr 1003.
+Ermitteln Sie ArtNr, Bez, Weingut und Jahrgang aller Weine des Auftrags mit
+der AuftrNr 1003.
 $$);
 
 select insert_answer('wein', 26, 1,
@@ -453,7 +455,7 @@ select insert_problem ('wein', 28, 6, 'join');
 select insert_question('wein', 28, 1, 'de',
 $$
 Ermitteln Sie Name und Vorname des Kunden, sowie Anzahl und Bez der Weine
-von Auftrag mit AuftrNr 1001.
+des Auftrags mit der AuftrNr 1001.
 $$);
 
 select insert_answer('wein', 28, 1,
@@ -487,7 +489,7 @@ select insert_problem ('wein', 30, 10, 'join');
 select insert_question('wein', 30, 1, 'de',
 $$
 Ermitteln Sie Name, Vorname und Adresse aller Kunden, die denselben Namen
-und Vornamen haben, aber verscheidene Adressen.
+und Vornamen haben, aber verschiedene Adressen.
 $$);
 
 select insert_answer('wein', 30, 1,
@@ -526,7 +528,7 @@ select insert_problem ('wein', 32, 10, 'join');
 select insert_question('wein', 32, 1, 'de',
 $$
 Ermitteln Sie eine Liste der Auftragsnummern mit der Anzahl der Rotweine
-im Auftrag, sofern diese größer als 10 war.
+im Auftrag, sofern diese größer als 10 ist.
 $$);
 
 select insert_answer('wein', 32, 1,
@@ -575,7 +577,7 @@ select insert_problem ('wein', 35, 1, 'outer join');
 select insert_question('wein', 35, 1, 'de',
 $$
 Wieviele Datensätze hat das kartesische Produkt der Tabellen Kunde und
-Artikel?
+Auftrag?
 $$);
 
 select insert_answer('wein', 35, 1,
@@ -718,7 +720,7 @@ select insert_problem ('wein', 44, 4, 'nested statements');
 
 select insert_question('wein', 44, 1, 'de',
 $$
-Ermitteln Sie KNdNr, Name, Vorname und Ort der Kunden, die noch keinen
+Ermitteln Sie KndNr, Name, Vorname und Ort der Kunden, die noch keinen
 Auftrag erteilt haben.
 $$);
 
