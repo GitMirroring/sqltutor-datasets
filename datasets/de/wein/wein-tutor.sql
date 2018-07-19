@@ -746,15 +746,15 @@ FROM Kunde
 WHERE NOT EXISTS (SELECT * FROM Auftrag WHERE Auftrag.KndNr = Kunde.KndNr)
 $$);
 
-select insert_problem ('wein', 44, 10, 'nested statements');
+select insert_problem ('wein', 45, 10, 'nested statements');
 
-select insert_question('wein', 44, 1, 'de',
+select insert_question('wein', 45, 1, 'de',
 $$
 Ermitteln Sie Bez, Weingut, Jahrgang und Farbe des ältesten Jahrgangs jeder
 Farbe.
 $$);
 
-select insert_answer('wein', 44, 1,
+select insert_answer('wein', 45, 1,
 $$
 SELECT A.Bez, A.Weingut, A.Jahrgang, A.Farbe
 FROM Artikel A
