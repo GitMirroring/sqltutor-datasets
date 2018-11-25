@@ -143,7 +143,7 @@ WITH RECURSIVE predci (n, id, otec, matka, jmeno, rod) AS (
      WHERE  jmeno='Václav'
      UNION ALL
      SELECT n+1, p.id, p.otec, p.matka, p.jmeno, p.rod
-     FROM   xpremyslovci AS p
+     FROM   premyslovci AS p
      JOIN   predci
             ON p.id IN (predci.otec, predci.matka)
      -- WHERE  n < 2 -- prarodice,
