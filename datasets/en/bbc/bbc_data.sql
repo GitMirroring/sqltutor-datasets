@@ -22,199 +22,197 @@ CREATE INDEX bbc_region ON bbc(region);
 GRANT SELECT ON bbc TO PUBLIC;
 
 --- tabbbc, 1, 50
-insert into bbc values ('Afghanistan','South Asia',652225,26000000,NULL);
-insert into bbc values ('Albania','Europe',28728,3200000,6656000000);
-insert into bbc values ('Algeria','Middle East',2400000,32900000,75012000000);
-insert into bbc values ('Andorra','Europe',468,64000,NULL);
-insert into bbc values ('Angola','Africa',1250000,14500000,14935000000);
-insert into bbc values ('Antigua and Barbuda','Americas',442,77000,770000000);
-insert into bbc values ('Argentina','South America',2800000,39300000,146196000000);
-insert into bbc values ('Armenia','Europe',29743,3000000,3360000000);
-insert into bbc values ('Australia','Asia-Pacific',7700000,20300000,546070000000);
-insert into bbc values ('Austria','Europe',83871,8100000,261630000000);
-insert into bbc values ('Azerbaijan','Europe',86600,8500000,NULL);
-insert into bbc values ('Bahamas','Americas',13939,321000,4789320000);
-insert into bbc values ('Bahrain','Middle East',717,754000,9357140000);
-insert into bbc values ('Bangladesh','South Asia',143998,152600000,67144000000);
-insert into bbc values ('Barbados','Americas',430,272000,2518720000);
-insert into bbc values ('Belarus','Europe',207595,9800000,20776000000);
-insert into bbc values ('Belgium','Europe',30528,10300000,319609000000);
-insert into bbc values ('Belize','Americas',22965,266000,NULL);
-insert into bbc values ('Benin','Africa',112622,7100000,3763000000);
-insert into bbc values ('Bhutan','South Asia',38364,2400000,1824000000);
-insert into bbc values ('Bolivia','South America',1100000,9100000,NULL);
-insert into bbc values ('Bosnia-Hercegovina','Europe',51129,4200000,8568000000);
-insert into bbc values ('Botswana','Africa',581730,1800000,7812000000);
-insert into bbc values ('Brazil','South America',8550000,182800000,564852000000);
-insert into bbc values ('Brunei','Asia-Pacific',5765,374000,NULL);
-insert into bbc values ('Bulgaria','Europe',110994,7800000,21372000000);
-insert into bbc values ('Burkina Faso','Africa',274200,13800000,4968000000);
-insert into bbc values ('Burma','Asia-Pacific',676552,50700000,NULL);
-insert into bbc values ('Burundi','Africa',27816,7300000,NULL);
-insert into bbc values ('Cambodia','Asia-Pacific',181035,14800000,4736000000);
-insert into bbc values ('Cameroon','Africa',465458,16600000,13280000000);
-insert into bbc values ('Canada','North America',9900000,32000000,908480000000);
-insert into bbc values ('Cape Verde','Africa',4033,482000,853140000);
-insert into bbc values ('Central African Republic','Africa',622984,3900000,NULL);
-insert into bbc values ('Chad','Africa',1280000,9100000,2366000000);
-insert into bbc values ('Chile','South America',756096,16200000,79542000000);
-insert into bbc values ('China','Asia-Pacific',9600000,1300000000,1677000000000);
-insert into bbc values ('Colombia','South America',1140000,45600000,NULL);
-insert into bbc values ('Comoros','Africa',1862,812000,NULL);
-insert into bbc values ('Costa Rica','Americas',51100,4300000,NULL);
-insert into bbc values ('Croatia','Europe',56594,4400000,28996000000);
-insert into bbc values ('Cuba','Americas',110860,11300000,NULL);
-insert into bbc values ('Cyprus','Europe',9250,807000,14187060000);
-insert into bbc values ('Czech Republic','Europe',78866,10200000,93330000000);
-insert into bbc values ('Democratic Republic of Congo','Africa',2340000,56000000,6720000000);
-insert into bbc values ('Denmark','Europe',43098,5400000,219510000000);
-insert into bbc values ('Djibouti','Africa',23200,721000,NULL);
-insert into bbc values ('Dominica','Americas',751,71000,259150000);
-insert into bbc values ('Dominican Republic','Americas',48072,9000000,NULL);
-insert into bbc values ('East Timor','Asia-Pacific',14609,857000,NULL);
---- tabbbc, 51, 50
-insert into bbc values ('Ecuador','South America',272045,13400000,NULL);
-insert into bbc values ('Egypt','Middle East',1000000,74900000,98119000000);
-insert into bbc values ('El Salvador','Americas',21041,6700000,15745000000);
-insert into bbc values ('Equatorial Guinea','Africa',28051,521000,484530000);
-insert into bbc values ('Eritrea','Africa',117400,4561599,NULL);
-insert into bbc values ('Estonia','Europe',45227,1300000,9113000000);
-insert into bbc values ('Ethiopia','Africa',1130000,74200000,8162000000);
-insert into bbc values ('Fiji','Asia-Pacific',18376,854000,NULL);
-insert into bbc values ('Finland','Europe',338145,5200000,170508000000);
-insert into bbc values ('Former Yugoslav Republic of Macedonia','Europe',25713,2000000,4700000000);
-insert into bbc values ('France','Europe',543965,60700000,1826463000000);
-insert into bbc values ('Gabon','Africa',267667,1400000,NULL);
-insert into bbc values ('Georgia','Europe',69700,5000000,5200000000);
-insert into bbc values ('Germany','Europe',357027,82500000,2484900000000);
-insert into bbc values ('Ghana','Africa',238533,21800000,8284000000);
-insert into bbc values ('Greece','Europe',131957,11000000,182710000000);
-insert into bbc values ('Grenada','Americas',344,103000,NULL);
-insert into bbc values ('Guatemala','Americas',108890,13000000,NULL);
-insert into bbc values ('Guinea','Africa',245857,8800000,4048000000);
-insert into bbc values ('Guinea-Bissau','Africa',36125,1600000,256000000);
-insert into bbc values ('Guyana','South America',214969,768000,NULL);
-insert into bbc values ('Haiti','Americas',27750,8500000,NULL);
-insert into bbc values ('Honduras','Americas',112492,7200000,7416000000);
-insert into bbc values ('Hungary','Europe',93030,9800000,81046000000);
-insert into bbc values ('Iceland','Europe',103000,294000,11354280000);
-insert into bbc values ('India','South Asia',3100000,1100000000,682000000000);
-insert into bbc values ('Indonesia','Asia-Pacific',1900000,225300000,256842000000);
-insert into bbc values ('Iran','Middle East',1650000,70700000,162610000000);
-insert into bbc values ('Iraq','Middle East',438317,26500000,NULL);
-insert into bbc values ('Ireland','Europe',70182,4000000,137120000000);
-insert into bbc values ('Israel and Palestinian territories','Middle East',20770,3800000,4256000000);
-insert into bbc values ('Italy','Europe',301338,57200000,1494064000000);
-insert into bbc values ('Ivory Coast','Africa',322462,17100000,13167000000);
-insert into bbc values ('Jamaica','Americas',10991,2700000,7830000000);
-insert into bbc values ('Japan','Asia-Pacific',377864,127900000,4755322000000);
-insert into bbc values ('Jordan','Middle East',89342,5700000,12198000000);
-insert into bbc values ('Kazakhstan','Asia-Pacific',2700000,15400000,NULL);
-insert into bbc values ('Kenya','Africa',582646,32800000,15088000000);
-insert into bbc values ('Kiribati','Asia-Pacific',810,85000,82450000);
-insert into bbc values ('Kuwait','Middle East',17818,2700000,48519000000);
-insert into bbc values ('Kyrgyzstan','Asia-Pacific',199900,5300000,NULL);
-insert into bbc values ('Laos','Asia-Pacific',236800,5900000,2301000000);
-insert into bbc values ('Latvia','Europe',64589,2300000,NULL);
-insert into bbc values ('Lebanon','Middle East',10452,3800000,18924000000);
-insert into bbc values ('Lesotho','Africa',30355,1800000,1332000000);
-insert into bbc values ('Liberia','Africa',99067,3600000,396000000);
-insert into bbc values ('Libya','Africa',1770000,5800000,25810000000);
-insert into bbc values ('Liechtenstein','Europe',160,34000,NULL);
-insert into bbc values ('Lithuania','Europe',65300,3400000,19516000000);
-insert into bbc values ('Luxembourg','Europe',2586,465000,26146950000);
---- tabbbc, 101, 50
-insert into bbc values ('Madagascar','Africa',587041,18400000,5520000000);
-insert into bbc values ('Malawi','Africa',118484,12600000,2142000000);
-insert into bbc values ('Malaysia','Asia-Pacific',329847,25300000,NULL);
-insert into bbc values ('Mali','Africa',1250000,13800000,4968000000);
-insert into bbc values ('Malta','Europe',316,397000,4863250000);
-insert into bbc values ('Marshall Islands','Asia-Pacific',181,57000,135090000);
-insert into bbc values ('Mauritania','Middle East',1040000,3100000,1302000000);
-insert into bbc values ('Mauritius','Africa',2040,1200000,5568000000);
-insert into bbc values ('Mexico','North America',1960000,106400000,720328000000);
-insert into bbc values ('Micronesia','Asia-Pacific',700,111000,NULL);
-insert into bbc values ('Moldova','Europe',33800,4300000,3053000000);
-insert into bbc values ('Monaco','Europe',2,32000,NULL);
-insert into bbc values ('Mongolia','Asia-Pacific',1560000,2700000,NULL);
-insert into bbc values ('Morocco','Middle East',710850,31600000,48032000000);
-insert into bbc values ('Mozambique','Africa',812379,19500000,4875000000);
-insert into bbc values ('Namibia','Africa',824292,2000000,4740000000);
-insert into bbc values ('Nauru','Asia-Pacific',21,9900,NULL);
-insert into bbc values ('Nepal','South Asia',147181,26300000,6838000000);
-insert into bbc values ('New Zealand','Asia-Pacific',270534,4000000,81240000000);
-insert into bbc values ('Nicaragua','Americas',120254,5700000,4503000000);
-insert into bbc values ('Niger','Africa',1270000,12900000,2967000000);
-insert into bbc values ('Nigeria','Africa',923768,130200000,50778000000);
-insert into bbc values ('North Korea','Asia-Pacific',122762,22900000,NULL);
-insert into bbc values ('Norway','Europe',323759,4600000,239338000000);
-insert into bbc values ('Oman','Middle East',309500,3000000,23670000000);
-insert into bbc values ('Pakistan','South Asia',796095,161100000,96660000000);
-insert into bbc values ('Palau','Asia-Pacific',508,20000,NULL);
-insert into bbc values ('Panama','Americas',75517,3200000,NULL);
-insert into bbc values ('Papua New Guinea','Asia-Pacific',462840,5900000,3422000000);
-insert into bbc values ('Paraguay','South America',406752,6200000,NULL);
-insert into bbc values ('Peru','South America',1280000,28000000,NULL);
-insert into bbc values ('Poland','Europe',312685,38500000,234465000000);
-insert into bbc values ('Portugal','Europe',92345,10500000,150675000000);
-insert into bbc values ('Qatar','Middle East',11437,628000,NULL);
-insert into bbc values ('Republic of Congo','Africa',342000,3039126,NULL);
-insert into bbc values ('Romania','Europe',238391,22200000,64824000000);
-insert into bbc values ('Russia','Europe',17000000,141500000,482515000000);
-insert into bbc values ('Rwanda','Africa',26338,8600000,1892000000);
-insert into bbc values ('Samoa','Asia-Pacific',2831,182000,NULL);
-insert into bbc values ('San Marino','Europe',61,27000,NULL);
-insert into bbc values ('Sao Tome and Principe','Africa',1001,169000,62530000);
-insert into bbc values ('Saudi Arabia','Middle East',2240000,25600000,267008000000);
-insert into bbc values ('Senegal','Africa',196722,10600000,7102000000);
-insert into bbc values ('Serbia and Montenegro','Europe',102173,10500000,27510000000);
-insert into bbc values ('Seychelles','Africa',455,76000,NULL);
-insert into bbc values ('Sierra Leone','Africa',71740,5300000,1060000000);
-insert into bbc values ('Singapore','Asia-Pacific',660,4400000,106568000000);
-insert into bbc values ('Slovakia','Europe',49033,5400000,34992000000);
-insert into bbc values ('Slovenia','Europe',20273,2000000,29620000000);
-insert into bbc values ('Solomon Islands','Asia-Pacific',27556,504000,277200000);
---- tabbbc, 151, 50
-insert into bbc values ('Somalia','Africa',637657,10700000,NULL);
-insert into bbc values ('South Africa','Africa',1220000,45300000,164439000000);
-insert into bbc values ('South Korea','Asia-Pacific',99313,48200000,673836000000);
-insert into bbc values ('Spain','Europe',505988,44100000,935361000000);
-insert into bbc values ('Sri Lanka','South Asia',65610,19400000,19594000000);
-insert into bbc values ('St Kitts and Nevis','Americas',269,46000,NULL);
-insert into bbc values ('St Lucia','Americas',616,152000,655120000);
-insert into bbc values ('St Vincent and the Grenadines','Americas',389,121000,441650000);
-insert into bbc values ('Sudan','Middle East',2500000,35000000,18550000000);
-insert into bbc values ('Surinam','South America',163265,442000,NULL);
-insert into bbc values ('Swaziland','Africa',17364,1100000,1826000000);
-insert into bbc values ('Sweden','Europe',449964,8900000,318353000000);
-insert into bbc values ('Switzerland','Europe',41284,7100000,342433000000);
-insert into bbc values ('Syria','Middle East',185180,18600000,22134000000);
-insert into bbc values ('Taiwan','Asia-Pacific',36188,22700000,302364000000);
-insert into bbc values ('Tajikistan','Asia-Pacific',143100,6300000,NULL);
-insert into bbc values ('Tanzania','Africa',945087,38400000,NULL);
-insert into bbc values ('Thailand','Asia-Pacific',513115,64100000,162814000000);
-insert into bbc values ('The Gambia','Africa',11295,1500000,NULL);
-insert into bbc values ('The Maldives','South Asia',298,338000,848380000);
-insert into bbc values ('The Netherlands','Europe',41864,16300000,516710000000);
-insert into bbc values ('The Philippines','Asia-Pacific',300000,82800000,96876000000);
-insert into bbc values ('Togo','Africa',56785,5100000,1938000000);
-insert into bbc values ('Tonga','Asia-Pacific',748,106000,NULL);
-insert into bbc values ('Trinidad and Tobago','Americas',5128,1300000,NULL);
-insert into bbc values ('Tunisia','Middle East',164150,10000000,26300000000);
-insert into bbc values ('Turkey','Europe',779452,73300000,274875000000);
-insert into bbc values ('Turkmenistan','Asia-Pacific',488100,5000000,NULL);
-insert into bbc values ('Tuvalu','Asia-Pacific',26,10000,NULL);
-insert into bbc values ('Uganda','Africa',241038,27600000,7452000000);
-insert into bbc values ('Ukraine','Europe',603700,47800000,60228000000);
-insert into bbc values ('United Arab Emirates','Middle East',77700,3100000,NULL);
-insert into bbc values ('United Kingdom','Europe',242514,59600000,2022824000000);
-insert into bbc values ('United States of America','North America',9800000,295000000,12213000000000);
-insert into bbc values ('Uruguay','South America',176215,3500000,NULL);
-insert into bbc values ('Uzbekistan','Asia-Pacific',447400,26900000,NULL);
-insert into bbc values ('Vanuatu','Asia-Pacific',12190,222000,297480000);
-insert into bbc values ('Vatican','Europe',0,NULL,NULL);
-insert into bbc values ('Venezuela','South America',881050,26600000,NULL);
-insert into bbc values ('Vietnam','Asia-Pacific',329247,83600000,45980000000);
-insert into bbc values ('Yemen','Middle East',536869,21500000,12255000000);
-insert into bbc values ('Zambia','Africa',752614,11000000,4950000000);
-insert into bbc values ('Zimbabwe','Africa',390759,12900000,6192000000);
+insert into bbc (name, region, area, population, gdp) values
+   ('Afghanistan','South Asia',652225,26000000,NULL),
+   ('Albania','Europe',28728,3200000,6656000000),
+   ('Algeria','Middle East',2400000,32900000,75012000000),
+   ('Andorra','Europe',468,64000,NULL),
+   ('Angola','Africa',1250000,14500000,14935000000),
+   ('Antigua and Barbuda','Americas',442,77000,770000000),
+   ('Argentina','South America',2800000,39300000,146196000000),
+   ('Armenia','Europe',29743,3000000,3360000000),
+   ('Australia','Asia-Pacific',7700000,20300000,546070000000),
+   ('Austria','Europe',83871,8100000,261630000000),
+   ('Azerbaijan','Europe',86600,8500000,NULL),
+   ('Bahamas','Americas',13939,321000,4789320000),
+   ('Bahrain','Middle East',717,754000,9357140000),
+   ('Bangladesh','South Asia',143998,152600000,67144000000),
+   ('Barbados','Americas',430,272000,2518720000),
+   ('Belarus','Europe',207595,9800000,20776000000),
+   ('Belgium','Europe',30528,10300000,319609000000),
+   ('Belize','Americas',22965,266000,NULL),
+   ('Benin','Africa',112622,7100000,3763000000),
+   ('Bhutan','South Asia',38364,2400000,1824000000),
+   ('Bolivia','South America',1100000,9100000,NULL),
+   ('Bosnia-Hercegovina','Europe',51129,4200000,8568000000),
+   ('Botswana','Africa',581730,1800000,7812000000),
+   ('Brazil','South America',8550000,182800000,564852000000),
+   ('Brunei','Asia-Pacific',5765,374000,NULL),
+   ('Bulgaria','Europe',110994,7800000,21372000000),
+   ('Burkina Faso','Africa',274200,13800000,4968000000),
+   ('Burma','Asia-Pacific',676552,50700000,NULL),
+   ('Burundi','Africa',27816,7300000,NULL),
+   ('Cambodia','Asia-Pacific',181035,14800000,4736000000),
+   ('Cameroon','Africa',465458,16600000,13280000000),
+   ('Canada','North America',9900000,32000000,908480000000),
+   ('Cape Verde','Africa',4033,482000,853140000),
+   ('Central African Republic','Africa',622984,3900000,NULL),
+   ('Chad','Africa',1280000,9100000,2366000000),
+   ('Chile','South America',756096,16200000,79542000000),
+   ('China','Asia-Pacific',9600000,1300000000,1677000000000),
+   ('Colombia','South America',1140000,45600000,NULL),
+   ('Comoros','Africa',1862,812000,NULL),
+   ('Costa Rica','Americas',51100,4300000,NULL),
+   ('Croatia','Europe',56594,4400000,28996000000),
+   ('Cuba','Americas',110860,11300000,NULL),
+   ('Cyprus','Europe',9250,807000,14187060000),
+   ('Czech Republic','Europe',78866,10200000,93330000000),
+   ('Democratic Republic of Congo','Africa',2340000,56000000,6720000000),
+   ('Denmark','Europe',43098,5400000,219510000000),
+   ('Djibouti','Africa',23200,721000,NULL),
+   ('Dominica','Americas',751,71000,259150000),
+   ('Dominican Republic','Americas',48072,9000000,NULL),
+   ('East Timor','Asia-Pacific',14609,857000,NULL),
+   ('Ecuador','South America',272045,13400000,NULL),
+   ('Egypt','Middle East',1000000,74900000,98119000000),
+   ('El Salvador','Americas',21041,6700000,15745000000),
+   ('Equatorial Guinea','Africa',28051,521000,484530000),
+   ('Eritrea','Africa',117400,4561599,NULL),
+   ('Estonia','Europe',45227,1300000,9113000000),
+   ('Ethiopia','Africa',1130000,74200000,8162000000),
+   ('Fiji','Asia-Pacific',18376,854000,NULL),
+   ('Finland','Europe',338145,5200000,170508000000),
+   ('Former Yugoslav Republic of Macedonia','Europe',25713,2000000,4700000000),
+   ('France','Europe',543965,60700000,1826463000000),
+   ('Gabon','Africa',267667,1400000,NULL),
+   ('Georgia','Europe',69700,5000000,5200000000),
+   ('Germany','Europe',357027,82500000,2484900000000),
+   ('Ghana','Africa',238533,21800000,8284000000),
+   ('Greece','Europe',131957,11000000,182710000000),
+   ('Grenada','Americas',344,103000,NULL),
+   ('Guatemala','Americas',108890,13000000,NULL),
+   ('Guinea','Africa',245857,8800000,4048000000),
+   ('Guinea-Bissau','Africa',36125,1600000,256000000),
+   ('Guyana','South America',214969,768000,NULL),
+   ('Haiti','Americas',27750,8500000,NULL),
+   ('Honduras','Americas',112492,7200000,7416000000),
+   ('Hungary','Europe',93030,9800000,81046000000),
+   ('Iceland','Europe',103000,294000,11354280000),
+   ('India','South Asia',3100000,1100000000,682000000000),
+   ('Indonesia','Asia-Pacific',1900000,225300000,256842000000),
+   ('Iran','Middle East',1650000,70700000,162610000000),
+   ('Iraq','Middle East',438317,26500000,NULL),
+   ('Ireland','Europe',70182,4000000,137120000000),
+   ('Israel and Palestinian territories','Middle East',20770,3800000,4256000000),
+   ('Italy','Europe',301338,57200000,1494064000000),
+   ('Ivory Coast','Africa',322462,17100000,13167000000),
+   ('Jamaica','Americas',10991,2700000,7830000000),
+   ('Japan','Asia-Pacific',377864,127900000,4755322000000),
+   ('Jordan','Middle East',89342,5700000,12198000000),
+   ('Kazakhstan','Asia-Pacific',2700000,15400000,NULL),
+   ('Kenya','Africa',582646,32800000,15088000000),
+   ('Kiribati','Asia-Pacific',810,85000,82450000),
+   ('Kuwait','Middle East',17818,2700000,48519000000),
+   ('Kyrgyzstan','Asia-Pacific',199900,5300000,NULL),
+   ('Laos','Asia-Pacific',236800,5900000,2301000000),
+   ('Latvia','Europe',64589,2300000,NULL),
+   ('Lebanon','Middle East',10452,3800000,18924000000),
+   ('Lesotho','Africa',30355,1800000,1332000000),
+   ('Liberia','Africa',99067,3600000,396000000),
+   ('Libya','Africa',1770000,5800000,25810000000),
+   ('Liechtenstein','Europe',160,34000,NULL),
+   ('Lithuania','Europe',65300,3400000,19516000000),
+   ('Luxembourg','Europe',2586,465000,26146950000),
+   ('Madagascar','Africa',587041,18400000,5520000000),
+   ('Malawi','Africa',118484,12600000,2142000000),
+   ('Malaysia','Asia-Pacific',329847,25300000,NULL),
+   ('Mali','Africa',1250000,13800000,4968000000),
+   ('Malta','Europe',316,397000,4863250000),
+   ('Marshall Islands','Asia-Pacific',181,57000,135090000),
+   ('Mauritania','Middle East',1040000,3100000,1302000000),
+   ('Mauritius','Africa',2040,1200000,5568000000),
+   ('Mexico','North America',1960000,106400000,720328000000),
+   ('Micronesia','Asia-Pacific',700,111000,NULL),
+   ('Moldova','Europe',33800,4300000,3053000000),
+   ('Monaco','Europe',2,32000,NULL),
+   ('Mongolia','Asia-Pacific',1560000,2700000,NULL),
+   ('Morocco','Middle East',710850,31600000,48032000000),
+   ('Mozambique','Africa',812379,19500000,4875000000),
+   ('Namibia','Africa',824292,2000000,4740000000),
+   ('Nauru','Asia-Pacific',21,9900,NULL),
+   ('Nepal','South Asia',147181,26300000,6838000000),
+   ('New Zealand','Asia-Pacific',270534,4000000,81240000000),
+   ('Nicaragua','Americas',120254,5700000,4503000000),
+   ('Niger','Africa',1270000,12900000,2967000000),
+   ('Nigeria','Africa',923768,130200000,50778000000),
+   ('North Korea','Asia-Pacific',122762,22900000,NULL),
+   ('Norway','Europe',323759,4600000,239338000000),
+   ('Oman','Middle East',309500,3000000,23670000000),
+   ('Pakistan','South Asia',796095,161100000,96660000000),
+   ('Palau','Asia-Pacific',508,20000,NULL),
+   ('Panama','Americas',75517,3200000,NULL),
+   ('Papua New Guinea','Asia-Pacific',462840,5900000,3422000000),
+   ('Paraguay','South America',406752,6200000,NULL),
+   ('Peru','South America',1280000,28000000,NULL),
+   ('Poland','Europe',312685,38500000,234465000000),
+   ('Portugal','Europe',92345,10500000,150675000000),
+   ('Qatar','Middle East',11437,628000,NULL),
+   ('Republic of Congo','Africa',342000,3039126,NULL),
+   ('Romania','Europe',238391,22200000,64824000000),
+   ('Russia','Europe',17000000,141500000,482515000000),
+   ('Rwanda','Africa',26338,8600000,1892000000),
+   ('Samoa','Asia-Pacific',2831,182000,NULL),
+   ('San Marino','Europe',61,27000,NULL),
+   ('Sao Tome and Principe','Africa',1001,169000,62530000),
+   ('Saudi Arabia','Middle East',2240000,25600000,267008000000),
+   ('Senegal','Africa',196722,10600000,7102000000),
+   ('Serbia and Montenegro','Europe',102173,10500000,27510000000),
+   ('Seychelles','Africa',455,76000,NULL),
+   ('Sierra Leone','Africa',71740,5300000,1060000000),
+   ('Singapore','Asia-Pacific',660,4400000,106568000000),
+   ('Slovakia','Europe',49033,5400000,34992000000),
+   ('Slovenia','Europe',20273,2000000,29620000000),
+   ('Solomon Islands','Asia-Pacific',27556,504000,277200000),
+   ('Somalia','Africa',637657,10700000,NULL),
+   ('South Africa','Africa',1220000,45300000,164439000000),
+   ('South Korea','Asia-Pacific',99313,48200000,673836000000),
+   ('Spain','Europe',505988,44100000,935361000000),
+   ('Sri Lanka','South Asia',65610,19400000,19594000000),
+   ('St Kitts and Nevis','Americas',269,46000,NULL),
+   ('St Lucia','Americas',616,152000,655120000),
+   ('St Vincent and the Grenadines','Americas',389,121000,441650000),
+   ('Sudan','Middle East',2500000,35000000,18550000000),
+   ('Surinam','South America',163265,442000,NULL),
+   ('Swaziland','Africa',17364,1100000,1826000000),
+   ('Sweden','Europe',449964,8900000,318353000000),
+   ('Switzerland','Europe',41284,7100000,342433000000),
+   ('Syria','Middle East',185180,18600000,22134000000),
+   ('Taiwan','Asia-Pacific',36188,22700000,302364000000),
+   ('Tajikistan','Asia-Pacific',143100,6300000,NULL),
+   ('Tanzania','Africa',945087,38400000,NULL),
+   ('Thailand','Asia-Pacific',513115,64100000,162814000000),
+   ('The Gambia','Africa',11295,1500000,NULL),
+   ('The Maldives','South Asia',298,338000,848380000),
+   ('The Netherlands','Europe',41864,16300000,516710000000),
+   ('The Philippines','Asia-Pacific',300000,82800000,96876000000),
+   ('Togo','Africa',56785,5100000,1938000000),
+   ('Tonga','Asia-Pacific',748,106000,NULL),
+   ('Trinidad and Tobago','Americas',5128,1300000,NULL),
+   ('Tunisia','Middle East',164150,10000000,26300000000),
+   ('Turkey','Europe',779452,73300000,274875000000),
+   ('Turkmenistan','Asia-Pacific',488100,5000000,NULL),
+   ('Tuvalu','Asia-Pacific',26,10000,NULL),
+   ('Uganda','Africa',241038,27600000,7452000000),
+   ('Ukraine','Europe',603700,47800000,60228000000),
+   ('United Arab Emirates','Middle East',77700,3100000,NULL),
+   ('United Kingdom','Europe',242514,59600000,2022824000000),
+   ('United States of America','North America',9800000,295000000,12213000000000),
+   ('Uruguay','South America',176215,3500000,NULL),
+   ('Uzbekistan','Asia-Pacific',447400,26900000,NULL),
+   ('Vanuatu','Asia-Pacific',12190,222000,297480000),
+   ('Vatican','Europe',0,NULL,NULL),
+   ('Venezuela','South America',881050,26600000,NULL),
+   ('Vietnam','Asia-Pacific',329247,83600000,45980000000),
+   ('Yemen','Middle East',536869,21500000,12255000000),
+   ('Zambia','Africa',752614,11000000,4950000000),
+   ('Zimbabwe','Africa',390759,12900000,6192000000);

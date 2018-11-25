@@ -1,3 +1,5 @@
+BEGIN;
+
 SELECT sqltutor.init_dataset ('countries');
 SELECT sqltutor.add_ds_source('countries', 2008, 'http://wikipedia.org/');
 SELECT sqltutor.add_ds_table ('countries', 1, 
@@ -7,3 +9,5 @@ SELECT sqltutor.add_ds_table ('countries', 3,
                               'un_regions_countries', 'region, country');
 SELECT sqltutor.add_ds_table ('countries', 4, 
                  'national_capitals', 'country, city, population, area');
+
+COMMIT;

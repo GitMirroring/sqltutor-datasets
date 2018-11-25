@@ -7,5 +7,5 @@ EXTRA_DIST = en.postgis_demo.sql \
 install: $(CLEANFILES)
 
 .sql.lock:
-	psql  $(SQLTUTOR_DATABASE) < $<
+	$(PSQL)  $(SQLTUTOR_DATABASE) < $<
 	touch $@

@@ -1,8 +1,8 @@
-/* 
+/*
    This file is public domain.
 
    The data is a matter of public record, and comes from
-   http://www.fdb.cz/   
+   http://www.fdb.cz/
  */
 
 
@@ -23,916 +23,927 @@ CREATE TABLE rezie   (film_id   INT REFERENCES filmy (id),
 
 BEGIN;
 
-INSERT INTO umelci (id, jmeno) VALUES ( 1, 'Robert Zemeckis' );
-INSERT INTO umelci (id, jmeno) VALUES ( 2, 'Tom Hanks' );
-INSERT INTO umelci (id, jmeno) VALUES ( 3, 'Robin Wright Penn' );
-INSERT INTO umelci (id, jmeno) VALUES ( 4, 'Gary Sinise' );
-INSERT INTO umelci (id, jmeno) VALUES ( 5, 'Mykelti Williamson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 6, 'Sally Field' );
-INSERT INTO umelci (id, jmeno) VALUES ( 7, 'Michael Connor Humphreys' );
-INSERT INTO umelci (id, jmeno) VALUES ( 8, 'Hanna Hall' );
-INSERT INTO umelci (id, jmeno) VALUES ( 9, 'Haley Joel Osment' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 1, 1994, 'Forrest Gump' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 1, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 3, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 4, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 5, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 6, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 7, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 8, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 1, 9, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 10, 'Frank Darabont' );
-INSERT INTO umelci (id, jmeno) VALUES ( 11, 'Tim Robbins' );
-INSERT INTO umelci (id, jmeno) VALUES ( 12, 'Morgan Freeman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 13, 'William Sadler' );
-INSERT INTO umelci (id, jmeno) VALUES ( 14, 'Clancy Brown' );
-INSERT INTO umelci (id, jmeno) VALUES ( 15, 'Gil Bellows' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 2, 1994, 'Vykoupení z věznice Shawshank' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 2, 10 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 2, 11, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 2, 12, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 2, 13, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 2, 14, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 2, 15, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 16, 'Andy Wachowski' );
-INSERT INTO umelci (id, jmeno) VALUES ( 17, 'Larry Wachowski' );
-INSERT INTO umelci (id, jmeno) VALUES ( 18, 'Keanu Reeves' );
-INSERT INTO umelci (id, jmeno) VALUES ( 19, 'Carrie-Anne Moss' );
-INSERT INTO umelci (id, jmeno) VALUES ( 20, 'Hugo Weaving' );
-INSERT INTO umelci (id, jmeno) VALUES ( 21, 'Gloria Foster' );
-INSERT INTO umelci (id, jmeno) VALUES ( 22, 'Joe Pantoliano' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 3, 1999, 'Matrix' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 3, 16 );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 3, 17 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 3, 18, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 3, 19, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 3, 20, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 3, 21, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 3, 22, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 23, 'Quentin Tarantino' );
-INSERT INTO umelci (id, jmeno) VALUES ( 24, 'John Travolta' );
-INSERT INTO umelci (id, jmeno) VALUES ( 25, 'Samuel L. Jackson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 26, 'Uma Thurman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 27, 'Harvey Keitel' );
-INSERT INTO umelci (id, jmeno) VALUES ( 28, 'Tim Roth' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 4, 1993, 'Pulp Fiction - Historky z podsvětí' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 4, 23 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 4, 24, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 4, 25, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 4, 26, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 4, 27, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 4, 28, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 29, 'Steven Spielberg' );
-INSERT INTO umelci (id, jmeno) VALUES ( 30, 'Tom Sizemore' );
-INSERT INTO umelci (id, jmeno) VALUES ( 31, 'Edward Burns' );
-INSERT INTO umelci (id, jmeno) VALUES ( 32, 'Barry Pepper' );
-INSERT INTO umelci (id, jmeno) VALUES ( 33, 'Adam Goldberg' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 5, 1998, 'Zachraňte vojína Ryana' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 5, 29 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 5, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 5, 30, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 5, 31, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 5, 32, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 5, 33, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 34, 'Peter Jackson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 35, 'Elijah Wood' );
-INSERT INTO umelci (id, jmeno) VALUES ( 36, 'Viggo Mortensen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 37, 'Ian McKellen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 38, 'Sean Astin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 39, 'Orlando Bloom' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 6, 2003, 'Pán prstenů: Návrat krále' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 6, 34 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 6, 35, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 6, 36, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 6, 37, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 6, 38, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 6, 39, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 40, 'Liam Neeson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 41, 'Ben Kingsley' );
-INSERT INTO umelci (id, jmeno) VALUES ( 42, 'Ralph Fiennes' );
-INSERT INTO umelci (id, jmeno) VALUES ( 43, 'Caroline Godall' );
-INSERT INTO umelci (id, jmeno) VALUES ( 44, 'Jonathan Sagalle' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 7, 1993, 'Schindlerův seznam' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 7, 29 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 7, 40, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 7, 41, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 7, 42, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 7, 43, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 7, 44, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 45, 'Liv Tyler' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 8, 2000, 'Pán prstenů: Společenstvo prstenu' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 8, 34 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 8, 35, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 8, 37, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 8, 36, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 8, 38, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 8, 45, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 46, 'Francis Ford Coppola' );
-INSERT INTO umelci (id, jmeno) VALUES ( 47, 'Marlon Brando' );
-INSERT INTO umelci (id, jmeno) VALUES ( 48, 'Al Pacino' );
-INSERT INTO umelci (id, jmeno) VALUES ( 49, 'James Caan' );
-INSERT INTO umelci (id, jmeno) VALUES ( 50, 'Richard Castellano' );
-INSERT INTO umelci (id, jmeno) VALUES ( 51, 'Robert Duvall' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 9, 1972, 'Kmotr' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 9, 46 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 9, 47, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 9, 48, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 9, 49, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 9, 50, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 9, 51, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 52, 'Sergio Leone' );
-INSERT INTO umelci (id, jmeno) VALUES ( 53, 'Claudia Cardinale' );
-INSERT INTO umelci (id, jmeno) VALUES ( 54, 'Henry Fonda' );
-INSERT INTO umelci (id, jmeno) VALUES ( 55, 'Jason Robards' );
-INSERT INTO umelci (id, jmeno) VALUES ( 56, 'Charles Bronson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 57, 'Gabriele Ferzetti' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 10, 1968, 'Tenkrát na Západě' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 10, 52 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 10, 53, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 10, 54, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 10, 55, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 10, 56, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 10, 57, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 58, 'Michael Polish' );
-INSERT INTO umelci (id, jmeno) VALUES ( 59, 'Bruce Willis' );
-INSERT INTO umelci (id, jmeno) VALUES ( 60, 'Billy Bob Thornton' );
-INSERT INTO umelci (id, jmeno) VALUES ( 61, 'Virginia Madsen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 62, 'Max Thieriot' );
-INSERT INTO umelci (id, jmeno) VALUES ( 63, 'Jasper Polish' );
-INSERT INTO umelci (id, jmeno) VALUES ( 64, 'Logan Polish' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 11, 2007, 'Astronaut' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 11, 58 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 60, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 61, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 62, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 63, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 11, 64, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 65, 'Tony Kaye' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 12, 2007, 'Black Water Transit' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 12, 65 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 12, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 12, 25, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 66, 'Tom Schulman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 67, 'Julianne Moore' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 13, 2007, 'Morgan''s Summit' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 13, 66 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 13, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 13, 67, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 68, 'James Foley' );
-INSERT INTO umelci (id, jmeno) VALUES ( 69, 'Halle Berry' );
-INSERT INTO umelci (id, jmeno) VALUES ( 70, 'Giovanni Ribisi' );
-INSERT INTO umelci (id, jmeno) VALUES ( 71, 'Richard Portnow' );
-INSERT INTO umelci (id, jmeno) VALUES ( 72, 'Gary Dourdan' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 14, 2007, 'Neznámý svůdce' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 14, 68 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 14, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 14, 69, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 14, 70, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 14, 71, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 14, 72, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 73, 'Len Wiseman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 74, 'Timothy Olyphant' );
-INSERT INTO umelci (id, jmeno) VALUES ( 75, 'Maggie Quigley' );
-INSERT INTO umelci (id, jmeno) VALUES ( 76, 'Justin Long' );
-INSERT INTO umelci (id, jmeno) VALUES ( 77, 'Jeffrey Wright' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 15, 2007, 'Smrtonosná past 4.0' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 15, 73 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 15, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 15, 74, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 15, 75, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 15, 76, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 15, 77, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 78, 'Jonathan Lynn' );
-INSERT INTO umelci (id, jmeno) VALUES ( 79, 'Matthew Perry' );
-INSERT INTO umelci (id, jmeno) VALUES ( 80, 'Rosanna Arquette' );
-INSERT INTO umelci (id, jmeno) VALUES ( 81, 'Michael Clarke Duncan' );
-INSERT INTO umelci (id, jmeno) VALUES ( 82, 'Natasha Henstridge' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 16, 2000, 'Můj soused zabiják' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 16, 78 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 16, 59, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 16, 79, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 16, 80, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 16, 81, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 16, 82, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 83, 'Gore Verbinski' );
-INSERT INTO umelci (id, jmeno) VALUES ( 84, 'Johnny Depp' );
-INSERT INTO umelci (id, jmeno) VALUES ( 85, 'Keira Knightley' );
-INSERT INTO umelci (id, jmeno) VALUES ( 86, 'Geoffrey Rush' );
-INSERT INTO umelci (id, jmeno) VALUES ( 87, 'Jonathan Pryce' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 17, 2007, 'Piráti z Karibiku: Na konci světa' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 17, 83 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 17, 84, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 17, 39, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 17, 85, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 17, 86, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 17, 87, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 88, 'Jack Davenport' );
-INSERT INTO umelci (id, jmeno) VALUES ( 89, 'Bill Nighy' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 18, 2006, 'Piráti z Karibiku - Truhla mrtvého muže' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 18, 83 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 18, 84, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 18, 39, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 18, 85, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 18, 88, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 18, 89, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 90, 'Tim Burton' );
-INSERT INTO umelci (id, jmeno) VALUES ( 91, 'Freddie Highmore' );
-INSERT INTO umelci (id, jmeno) VALUES ( 92, 'Helen Bonham Carter' );
-INSERT INTO umelci (id, jmeno) VALUES ( 93, 'Christopher Lee' );
-INSERT INTO umelci (id, jmeno) VALUES ( 94, 'David Kelly' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 19, 2005, 'Karlík a továrna na čokoládu' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 19, 90 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 19, 84, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 19, 91, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 19, 92, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 19, 93, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 19, 94, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 95, 'Laurence Dunmore' );
-INSERT INTO umelci (id, jmeno) VALUES ( 96, 'Samantha Morton' );
-INSERT INTO umelci (id, jmeno) VALUES ( 97, 'John Malkovich' );
-INSERT INTO umelci (id, jmeno) VALUES ( 98, 'Paul Ritter' );
-INSERT INTO umelci (id, jmeno) VALUES ( 99, 'Stanley Townsend' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 20, 2005, 'Libertin' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 20, 95 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 20, 84, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 20, 96, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 20, 97, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 20, 98, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 20, 99, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 100, 'Marshall Bell' );
-INSERT INTO umelci (id, jmeno) VALUES ( 101, 'Elpidia Carrillo' );
-INSERT INTO umelci (id, jmeno) VALUES ( 102, 'Frederic Forrest' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 21, 1997, 'Bojovník' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 21, 84 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 21, 84, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 21, 47, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 21, 100, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 21, 101, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 21, 102, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 103, 'Tom Everett Scott' );
-INSERT INTO umelci (id, jmeno) VALUES ( 104, 'Johnathon Schaech' );
-INSERT INTO umelci (id, jmeno) VALUES ( 105, 'Steve Zahn' );
-INSERT INTO umelci (id, jmeno) VALUES ( 106, 'Ethan Embry' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 22, 1996, 'To je náš hit!' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 22, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 22, 103, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 22, 45, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 22, 104, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 22, 105, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 22, 106, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 107, 'Ron Howard' );
-INSERT INTO umelci (id, jmeno) VALUES ( 108, 'Audrey Tautou' );
-INSERT INTO umelci (id, jmeno) VALUES ( 109, 'Jean Reno' );
-INSERT INTO umelci (id, jmeno) VALUES ( 110, 'Alfred Molina' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 23, 2006, 'Šifra mistra Leonarda' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 23, 107 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 23, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 23, 108, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 23, 109, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 23, 37, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 23, 110, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 111, 'Joel Coen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 112, 'Ethan Coen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 113, 'Irma P. Hall' );
-INSERT INTO umelci (id, jmeno) VALUES ( 114, 'Marlon Wayans' );
-INSERT INTO umelci (id, jmeno) VALUES ( 115, 'J.K. Simmons' );
-INSERT INTO umelci (id, jmeno) VALUES ( 116, 'Tzi Ma' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 24, 2004, 'Lupiči paní domácí' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 24, 111 );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 24, 112 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 24, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 24, 113, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 24, 114, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 24, 115, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 24, 116, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 117, 'Michael Jeter' );
-INSERT INTO umelci (id, jmeno) VALUES ( 118, 'Peter Scolari' );
-INSERT INTO umelci (id, jmeno) VALUES ( 119, 'Nona Gaye' );
-INSERT INTO umelci (id, jmeno) VALUES ( 120, 'Eddie Deezen' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 25, 2004, 'Polární expres' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 25, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 25, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 25, 117, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 25, 118, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 25, 119, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 25, 120, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 121, 'Catherine Zeta-Jones' );
-INSERT INTO umelci (id, jmeno) VALUES ( 122, 'Stanley Tucci' );
-INSERT INTO umelci (id, jmeno) VALUES ( 123, 'Chi McBride' );
-INSERT INTO umelci (id, jmeno) VALUES ( 124, 'Diego Luna' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 26, 2004, 'Terminál' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 26, 29 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 26, 2, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 26, 121, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 26, 122, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 26, 123, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 26, 124, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 125, 'Leonardo DiCaprio' );
-INSERT INTO umelci (id, jmeno) VALUES ( 126, 'Christopher Walken' );
-INSERT INTO umelci (id, jmeno) VALUES ( 127, 'Martin Sheen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 128, 'Nathalie Baye' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 27, 2002, 'Chyť mě, když to dokážeš' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 27, 29 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 27, 125, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 27, 2, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 27, 126, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 27, 127, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 27, 128, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 129, 'Shawn Levy' );
-INSERT INTO umelci (id, jmeno) VALUES ( 130, 'Steve Martin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 131, 'Kevin Kline' );
-INSERT INTO umelci (id, jmeno) VALUES ( 132, 'Beyoncé Knowles' );
-INSERT INTO umelci (id, jmeno) VALUES ( 133, 'Emily Mortimer' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 28, 2006, 'Růžový panter' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 28, 129 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 28, 130, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 28, 131, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 28, 132, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 28, 109, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 28, 133, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 134, 'Tony Bill' );
-INSERT INTO umelci (id, jmeno) VALUES ( 135, 'James Franco' );
-INSERT INTO umelci (id, jmeno) VALUES ( 136, 'Martin Henderson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 137, 'Jennifer Decker' );
-INSERT INTO umelci (id, jmeno) VALUES ( 138, 'Tyler Labine' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 29, 2006, 'Rytíři nebes' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 29, 134 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 29, 135, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 29, 109, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 29, 136, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 29, 137, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 29, 138, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 139, 'Chris Nahon' );
-INSERT INTO umelci (id, jmeno) VALUES ( 140, 'Jocelyn Quivrin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 141, 'Arly Jover' );
-INSERT INTO umelci (id, jmeno) VALUES ( 142, 'Laura Morante' );
-INSERT INTO umelci (id, jmeno) VALUES ( 143, 'Philippe Bas' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 30, 2005, 'Říše vlků' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 30, 139 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 30, 109, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 30, 140, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 30, 141, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 30, 142, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 30, 143, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 144, 'Roberto Benigni' );
-INSERT INTO umelci (id, jmeno) VALUES ( 145, 'Nicoletta Braschi' );
-INSERT INTO umelci (id, jmeno) VALUES ( 146, 'Steven Beckingham' );
-INSERT INTO umelci (id, jmeno) VALUES ( 147, 'Emilia Fox' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 31, 2005, 'Tygr a sníh' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 31, 144 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 31, 144, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 31, 109, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 31, 145, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 31, 146, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 31, 147, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 148, 'Jean-Marie Poiré' );
-INSERT INTO umelci (id, jmeno) VALUES ( 149, 'Christian Clavier' );
-INSERT INTO umelci (id, jmeno) VALUES ( 150, 'Valérie Lemercier' );
-INSERT INTO umelci (id, jmeno) VALUES ( 151, 'Marie-Anne Chazal' );
-INSERT INTO umelci (id, jmeno) VALUES ( 152, 'Christian Bujeau' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 32, 1992, 'Návštěvníci' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 32, 148 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 32, 149, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 32, 109, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 32, 150, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 32, 151, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 32, 152, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 153, 'Muriel Robin' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 33, 1998, 'Návštěvníci 2' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 33, 148 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 33, 109, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 33, 149, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 33, 153, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 154, 'Tom Shadyac' );
-INSERT INTO umelci (id, jmeno) VALUES ( 155, 'Steve Carell' );
-INSERT INTO umelci (id, jmeno) VALUES ( 156, 'Lauren Graham' );
-INSERT INTO umelci (id, jmeno) VALUES ( 157, 'Jimmy Bennett' );
-INSERT INTO umelci (id, jmeno) VALUES ( 158, 'Johnny Simmons' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 34, 2007, 'Božský Evan' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 34, 154 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 34, 155, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 34, 156, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 34, 157, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 34, 158, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 34, 12, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 159, 'Timur Bekmambetov' );
-INSERT INTO umelci (id, jmeno) VALUES ( 160, 'James McAvoy' );
-INSERT INTO umelci (id, jmeno) VALUES ( 161, 'Angelina Jolie' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 35, 2007, 'Wanted' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 35, 159 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 35, 160, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 35, 12, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 35, 161, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 162, 'Bruce Beresford' );
-INSERT INTO umelci (id, jmeno) VALUES ( 163, 'Jamie Anderson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 164, 'Ned Bellamy' );
-INSERT INTO umelci (id, jmeno) VALUES ( 165, 'Margarita Blush' );
-INSERT INTO umelci (id, jmeno) VALUES ( 166, 'John Cusack' );
-INSERT INTO umelci (id, jmeno) VALUES ( 167, 'Doug Dearth' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 36, 2006, 'Kontrakt' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 36, 162 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 163, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 164, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 165, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 166, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 167, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 36, 12, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 168, 'David J. Burke' );
-INSERT INTO umelci (id, jmeno) VALUES ( 169, 'Kevin Spacey' );
-INSERT INTO umelci (id, jmeno) VALUES ( 170, 'Justin Timberlake' );
-INSERT INTO umelci (id, jmeno) VALUES ( 171, 'J LL Cool' );
-INSERT INTO umelci (id, jmeno) VALUES ( 172, 'Dylan McDermott' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 37, 2005, 'Mimo zákon' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 37, 168 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 37, 12, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 37, 169, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 37, 170, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 37, 171, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 37, 172, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 173, 'Matthew Vaughn' );
-INSERT INTO umelci (id, jmeno) VALUES ( 174, 'Charlie Cox' );
-INSERT INTO umelci (id, jmeno) VALUES ( 175, 'Michelle Pfeiffer' );
-INSERT INTO umelci (id, jmeno) VALUES ( 176, 'Claire Danes' );
-INSERT INTO umelci (id, jmeno) VALUES ( 177, 'Robert De Niro' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 38, 2007, 'Hvězdný prach' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 38, 173 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 38, 174, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 38, 175, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 38, 176, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 38, 177, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 178, 'Matt Damon' );
-INSERT INTO umelci (id, jmeno) VALUES ( 179, 'Joe Pesci' );
-INSERT INTO umelci (id, jmeno) VALUES ( 180, 'Alec Baldwin' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 39, 2006, 'Good Shepherd' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 39, 177 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 39, 178, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 39, 177, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 39, 161, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 39, 179, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 39, 180, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 181, 'John Polson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 182, 'Dakota Fanning' );
-INSERT INTO umelci (id, jmeno) VALUES ( 183, 'Famke Janssen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 184, 'Elisabeth Shue' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 40, 2005, 'Hra na schovávanou' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 40, 181 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 40, 177, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 40, 182, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 40, 183, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 40, 184, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 185, 'Nick Hamm' );
-INSERT INTO umelci (id, jmeno) VALUES ( 186, 'Rebecca Romijn-Stamos' );
-INSERT INTO umelci (id, jmeno) VALUES ( 187, 'Greg Kinnear' );
-INSERT INTO umelci (id, jmeno) VALUES ( 188, 'Cameron Bright' );
-INSERT INTO umelci (id, jmeno) VALUES ( 189, 'Merwin Mondesir' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 41, 2004, 'Godsend' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 41, 185 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 41, 177, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 41, 186, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 41, 187, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 41, 188, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 41, 189, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 190, 'Jay Roach' );
-INSERT INTO umelci (id, jmeno) VALUES ( 191, 'Ben Stiller' );
-INSERT INTO umelci (id, jmeno) VALUES ( 192, 'Dustin Hoffman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 193, 'Barbra Streisand' );
-INSERT INTO umelci (id, jmeno) VALUES ( 194, 'Blythe Danner' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 42, 2004, 'Jeho fotr, to je lotr!' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 42, 190 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 42, 191, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 42, 177, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 42, 192, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 42, 193, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 42, 194, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 195, 'Mark Steven Johnson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 196, 'Nicolas Cage' );
-INSERT INTO umelci (id, jmeno) VALUES ( 197, 'Wes Bentley' );
-INSERT INTO umelci (id, jmeno) VALUES ( 198, 'Peter Fonda' );
-INSERT INTO umelci (id, jmeno) VALUES ( 199, 'Eva Mendes' );
-INSERT INTO umelci (id, jmeno) VALUES ( 200, 'Donal Logue' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 43, 2007, 'Ghost Rider' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 43, 195 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 43, 196, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 43, 197, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 43, 198, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 43, 199, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 43, 200, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 201, 'Lee Tamahori' );
-INSERT INTO umelci (id, jmeno) VALUES ( 202, 'Nicolas Pajon' );
-INSERT INTO umelci (id, jmeno) VALUES ( 203, 'Paul Rae' );
-INSERT INTO umelci (id, jmeno) VALUES ( 204, 'Alan Kemper Armani' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 44, 2007, 'Next' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 44, 201 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 44, 196, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 44, 67, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 44, 202, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 44, 203, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 44, 204, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 205, 'Neill LaBute' );
-INSERT INTO umelci (id, jmeno) VALUES ( 206, 'Ellen Burstyn' );
-INSERT INTO umelci (id, jmeno) VALUES ( 207, 'Kate Beahan' );
-INSERT INTO umelci (id, jmeno) VALUES ( 208, 'Frances Conroy' );
-INSERT INTO umelci (id, jmeno) VALUES ( 209, 'Molly Parker' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 45, 2006, 'Rituál' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 45, 205 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 45, 196, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 45, 206, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 45, 207, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 45, 208, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 45, 209, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 210, 'Oliver Stone' );
-INSERT INTO umelci (id, jmeno) VALUES ( 211, 'Maria Bello' );
-INSERT INTO umelci (id, jmeno) VALUES ( 212, 'Michael Peña' );
-INSERT INTO umelci (id, jmeno) VALUES ( 213, 'Jay Hernandez' );
-INSERT INTO umelci (id, jmeno) VALUES ( 214, 'Armando Riesco' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 46, 2006, 'World Trade Center' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 46, 210 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 46, 196, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 46, 211, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 46, 212, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 46, 213, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 46, 214, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 215, 'Jon Avnet' );
-INSERT INTO umelci (id, jmeno) VALUES ( 216, 'Alicia Witt' );
-INSERT INTO umelci (id, jmeno) VALUES ( 217, 'Amy Brenneman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 218, 'Leelee Sobieski' );
-INSERT INTO umelci (id, jmeno) VALUES ( 219, 'Benjamin McKenzie' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 47, 2007, '88 minut' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 47, 215 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 47, 48, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 47, 216, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 47, 217, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 47, 218, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 47, 219, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 220, 'Steven Soderbergh' );
-INSERT INTO umelci (id, jmeno) VALUES ( 221, 'George Clooney' );
-INSERT INTO umelci (id, jmeno) VALUES ( 222, 'Brad Pitt' );
-INSERT INTO umelci (id, jmeno) VALUES ( 223, 'Ellen Barkin' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 48, 2007, 'Dannyho parťáci 3' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 48, 220 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 48, 221, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 48, 222, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 48, 178, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 48, 223, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 48, 48, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 224, 'D.J. Caruso' );
-INSERT INTO umelci (id, jmeno) VALUES ( 225, 'Matthew McConaughey' );
-INSERT INTO umelci (id, jmeno) VALUES ( 226, 'René Russo' );
-INSERT INTO umelci (id, jmeno) VALUES ( 227, 'Jeremy Piven' );
-INSERT INTO umelci (id, jmeno) VALUES ( 228, 'Jaime King' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 49, 2005, 'Maximální limit' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 49, 224 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 49, 48, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 49, 225, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 49, 226, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 49, 227, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 49, 228, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 229, 'Michael Radford' );
-INSERT INTO umelci (id, jmeno) VALUES ( 230, 'Jeremy Irons' );
-INSERT INTO umelci (id, jmeno) VALUES ( 231, 'Joseph Fiennes' );
-INSERT INTO umelci (id, jmeno) VALUES ( 232, 'Lynn Collins' );
-INSERT INTO umelci (id, jmeno) VALUES ( 233, 'Zuleikha Robinson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 50, 2004, 'Kupec benátský' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 50, 229 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 50, 48, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 50, 230, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 50, 231, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 50, 232, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 50, 233, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 234, 'Paul Abascal' );
-INSERT INTO umelci (id, jmeno) VALUES ( 235, 'Cole Hauser' );
-INSERT INTO umelci (id, jmeno) VALUES ( 236, 'Robin Tunney' );
-INSERT INTO umelci (id, jmeno) VALUES ( 237, 'Dennis Farina' );
-INSERT INTO umelci (id, jmeno) VALUES ( 238, 'Daniel Baldwin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 239, 'Mel Gibson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 51, 2004, 'Paparazzi' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 51, 234 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 235, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 236, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 237, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 30, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 238, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 51, 239, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 240, 'Randall Wallace' );
-INSERT INTO umelci (id, jmeno) VALUES ( 241, 'Madeleine Stowe' );
-INSERT INTO umelci (id, jmeno) VALUES ( 242, 'Sam Elliott' );
-INSERT INTO umelci (id, jmeno) VALUES ( 243, 'Chris Klein' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 52, 2002, 'Údolí stínů' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 52, 240 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 52, 239, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 52, 241, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 52, 187, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 52, 242, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 52, 243, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 244, 'M. Night Shyamalan' );
-INSERT INTO umelci (id, jmeno) VALUES ( 245, 'Joaquin Phoenix' );
-INSERT INTO umelci (id, jmeno) VALUES ( 246, 'Rory Culkin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 247, 'Abigail Breslin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 248, 'Cherry Jones' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 53, 2002, 'Znamení' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 53, 244 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 53, 239, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 53, 245, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 53, 246, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 53, 247, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 53, 248, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 249, 'Keith Gordon' );
-INSERT INTO umelci (id, jmeno) VALUES ( 250, 'Robert Downey' );
-INSERT INTO umelci (id, jmeno) VALUES ( 251, 'Jeremy Northam' );
-INSERT INTO umelci (id, jmeno) VALUES ( 252, 'Katie Holmes' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 54, 2002, 'Zpívající detektiv' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 54, 249 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 54, 239, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 54, 250, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 54, 3, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 54, 251, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 54, 252, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 253, 'Roland Emmerich' );
-INSERT INTO umelci (id, jmeno) VALUES ( 254, 'Heath Ledger' );
-INSERT INTO umelci (id, jmeno) VALUES ( 255, 'Joely Richardson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 256, 'Tchéky Karyo' );
-INSERT INTO umelci (id, jmeno) VALUES ( 257, 'Tom Wilkinson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 55, 2000, 'Patriot' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 55, 253 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 55, 239, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 55, 254, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 55, 255, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 55, 256, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 55, 257, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 258, 'Sophie Marceau' );
-INSERT INTO umelci (id, jmeno) VALUES ( 259, 'Patrick McGoohan' );
-INSERT INTO umelci (id, jmeno) VALUES ( 260, 'Catherine McCormack' );
-INSERT INTO umelci (id, jmeno) VALUES ( 261, 'Brendan Gleeson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 56, 1995, 'Statečné srdce' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 56, 239 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 56, 239, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 56, 258, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 56, 259, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 56, 260, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 56, 261, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 262, 'Sharisse Baker-Bernard' );
-INSERT INTO umelci (id, jmeno) VALUES ( 263, 'Chris Coppola' );
-INSERT INTO umelci (id, jmeno) VALUES ( 264, 'Crispin Glover' );
-INSERT INTO umelci (id, jmeno) VALUES ( 265, 'Anthony Hopkins' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 57, 2007, 'Beowulf' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 57, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 262, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 263, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 261, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 264, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 265, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 57, 161, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 266, 'Doug Liman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 267, 'Adam Brody' );
-INSERT INTO umelci (id, jmeno) VALUES ( 268, 'William Fichtner' );
-INSERT INTO umelci (id, jmeno) VALUES ( 269, 'Vince Vaughn' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 58, 2005, 'Mr. & Mrs. Smith' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 58, 266 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 58, 222, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 58, 161, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 58, 267, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 58, 268, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 58, 269, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 270, 'Colin Farrell' );
-INSERT INTO umelci (id, jmeno) VALUES ( 271, 'Jared Leto' );
-INSERT INTO umelci (id, jmeno) VALUES ( 272, 'Val Kilmer' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 59, 2004, 'Alexander Veliký' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 59, 210 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 59, 270, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 59, 161, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 59, 265, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 59, 271, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 59, 272, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 273, 'Tony Scott' );
-INSERT INTO umelci (id, jmeno) VALUES ( 274, 'Jacqueline Bisset' );
-INSERT INTO umelci (id, jmeno) VALUES ( 275, 'Mickey Rourke' );
-INSERT INTO umelci (id, jmeno) VALUES ( 276, 'Mena Suvari' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 60, 2005, 'Domino' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 60, 273 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 60, 85, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 60, 274, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 60, 275, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 60, 276, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 60, 126, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 277, 'Antoine Fuqua' );
-INSERT INTO umelci (id, jmeno) VALUES ( 278, 'Clive Owen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 279, 'Stephen Dillane' );
-INSERT INTO umelci (id, jmeno) VALUES ( 280, 'Ioan Gruffudd' );
-INSERT INTO umelci (id, jmeno) VALUES ( 281, 'Stellan Skarsgård' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 61, 2004, 'Král Artuš' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 61, 277 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 61, 278, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 61, 279, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 61, 85, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 61, 280, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 61, 281, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 282, 'Ivan Reitman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 283, 'Luke Wilson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 284, 'Anna Faris' );
-INSERT INTO umelci (id, jmeno) VALUES ( 285, 'Ilona Alexandra' );
-INSERT INTO umelci (id, jmeno) VALUES ( 286, 'Andrea Bertola' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 62, 2006, 'Moje Superbejvalka' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 62, 282 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 62, 26, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 62, 283, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 62, 284, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 62, 285, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 62, 286, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 287, 'Gary F. Gray' );
-INSERT INTO umelci (id, jmeno) VALUES ( 288, 'Danny DeVito' );
-INSERT INTO umelci (id, jmeno) VALUES ( 289, 'Dwayne "The Rock" Johnson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 63, 2005, 'Buď v klidu' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 63, 287 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 63, 24, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 63, 26, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 63, 27, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 63, 288, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 63, 289, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 290, 'Ben Younger' );
-INSERT INTO umelci (id, jmeno) VALUES ( 291, 'Meryl Streep' );
-INSERT INTO umelci (id, jmeno) VALUES ( 292, 'Bryan Greenberg' );
-INSERT INTO umelci (id, jmeno) VALUES ( 293, 'Annie Parisse' );
-INSERT INTO umelci (id, jmeno) VALUES ( 294, 'Jon Abrahams' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 64, 2005, 'Ideál' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 64, 290 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 64, 26, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 64, 291, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 64, 292, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 64, 293, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 64, 294, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 295, 'Susan Stroman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 296, 'Nathan Lane' );
-INSERT INTO umelci (id, jmeno) VALUES ( 297, 'Matthew Broderick' );
-INSERT INTO umelci (id, jmeno) VALUES ( 298, 'Will Ferrell' );
-INSERT INTO umelci (id, jmeno) VALUES ( 299, 'Roger Bart' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 65, 2005, 'Producenti' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 65, 295 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 65, 296, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 65, 297, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 65, 26, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 65, 298, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 65, 299, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 300, 'David Carradine' );
-INSERT INTO umelci (id, jmeno) VALUES ( 301, 'Lucy Liu' );
-INSERT INTO umelci (id, jmeno) VALUES ( 302, 'Michael Madsen' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 66, 2003, 'Kill Bill' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 66, 23 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 66, 26, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 66, 300, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 66, 301, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 66, 302, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 303, 'Oliver Hirschbiegel' );
-INSERT INTO umelci (id, jmeno) VALUES ( 304, 'James McTeigue' );
-INSERT INTO umelci (id, jmeno) VALUES ( 305, 'Nicole Kidman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 306, 'Daniel Craig' );
-INSERT INTO umelci (id, jmeno) VALUES ( 307, 'Jackson Bond' );
-INSERT INTO umelci (id, jmeno) VALUES ( 308, 'Jeffrey Wrigh' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 67, 2007, 'Invaze' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 67, 303 );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 67, 304 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 67, 305, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 67, 306, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 67, 251, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 67, 307, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 67, 308, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 309, 'Chris Weitz' );
-INSERT INTO umelci (id, jmeno) VALUES ( 310, 'Dakota Blue Richards' );
-INSERT INTO umelci (id, jmeno) VALUES ( 311, 'Eva Green' );
-INSERT INTO umelci (id, jmeno) VALUES ( 312, 'Jim Carter' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 68, 2007, 'The Golden Compass' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 68, 309 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 68, 305, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 68, 306, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 68, 310, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 68, 311, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 68, 312, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 313, 'Nora Ephron' );
-INSERT INTO umelci (id, jmeno) VALUES ( 314, 'Shirley MacLaine' );
-INSERT INTO umelci (id, jmeno) VALUES ( 315, 'Michael Caine' );
-INSERT INTO umelci (id, jmeno) VALUES ( 316, 'Jason Schwartzman' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 69, 2005, 'Moje krásná čarodějka' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 69, 313 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 69, 305, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 69, 314, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 69, 298, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 69, 315, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 69, 316, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 317, 'Bob Rafelson' );
-INSERT INTO umelci (id, jmeno) VALUES ( 318, 'Milla Jovovich' );
-INSERT INTO umelci (id, jmeno) VALUES ( 319, 'Doug Hutchison' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 70, 2002, 'Hra o čas' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 70, 317 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 70, 25, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 70, 318, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 70, 281, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 70, 319, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 320, 'Gary Lennon' );
-INSERT INTO umelci (id, jmeno) VALUES ( 321, 'Angus Macfadyen' );
-INSERT INTO umelci (id, jmeno) VALUES ( 322, 'Stephen Dorff' );
-INSERT INTO umelci (id, jmeno) VALUES ( 323, 'Aisha Tyler' );
-INSERT INTO umelci (id, jmeno) VALUES ( 324, 'Sarah Strange' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 71, 2006, 'Ráže 45' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 71, 320 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 71, 318, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 71, 321, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 71, 322, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 71, 323, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 71, 324, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 325, 'Shekhar Kapur' );
-INSERT INTO umelci (id, jmeno) VALUES ( 326, 'Cate Blanchett' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 72, 2006, 'Elizabeth: The Golden Age' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 72, 325 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 72, 326, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 72, 278, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 327, 'Alejandro González Iñárritu' );
-INSERT INTO umelci (id, jmeno) VALUES ( 328, 'Gael García Bernal' );
-INSERT INTO umelci (id, jmeno) VALUES ( 329, 'Jamie McBride' );
-INSERT INTO umelci (id, jmeno) VALUES ( 330, 'Kôji Yakusho' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 73, 2006, 'Babel' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 73, 327 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 73, 326, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 73, 222, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 73, 328, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 73, 329, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 73, 330, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 331, 'Julia Roberts' );
-INSERT INTO umelci (id, jmeno) VALUES ( 332, 'Andy Garcia' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 74, 2004, 'Dannyho parťáci 2' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 74, 220 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 74, 221, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 74, 222, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 74, 178, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 74, 331, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 74, 332, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 333, 'Mike Newell' );
-INSERT INTO umelci (id, jmeno) VALUES ( 334, 'Julia Stiles' );
-INSERT INTO umelci (id, jmeno) VALUES ( 335, 'Kirsten Dunst' );
-INSERT INTO umelci (id, jmeno) VALUES ( 336, 'Marcia Gay Harden' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 75, 2003, 'Úsměv Mony Lisy' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 75, 333 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 75, 331, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 75, 334, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 75, 335, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 75, 336, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 337, 'Miloš Forman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 338, 'Natalie Portman' );
-INSERT INTO umelci (id, jmeno) VALUES ( 339, 'Javier Bardem' );
-INSERT INTO umelci (id, jmeno) VALUES ( 340, 'Stellan Skarsgårds' );
-INSERT INTO umelci (id, jmeno) VALUES ( 341, 'Randy Quaid' );
-INSERT INTO umelci (id, jmeno) VALUES ( 342, 'Antonio Bellido' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 76, 2006, 'Goyovy přízraky' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 76, 337 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 76, 338, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 76, 339, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 76, 340, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 76, 341, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 76, 342, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 343, 'Alejandro Agresti' );
-INSERT INTO umelci (id, jmeno) VALUES ( 344, 'Sandra Bullock' );
-INSERT INTO umelci (id, jmeno) VALUES ( 345, 'Willeke van Ammelroy' );
-INSERT INTO umelci (id, jmeno) VALUES ( 346, 'Mike Bacarella' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 77, 2006, 'Dům u jezera' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 77, 343 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 77, 18, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 77, 344, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 77, 345, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 77, 346, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 77, 232, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 347, 'Donald Petrie' );
-INSERT INTO umelci (id, jmeno) VALUES ( 348, 'Benjamin Bratt' );
-INSERT INTO umelci (id, jmeno) VALUES ( 349, 'William Shatner' );
-INSERT INTO umelci (id, jmeno) VALUES ( 350, 'Ernie Hudson' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 78, 2000, 'Slečna Drsňák' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 78, 347 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 78, 344, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 78, 315, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 78, 348, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 78, 349, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 78, 350, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 351, 'John Pasquin' );
-INSERT INTO umelci (id, jmeno) VALUES ( 352, 'Regina King' );
-INSERT INTO umelci (id, jmeno) VALUES ( 353, 'Enrique Murciano' );
-INSERT INTO umelci (id, jmeno) VALUES ( 354, 'Treat Williams' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 79, 2004, 'Slečna Drsňák 2: Ještě drsnější' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 79, 351 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 79, 344, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 79, 352, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 79, 353, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 79, 354, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 79, 349, 2 );
-INSERT INTO umelci (id, jmeno) VALUES ( 355, 'Stefen Fangmeier' );
-INSERT INTO umelci (id, jmeno) VALUES ( 356, 'Edward Speleers' );
-INSERT INTO umelci (id, jmeno) VALUES ( 357, 'Sienna Guillory' );
-INSERT INTO umelci (id, jmeno) VALUES ( 358, 'Garrett Hedlund' );
-INSERT INTO umelci (id, jmeno) VALUES ( 359, 'Djimon Hounsou' );
-INSERT INTO filmy (id, rok, titul) VALUES ( 80, 2006, 'Eragon' );
-INSERT INTO rezie ( film_id, umelec_id ) VALUES ( 80, 355 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 80, 356, 1 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 80, 357, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 80, 358, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 80, 359, 2 );
-INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES ( 80, 230, 2 );
+INSERT INTO filmy (id, rok, titul) VALUES
+( 1, 1994, 'Forrest Gump' ),
+( 2, 1994, 'Vykoupení z věznice Shawshank' ),
+( 3, 1999, 'Matrix' ),
+( 4, 1993, 'Pulp Fiction - Historky z podsvětí' ),
+( 5, 1998, 'Zachraňte vojína Ryana' ),
+( 6, 2003, 'Pán prstenů: Návrat krále' ),
+( 7, 1993, 'Schindlerův seznam' ),
+( 8, 2000, 'Pán prstenů: Společenstvo prstenu' ),
+( 9, 1972, 'Kmotr' ),
+( 10, 1968, 'Tenkrát na Západě' ),
+( 11, 2007, 'Astronaut' ),
+( 12, 2007, 'Black Water Transit' ),
+( 13, 2007, 'Morgan''s Summit' ),
+( 14, 2007, 'Neznámý svůdce' ),
+( 15, 2007, 'Smrtonosná past 4.0' ),
+( 16, 2000, 'Můj soused zabiják' ),
+( 17, 2007, 'Piráti z Karibiku: Na konci světa' ),
+( 18, 2006, 'Piráti z Karibiku - Truhla mrtvého muže' ),
+( 19, 2005, 'Karlík a továrna na čokoládu' ),
+( 20, 2005, 'Libertin' ),
+( 21, 1997, 'Bojovník' ),
+( 22, 1996, 'To je náš hit!' ),
+( 23, 2006, 'Šifra mistra Leonarda' ),
+( 24, 2004, 'Lupiči paní domácí' ),
+( 25, 2004, 'Polární expres' ),
+( 26, 2004, 'Terminál' ),
+( 27, 2002, 'Chyť mě, když to dokážeš' ),
+( 28, 2006, 'Růžový panter' ),
+( 29, 2006, 'Rytíři nebes' ),
+( 30, 2005, 'Říše vlků' ),
+( 31, 2005, 'Tygr a sníh' ),
+( 32, 1992, 'Návštěvníci' ),
+( 33, 1998, 'Návštěvníci 2' ),
+( 34, 2007, 'Božský Evan' ),
+( 35, 2007, 'Wanted' ),
+( 36, 2006, 'Kontrakt' ),
+( 37, 2005, 'Mimo zákon' ),
+( 38, 2007, 'Hvězdný prach' ),
+( 39, 2006, 'Good Shepherd' ),
+( 40, 2005, 'Hra na schovávanou' ),
+( 41, 2004, 'Godsend' ),
+( 42, 2004, 'Jeho fotr, to je lotr!' ),
+( 43, 2007, 'Ghost Rider' ),
+( 44, 2007, 'Next' ),
+( 45, 2006, 'Rituál' ),
+( 46, 2006, 'World Trade Center' ),
+( 47, 2007, '88 minut' ),
+( 48, 2007, 'Dannyho parťáci 3' ),
+( 49, 2005, 'Maximální limit' ),
+( 50, 2004, 'Kupec benátský' ),
+( 51, 2004, 'Paparazzi' ),
+( 52, 2002, 'Údolí stínů' ),
+( 53, 2002, 'Znamení' ),
+( 54, 2002, 'Zpívající detektiv' ),
+( 55, 2000, 'Patriot' ),
+( 56, 1995, 'Statečné srdce' ),
+( 57, 2007, 'Beowulf' ),
+( 58, 2005, 'Mr. & Mrs. Smith' ),
+( 59, 2004, 'Alexander Veliký' ),
+( 60, 2005, 'Domino' ),
+( 61, 2004, 'Král Artuš' ),
+( 62, 2006, 'Moje Superbejvalka' ),
+( 63, 2005, 'Buď v klidu' ),
+( 64, 2005, 'Ideál' ),
+( 65, 2005, 'Producenti' ),
+( 66, 2003, 'Kill Bill' ),
+( 67, 2007, 'Invaze' ),
+( 68, 2007, 'The Golden Compass' ),
+( 69, 2005, 'Moje krásná čarodějka' ),
+( 70, 2002, 'Hra o čas' ),
+( 71, 2006, 'Ráže 45' ),
+( 72, 2006, 'Elizabeth: The Golden Age' ),
+( 73, 2006, 'Babel' ),
+( 74, 2004, 'Dannyho parťáci 2' ),
+( 75, 2003, 'Úsměv Mony Lisy' ),
+( 76, 2006, 'Goyovy přízraky' ),
+( 77, 2006, 'Dům u jezera' ),
+( 78, 2000, 'Slečna Drsňák' ),
+( 79, 2004, 'Slečna Drsňák 2: Ještě drsnější' ),
+( 80, 2006, 'Eragon' );
+
+
+
+INSERT INTO umelci (id, jmeno) VALUES
+( 1, 'Robert Zemeckis' ),
+( 2, 'Tom Hanks' ),
+( 3, 'Robin Wright Penn' ),
+( 4, 'Gary Sinise' ),
+( 5, 'Mykelti Williamson' ),
+( 6, 'Sally Field' ),
+( 7, 'Michael Connor Humphreys' ),
+( 8, 'Hanna Hall' ),
+( 9, 'Haley Joel Osment' ),
+( 10, 'Frank Darabont' ),
+( 11, 'Tim Robbins' ),
+( 12, 'Morgan Freeman' ),
+( 13, 'William Sadler' ),
+( 14, 'Clancy Brown' ),
+( 15, 'Gil Bellows' ),
+( 16, 'Andy Wachowski' ),
+( 17, 'Larry Wachowski' ),
+( 18, 'Keanu Reeves' ),
+( 19, 'Carrie-Anne Moss' ),
+( 20, 'Hugo Weaving' ),
+( 21, 'Gloria Foster' ),
+( 22, 'Joe Pantoliano' ),
+( 23, 'Quentin Tarantino' ),
+( 24, 'John Travolta' ),
+( 25, 'Samuel L. Jackson' ),
+( 26, 'Uma Thurman' ),
+( 27, 'Harvey Keitel' ),
+( 28, 'Tim Roth' ),
+( 29, 'Steven Spielberg' ),
+( 30, 'Tom Sizemore' ),
+( 31, 'Edward Burns' ),
+( 32, 'Barry Pepper' ),
+( 33, 'Adam Goldberg' ),
+( 34, 'Peter Jackson' ),
+( 35, 'Elijah Wood' ),
+( 36, 'Viggo Mortensen' ),
+( 37, 'Ian McKellen' ),
+( 38, 'Sean Astin' ),
+( 39, 'Orlando Bloom' ),
+( 40, 'Liam Neeson' ),
+( 41, 'Ben Kingsley' ),
+( 42, 'Ralph Fiennes' ),
+( 43, 'Caroline Godall' ),
+( 44, 'Jonathan Sagalle' ),
+( 45, 'Liv Tyler' ),
+( 46, 'Francis Ford Coppola' ),
+( 47, 'Marlon Brando' ),
+( 48, 'Al Pacino' ),
+( 49, 'James Caan' ),
+( 50, 'Richard Castellano' ),
+( 51, 'Robert Duvall' ),
+( 52, 'Sergio Leone' ),
+( 53, 'Claudia Cardinale' ),
+( 54, 'Henry Fonda' ),
+( 55, 'Jason Robards' ),
+( 56, 'Charles Bronson' ),
+( 57, 'Gabriele Ferzetti' ),
+( 58, 'Michael Polish' ),
+( 59, 'Bruce Willis' ),
+( 60, 'Billy Bob Thornton' ),
+( 61, 'Virginia Madsen' ),
+( 62, 'Max Thieriot' ),
+( 63, 'Jasper Polish' ),
+( 64, 'Logan Polish' ),
+( 65, 'Tony Kaye' ),
+( 66, 'Tom Schulman' ),
+( 67, 'Julianne Moore' ),
+( 68, 'James Foley' ),
+( 69, 'Halle Berry' ),
+( 70, 'Giovanni Ribisi' ),
+( 71, 'Richard Portnow' ),
+( 72, 'Gary Dourdan' ),
+( 73, 'Len Wiseman' ),
+( 74, 'Timothy Olyphant' ),
+( 75, 'Maggie Quigley' ),
+( 76, 'Justin Long' ),
+( 77, 'Jeffrey Wright' ),
+( 78, 'Jonathan Lynn' ),
+( 79, 'Matthew Perry' ),
+( 80, 'Rosanna Arquette' ),
+( 81, 'Michael Clarke Duncan' ),
+( 82, 'Natasha Henstridge' ),
+( 83, 'Gore Verbinski' ),
+( 84, 'Johnny Depp' ),
+( 85, 'Keira Knightley' ),
+( 86, 'Geoffrey Rush' ),
+( 87, 'Jonathan Pryce' ),
+( 88, 'Jack Davenport' ),
+( 89, 'Bill Nighy' ),
+( 90, 'Tim Burton' ),
+( 91, 'Freddie Highmore' ),
+( 92, 'Helen Bonham Carter' ),
+( 93, 'Christopher Lee' ),
+( 94, 'David Kelly' ),
+( 95, 'Laurence Dunmore' ),
+( 96, 'Samantha Morton' ),
+( 97, 'John Malkovich' ),
+( 98, 'Paul Ritter' ),
+( 99, 'Stanley Townsend' ),
+( 100, 'Marshall Bell' ),
+( 101, 'Elpidia Carrillo' ),
+( 102, 'Frederic Forrest' ),
+( 103, 'Tom Everett Scott' ),
+( 104, 'Johnathon Schaech' ),
+( 105, 'Steve Zahn' ),
+( 106, 'Ethan Embry' ),
+( 107, 'Ron Howard' ),
+( 108, 'Audrey Tautou' ),
+( 109, 'Jean Reno' ),
+( 110, 'Alfred Molina' ),
+( 111, 'Joel Coen' ),
+( 112, 'Ethan Coen' ),
+( 113, 'Irma P. Hall' ),
+( 114, 'Marlon Wayans' ),
+( 115, 'J.K. Simmons' ),
+( 116, 'Tzi Ma' ),
+( 117, 'Michael Jeter' ),
+( 118, 'Peter Scolari' ),
+( 119, 'Nona Gaye' ),
+( 120, 'Eddie Deezen' ),
+( 121, 'Catherine Zeta-Jones' ),
+( 122, 'Stanley Tucci' ),
+( 123, 'Chi McBride' ),
+( 124, 'Diego Luna' ),
+( 125, 'Leonardo DiCaprio' ),
+( 126, 'Christopher Walken' ),
+( 127, 'Martin Sheen' ),
+( 128, 'Nathalie Baye' ),
+( 129, 'Shawn Levy' ),
+( 130, 'Steve Martin' ),
+( 131, 'Kevin Kline' ),
+( 132, 'Beyoncé Knowles' ),
+( 133, 'Emily Mortimer' ),
+( 134, 'Tony Bill' ),
+( 135, 'James Franco' ),
+( 136, 'Martin Henderson' ),
+( 137, 'Jennifer Decker' ),
+( 138, 'Tyler Labine' ),
+( 139, 'Chris Nahon' ),
+( 140, 'Jocelyn Quivrin' ),
+( 141, 'Arly Jover' ),
+( 142, 'Laura Morante' ),
+( 143, 'Philippe Bas' ),
+( 144, 'Roberto Benigni' ),
+( 145, 'Nicoletta Braschi' ),
+( 146, 'Steven Beckingham' ),
+( 147, 'Emilia Fox' ),
+( 148, 'Jean-Marie Poiré' ),
+( 149, 'Christian Clavier' ),
+( 150, 'Valérie Lemercier' ),
+( 151, 'Marie-Anne Chazal' ),
+( 152, 'Christian Bujeau' ),
+( 153, 'Muriel Robin' ),
+( 154, 'Tom Shadyac' ),
+( 155, 'Steve Carell' ),
+( 156, 'Lauren Graham' ),
+( 157, 'Jimmy Bennett' ),
+( 158, 'Johnny Simmons' ),
+( 159, 'Timur Bekmambetov' ),
+( 160, 'James McAvoy' ),
+( 161, 'Angelina Jolie' ),
+( 162, 'Bruce Beresford' ),
+( 163, 'Jamie Anderson' ),
+( 164, 'Ned Bellamy' ),
+( 165, 'Margarita Blush' ),
+( 166, 'John Cusack' ),
+( 167, 'Doug Dearth' ),
+( 168, 'David J. Burke' ),
+( 169, 'Kevin Spacey' ),
+( 170, 'Justin Timberlake' ),
+( 171, 'J LL Cool' ),
+( 172, 'Dylan McDermott' ),
+( 173, 'Matthew Vaughn' ),
+( 174, 'Charlie Cox' ),
+( 175, 'Michelle Pfeiffer' ),
+( 176, 'Claire Danes' ),
+( 177, 'Robert De Niro' ),
+( 178, 'Matt Damon' ),
+( 179, 'Joe Pesci' ),
+( 180, 'Alec Baldwin' ),
+( 185, 'Nick Hamm' ),
+( 186, 'Rebecca Romijn-Stamos' ),
+( 187, 'Greg Kinnear' ),
+( 188, 'Cameron Bright' ),
+( 189, 'Merwin Mondesir' ),
+( 195, 'Mark Steven Johnson' ),
+( 196, 'Nicolas Cage' ),
+( 197, 'Wes Bentley' ),
+( 198, 'Peter Fonda' ),
+( 199, 'Eva Mendes' ),
+( 200, 'Donal Logue' ),
+( 181, 'John Polson' ),
+( 182, 'Dakota Fanning' ),
+( 183, 'Famke Janssen' ),
+( 184, 'Elisabeth Shue' ),
+( 190, 'Jay Roach' ),
+( 191, 'Ben Stiller' ),
+( 192, 'Dustin Hoffman' ),
+( 193, 'Barbra Streisand' ),
+( 194, 'Blythe Danner' ),
+( 201, 'Lee Tamahori' ),
+( 202, 'Nicolas Pajon' ),
+( 203, 'Paul Rae' ),
+( 204, 'Alan Kemper Armani' ),
+( 205, 'Neill LaBute' ),
+( 206, 'Ellen Burstyn' ),
+( 207, 'Kate Beahan' ),
+( 208, 'Frances Conroy' ),
+( 209, 'Molly Parker' ),
+( 210, 'Oliver Stone' ),
+( 211, 'Maria Bello' ),
+( 212, 'Michael Peña' ),
+( 213, 'Jay Hernandez' ),
+( 214, 'Armando Riesco' ),
+( 215, 'Jon Avnet' ),
+( 216, 'Alicia Witt' ),
+( 217, 'Amy Brenneman' ),
+( 218, 'Leelee Sobieski' ),
+( 219, 'Benjamin McKenzie' ),
+( 220, 'Steven Soderbergh' ),
+( 221, 'George Clooney' ),
+( 222, 'Brad Pitt' ),
+( 223, 'Ellen Barkin' ),
+( 224, 'D.J. Caruso' ),
+( 225, 'Matthew McConaughey' ),
+( 226, 'René Russo' ),
+( 227, 'Jeremy Piven' ),
+( 228, 'Jaime King' ),
+( 229, 'Michael Radford' ),
+( 230, 'Jeremy Irons' ),
+( 231, 'Joseph Fiennes' ),
+( 232, 'Lynn Collins' ),
+( 233, 'Zuleikha Robinson' ),
+( 234, 'Paul Abascal' ),
+( 235, 'Cole Hauser' ),
+( 236, 'Robin Tunney' ),
+( 237, 'Dennis Farina' ),
+( 238, 'Daniel Baldwin' ),
+( 239, 'Mel Gibson' ),
+( 240, 'Randall Wallace' ),
+( 241, 'Madeleine Stowe' ),
+( 242, 'Sam Elliott' ),
+( 243, 'Chris Klein' ),
+( 244, 'M. Night Shyamalan' ),
+( 245, 'Joaquin Phoenix' ),
+( 246, 'Rory Culkin' ),
+( 247, 'Abigail Breslin' ),
+( 248, 'Cherry Jones' ),
+( 249, 'Keith Gordon' ),
+( 250, 'Robert Downey' ),
+( 251, 'Jeremy Northam' ),
+( 252, 'Katie Holmes' ),
+( 253, 'Roland Emmerich' ),
+( 254, 'Heath Ledger' ),
+( 255, 'Joely Richardson' ),
+( 256, 'Tchéky Karyo' ),
+( 257, 'Tom Wilkinson' ),
+( 258, 'Sophie Marceau' ),
+( 259, 'Patrick McGoohan' ),
+( 260, 'Catherine McCormack' ),
+( 261, 'Brendan Gleeson' ),
+( 262, 'Sharisse Baker-Bernard' ),
+( 263, 'Chris Coppola' ),
+( 264, 'Crispin Glover' ),
+( 265, 'Anthony Hopkins' ),
+( 266, 'Doug Liman' ),
+( 267, 'Adam Brody' ),
+( 268, 'William Fichtner' ),
+( 269, 'Vince Vaughn' ),
+( 273, 'Tony Scott' ),
+( 274, 'Jacqueline Bisset' ),
+( 275, 'Mickey Rourke' ),
+( 276, 'Mena Suvari' ),
+( 270, 'Colin Farrell' ),
+( 271, 'Jared Leto' ),
+( 272, 'Val Kilmer' ),
+( 277, 'Antoine Fuqua' ),
+( 278, 'Clive Owen' ),
+( 279, 'Stephen Dillane' ),
+( 280, 'Ioan Gruffudd' ),
+( 281, 'Stellan Skarsgård' ),
+( 282, 'Ivan Reitman' ),
+( 283, 'Luke Wilson' ),
+( 284, 'Anna Faris' ),
+( 285, 'Ilona Alexandra' ),
+( 286, 'Andrea Bertola' ),
+( 287, 'Gary F. Gray' ),
+( 288, 'Danny DeVito' ),
+( 289, 'Dwayne "The Rock" Johnson' ),
+( 290, 'Ben Younger' ),
+( 291, 'Meryl Streep' ),
+( 292, 'Bryan Greenberg' ),
+( 293, 'Annie Parisse' ),
+( 294, 'Jon Abrahams' ),
+( 295, 'Susan Stroman' ),
+( 296, 'Nathan Lane' ),
+( 297, 'Matthew Broderick' ),
+( 298, 'Will Ferrell' ),
+( 299, 'Roger Bart' ),
+( 303, 'Oliver Hirschbiegel' ),
+( 304, 'James McTeigue' ),
+( 305, 'Nicole Kidman' ),
+( 306, 'Daniel Craig' ),
+( 307, 'Jackson Bond' ),
+( 308, 'Jeffrey Wrigh' ),
+( 300, 'David Carradine' ),
+( 301, 'Lucy Liu' ),
+( 302, 'Michael Madsen' ),
+( 309, 'Chris Weitz' ),
+( 310, 'Dakota Blue Richards' ),
+( 311, 'Eva Green' ),
+( 312, 'Jim Carter' ),
+( 313, 'Nora Ephron' ),
+( 314, 'Shirley MacLaine' ),
+( 315, 'Michael Caine' ),
+( 316, 'Jason Schwartzman' ),
+( 317, 'Bob Rafelson' ),
+( 318, 'Milla Jovovich' ),
+( 319, 'Doug Hutchison' ),
+( 320, 'Gary Lennon' ),
+( 321, 'Angus Macfadyen' ),
+( 322, 'Stephen Dorff' ),
+( 323, 'Aisha Tyler' ),
+( 324, 'Sarah Strange' ),
+( 327, 'Alejandro González Iñárritu' ),
+( 328, 'Gael García Bernal' ),
+( 329, 'Jamie McBride' ),
+( 330, 'Kôji Yakusho' ),
+( 325, 'Shekhar Kapur' ),
+( 326, 'Cate Blanchett' ),
+( 331, 'Julia Roberts' ),
+( 332, 'Andy Garcia' ),
+( 337, 'Miloš Forman' ),
+( 338, 'Natalie Portman' ),
+( 339, 'Javier Bardem' ),
+( 340, 'Stellan Skarsgårds' ),
+( 341, 'Randy Quaid' ),
+( 342, 'Antonio Bellido' ),
+( 343, 'Alejandro Agresti' ),
+( 344, 'Sandra Bullock' ),
+( 345, 'Willeke van Ammelroy' ),
+( 346, 'Mike Bacarella' ),
+( 347, 'Donald Petrie' ),
+( 348, 'Benjamin Bratt' ),
+( 349, 'William Shatner' ),
+( 350, 'Ernie Hudson' ),
+( 333, 'Mike Newell' ),
+( 334, 'Julia Stiles' ),
+( 335, 'Kirsten Dunst' ),
+( 336, 'Marcia Gay Harden' ),
+( 351, 'John Pasquin' ),
+( 352, 'Regina King' ),
+( 353, 'Enrique Murciano' ),
+( 354, 'Treat Williams' ),
+( 355, 'Stefen Fangmeier' ),
+( 356, 'Edward Speleers' ),
+( 357, 'Sienna Guillory' ),
+( 358, 'Garrett Hedlund' ),
+( 359, 'Djimon Hounsou' );
+
+
+INSERT INTO obsazeni ( film_id, umelec_id, poradi ) VALUES
+( 1, 2, 1 ),
+( 1, 3, 2 ),
+( 1, 4, 2 ),
+( 1, 5, 2 ),
+( 1, 6, 2 ),
+( 1, 7, 2 ),
+( 1, 8, 2 ),
+( 1, 9, 2 ),
+( 2, 11, 1 ),
+( 2, 12, 2 ),
+( 2, 13, 2 ),
+( 2, 14, 2 ),
+( 2, 15, 2 ),
+( 3, 18, 1 ),
+( 3, 19, 2 ),
+( 3, 20, 2 ),
+( 3, 21, 2 ),
+( 3, 22, 2 ),
+( 4, 24, 1 ),
+( 4, 25, 2 ),
+( 4, 26, 2 ),
+( 4, 27, 2 ),
+( 4, 28, 2 ),
+( 5, 2, 1 ),
+( 5, 30, 2 ),
+( 5, 31, 2 ),
+( 5, 32, 2 ),
+( 5, 33, 2 ),
+( 6, 35, 1 ),
+( 6, 36, 2 ),
+( 6, 37, 2 ),
+( 6, 38, 2 ),
+( 6, 39, 2 ),
+( 7, 40, 1 ),
+( 7, 41, 2 ),
+( 7, 42, 2 ),
+( 7, 43, 2 ),
+( 7, 44, 2 ),
+( 8, 35, 1 ),
+( 8, 37, 2 ),
+( 8, 36, 2 ),
+( 8, 38, 2 ),
+( 8, 45, 2 ),
+( 9, 47, 1 ),
+( 9, 48, 2 ),
+( 9, 49, 2 ),
+( 9, 50, 2 ),
+( 9, 51, 2 ),
+( 10, 53, 1 ),
+( 10, 54, 2 ),
+( 10, 55, 2 ),
+( 10, 56, 2 ),
+( 10, 57, 2 ),
+( 11, 59, 1 ),
+( 11, 60, 2 ),
+( 11, 61, 2 ),
+( 11, 62, 2 ),
+( 11, 63, 2 ),
+( 11, 64, 2 ),
+( 12, 59, 1 ),
+( 12, 25, 2 ),
+( 13, 59, 1 ),
+( 13, 67, 2 ),
+( 14, 59, 1 ),
+( 14, 69, 2 ),
+( 14, 70, 2 ),
+( 14, 71, 2 ),
+( 14, 72, 2 ),
+( 15, 59, 1 ),
+( 15, 74, 2 ),
+( 15, 75, 2 ),
+( 15, 76, 2 ),
+( 15, 77, 2 ),
+( 16, 59, 1 ),
+( 16, 79, 2 ),
+( 16, 80, 2 ),
+( 16, 81, 2 ),
+( 16, 82, 2 ),
+( 17, 84, 1 ),
+( 17, 39, 2 ),
+( 17, 85, 2 ),
+( 17, 86, 2 ),
+( 17, 87, 2 ),
+( 18, 84, 1 ),
+( 18, 39, 2 ),
+( 18, 85, 2 ),
+( 18, 88, 2 ),
+( 18, 89, 2 ),
+( 19, 84, 1 ),
+( 19, 91, 2 ),
+( 19, 92, 2 ),
+( 19, 93, 2 ),
+( 19, 94, 2 ),
+( 20, 84, 1 ),
+( 20, 96, 2 ),
+( 20, 97, 2 ),
+( 20, 98, 2 ),
+( 20, 99, 2 ),
+( 21, 84, 1 ),
+( 21, 47, 2 ),
+( 21, 100, 2 ),
+( 21, 101, 2 ),
+( 21, 102, 2 ),
+( 22, 103, 1 ),
+( 22, 45, 2 ),
+( 22, 104, 2 ),
+( 22, 105, 2 ),
+( 22, 106, 2 ),
+( 23, 2, 1 ),
+( 23, 108, 2 ),
+( 23, 109, 2 ),
+( 23, 37, 2 ),
+( 23, 110, 2 ),
+( 24, 2, 1 ),
+( 24, 113, 2 ),
+( 24, 114, 2 ),
+( 24, 115, 2 ),
+( 24, 116, 2 ),
+( 25, 2, 1 ),
+( 25, 117, 2 ),
+( 25, 118, 2 ),
+( 25, 119, 2 ),
+( 25, 120, 2 ),
+( 26, 2, 1 ),
+( 26, 121, 2 ),
+( 26, 122, 2 ),
+( 26, 123, 2 ),
+( 26, 124, 2 ),
+( 27, 125, 1 ),
+( 27, 2, 2 ),
+( 27, 126, 2 ),
+( 27, 127, 2 ),
+( 27, 128, 2 ),
+( 28, 130, 1 ),
+( 28, 131, 2 ),
+( 28, 132, 2 ),
+( 28, 109, 2 ),
+( 28, 133, 2 ),
+( 29, 135, 1 ),
+( 29, 109, 2 ),
+( 29, 136, 2 ),
+( 29, 137, 2 ),
+( 29, 138, 2 ),
+( 30, 109, 1 ),
+( 30, 140, 2 ),
+( 30, 141, 2 ),
+( 30, 142, 2 ),
+( 30, 143, 2 ),
+( 31, 144, 1 ),
+( 31, 109, 2 ),
+( 31, 145, 2 ),
+( 31, 146, 2 ),
+( 31, 147, 2 ),
+( 32, 149, 1 ),
+( 32, 109, 2 ),
+( 32, 150, 2 ),
+( 32, 151, 2 ),
+( 32, 152, 2 ),
+( 33, 109, 1 ),
+( 33, 149, 2 ),
+( 33, 153, 2 ),
+( 34, 155, 1 ),
+( 34, 156, 2 ),
+( 34, 157, 2 ),
+( 34, 158, 2 ),
+( 34, 12, 2 ),
+( 35, 160, 1 ),
+( 35, 12, 2 ),
+( 35, 161, 2 ),
+( 36, 163, 1 ),
+( 36, 164, 2 ),
+( 36, 165, 2 ),
+( 36, 166, 2 ),
+( 36, 167, 2 ),
+( 36, 12, 2 ),
+( 37, 12, 1 ),
+( 37, 169, 2 ),
+( 37, 170, 2 ),
+( 37, 171, 2 ),
+( 37, 172, 2 ),
+( 38, 174, 1 ),
+( 38, 175, 2 ),
+( 38, 176, 2 ),
+( 38, 177, 2 ),
+( 39, 178, 1 ),
+( 39, 177, 2 ),
+( 39, 161, 2 ),
+( 39, 179, 2 ),
+( 39, 180, 2 ),
+( 40, 177, 1 ),
+( 40, 182, 2 ),
+( 40, 183, 2 ),
+( 40, 184, 2 ),
+( 41, 177, 1 ),
+( 41, 186, 2 ),
+( 41, 187, 2 ),
+( 41, 188, 2 ),
+( 41, 189, 2 ),
+( 42, 191, 1 ),
+( 42, 177, 2 ),
+( 42, 192, 2 ),
+( 42, 193, 2 ),
+( 42, 194, 2 ),
+( 43, 196, 1 ),
+( 43, 197, 2 ),
+( 43, 198, 2 ),
+( 43, 199, 2 ),
+( 43, 200, 2 ),
+( 44, 196, 1 ),
+( 44, 67, 2 ),
+( 44, 202, 2 ),
+( 44, 203, 2 ),
+( 44, 204, 2 ),
+( 45, 196, 1 ),
+( 45, 206, 2 ),
+( 45, 207, 2 ),
+( 45, 208, 2 ),
+( 45, 209, 2 ),
+( 46, 196, 1 ),
+( 46, 211, 2 ),
+( 46, 212, 2 ),
+( 46, 213, 2 ),
+( 46, 214, 2 ),
+( 47, 48, 1 ),
+( 47, 216, 2 ),
+( 47, 217, 2 ),
+( 47, 218, 2 ),
+( 47, 219, 2 ),
+( 48, 221, 1 ),
+( 48, 222, 2 ),
+( 48, 178, 2 ),
+( 48, 223, 2 ),
+( 48, 48, 2 ),
+( 49, 48, 1 ),
+( 49, 225, 2 ),
+( 49, 226, 2 ),
+( 49, 227, 2 ),
+( 49, 228, 2 ),
+( 50, 48, 1 ),
+( 50, 230, 2 ),
+( 50, 231, 2 ),
+( 50, 232, 2 ),
+( 50, 233, 2 ),
+( 51, 235, 1 ),
+( 51, 236, 2 ),
+( 51, 237, 2 ),
+( 51, 30, 2 ),
+( 51, 238, 2 ),
+( 51, 239, 2 ),
+( 52, 239, 1 ),
+( 52, 241, 2 ),
+( 52, 187, 2 ),
+( 52, 242, 2 ),
+( 52, 243, 2 ),
+( 53, 239, 1 ),
+( 53, 245, 2 ),
+( 53, 246, 2 ),
+( 53, 247, 2 ),
+( 53, 248, 2 ),
+( 54, 239, 1 ),
+( 54, 250, 2 ),
+( 54, 3, 2 ),
+( 54, 251, 2 ),
+( 54, 252, 2 ),
+( 55, 239, 1 ),
+( 55, 254, 2 ),
+( 55, 255, 2 ),
+( 55, 256, 2 ),
+( 55, 257, 2 ),
+( 56, 239, 1 ),
+( 56, 258, 2 ),
+( 56, 259, 2 ),
+( 56, 260, 2 ),
+( 56, 261, 2 ),
+( 57, 262, 1 ),
+( 57, 263, 2 ),
+( 57, 261, 2 ),
+( 57, 264, 2 ),
+( 57, 265, 2 ),
+( 57, 161, 2 ),
+( 58, 222, 1 ),
+( 58, 161, 2 ),
+( 58, 267, 2 ),
+( 58, 268, 2 ),
+( 58, 269, 2 ),
+( 59, 270, 1 ),
+( 59, 161, 2 ),
+( 59, 265, 2 ),
+( 59, 271, 2 ),
+( 59, 272, 2 ),
+( 60, 85, 1 ),
+( 60, 274, 2 ),
+( 60, 275, 2 ),
+( 60, 276, 2 ),
+( 60, 126, 2 ),
+( 61, 278, 1 ),
+( 61, 279, 2 ),
+( 61, 85, 2 ),
+( 61, 280, 2 ),
+( 61, 281, 2 ),
+( 62, 26, 1 ),
+( 62, 283, 2 ),
+( 62, 284, 2 ),
+( 62, 285, 2 ),
+( 62, 286, 2 ),
+( 63, 24, 1 ),
+( 63, 26, 2 ),
+( 63, 27, 2 ),
+( 63, 288, 2 ),
+( 63, 289, 2 ),
+( 64, 26, 1 ),
+( 64, 291, 2 ),
+( 64, 292, 2 ),
+( 64, 293, 2 ),
+( 64, 294, 2 ),
+( 65, 296, 1 ),
+( 65, 297, 2 ),
+( 65, 26, 2 ),
+( 65, 298, 2 ),
+( 65, 299, 2 ),
+( 66, 26, 1 ),
+( 66, 300, 2 ),
+( 66, 301, 2 ),
+( 66, 302, 2 ),
+( 67, 305, 1 ),
+( 67, 306, 2 ),
+( 67, 251, 2 ),
+( 67, 307, 2 ),
+( 67, 308, 2 ),
+( 68, 305, 1 ),
+( 68, 306, 2 ),
+( 68, 310, 2 ),
+( 68, 311, 2 ),
+( 68, 312, 2 ),
+( 69, 305, 1 ),
+( 69, 314, 2 ),
+( 69, 298, 2 ),
+( 69, 315, 2 ),
+( 69, 316, 2 ),
+( 70, 25, 1 ),
+( 70, 318, 2 ),
+( 70, 281, 2 ),
+( 70, 319, 2 ),
+( 71, 318, 1 ),
+( 71, 321, 2 ),
+( 71, 322, 2 ),
+( 71, 323, 2 ),
+( 71, 324, 2 ),
+( 72, 326, 1 ),
+( 72, 278, 2 ),
+( 73, 326, 1 ),
+( 73, 222, 2 ),
+( 73, 328, 2 ),
+( 73, 329, 2 ),
+( 73, 330, 2 ),
+( 74, 221, 1 ),
+( 74, 222, 2 ),
+( 74, 178, 2 ),
+( 74, 331, 2 ),
+( 74, 332, 2 ),
+( 75, 331, 1 ),
+( 75, 334, 2 ),
+( 75, 335, 2 ),
+( 75, 336, 2 ),
+( 76, 338, 1 ),
+( 76, 339, 2 ),
+( 76, 340, 2 ),
+( 76, 341, 2 ),
+( 76, 342, 2 ),
+( 77, 18, 1 ),
+( 77, 344, 2 ),
+( 77, 345, 2 ),
+( 77, 346, 2 ),
+( 77, 232, 2 ),
+( 78, 344, 1 ),
+( 78, 315, 2 ),
+( 78, 348, 2 ),
+( 78, 349, 2 ),
+( 78, 350, 2 ),
+( 79, 344, 1 ),
+( 79, 352, 2 ),
+( 79, 353, 2 ),
+( 79, 354, 2 ),
+( 79, 349, 2 ),
+( 80, 356, 1 ),
+( 80, 357, 2 ),
+( 80, 358, 2 ),
+( 80, 359, 2 ),
+( 80, 230, 2 );
+
+
+INSERT INTO rezie ( film_id, umelec_id ) VALUES
+( 1, 1 ),
+( 2, 10 ),
+( 3, 16 ),
+( 3, 17 ),
+( 4, 23 ),
+( 5, 29 ),
+( 6, 34 ),
+( 7, 29 ),
+( 8, 34 ),
+( 9, 46 ),
+( 10, 52 ),
+( 11, 58 ),
+( 12, 65 ),
+( 13, 66 ),
+( 14, 68 ),
+( 15, 73 ),
+( 16, 78 ),
+( 17, 83 ),
+( 18, 83 ),
+( 19, 90 ),
+( 20, 95 ),
+( 21, 84 ),
+( 22, 2 ),
+( 23, 107 ),
+( 24, 111 ),
+( 24, 112 ),
+( 25, 1 ),
+( 26, 29 ),
+( 27, 29 ),
+( 28, 129 ),
+( 29, 134 ),
+( 30, 139 ),
+( 31, 144 ),
+( 32, 148 ),
+( 33, 148 ),
+( 34, 154 ),
+( 35, 159 ),
+( 36, 162 ),
+( 37, 168 ),
+( 38, 173 ),
+( 39, 177 ),
+( 40, 181 ),
+( 41, 185 ),
+( 42, 190 ),
+( 43, 195 ),
+( 44, 201 ),
+( 45, 205 ),
+( 46, 210 ),
+( 47, 215 ),
+( 48, 220 ),
+( 49, 224 ),
+( 50, 229 ),
+( 51, 234 ),
+( 52, 240 ),
+( 53, 244 ),
+( 54, 249 ),
+( 55, 253 ),
+( 56, 239 ),
+( 57, 1 ),
+( 58, 266 ),
+( 59, 210 ),
+( 60, 273 ),
+( 61, 277 ),
+( 62, 282 ),
+( 63, 287 ),
+( 64, 290 ),
+( 65, 295 ),
+( 66, 23 ),
+( 67, 303 ),
+( 67, 304 ),
+( 68, 309 ),
+( 69, 313 ),
+( 70, 317 ),
+( 71, 320 ),
+( 72, 325 ),
+( 73, 327 ),
+( 74, 220 ),
+( 75, 333 ),
+( 76, 337 ),
+( 77, 343 ),
+( 78, 347 ),
+( 79, 351 ),
+( 80, 355 );
 
 COMMIT;

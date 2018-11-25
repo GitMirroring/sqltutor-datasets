@@ -1,0 +1,7 @@
+copy_tables.sh
+
+   copies selected data tables from sqltutor_data to schema sqltutor_copy
+
+compare_tables.sh
+
+   compares tables from schemas sqltutor_data and sqltutor_copy

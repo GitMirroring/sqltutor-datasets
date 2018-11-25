@@ -2,12 +2,15 @@
 # Process this file with autoconf to produce a configure script.
 #
 AC_PREREQ(2.65)
-AC_INIT([sqltutor-datasets], [2.01], [cepek@gnu.org])
+AC_INIT([sqltutor-datasets], [3.00], [cepek@gnu.org])
 AC_CONFIG_SRCDIR([.])
 AC_CONFIG_HEADER([config.h])
 AC_CONFIG_AUX_DIR([config.aux])
 
 AM_INIT_AUTOMAKE
+
+# Redirect stderr for sqltutor-installer.log
+AC_SUBST([PSQL], ["psql 2>&1"])
 
 # Output variables for the SQLtutor database
 AC_SUBST([SQLTUTOR_DATABASE], [sqltutor])

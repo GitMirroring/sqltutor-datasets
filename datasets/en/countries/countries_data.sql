@@ -8,6 +8,8 @@
 
 SET search_path TO sqltutor_data;
 
+BEGIN;
+
 DROP TABLE IF EXISTS country_codes CASCADE;
 DROP TABLE IF EXISTS national_capitals CASCADE;
 
@@ -54,3 +56,4 @@ CREATE TABLE un_regions_countries
 );
 
 
+COMMIT;

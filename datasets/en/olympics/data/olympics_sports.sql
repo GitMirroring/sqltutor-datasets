@@ -10,45 +10,48 @@
 
 SET search_path TO sqltutor_data;
 
+BEGIN;
+
+INSERT INTO ioc_sports (category, sport) VALUES
 
 -- Summer sports:
 
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Aquatics');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Archery');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Athletics');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Badminton');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Basketball');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Boxing');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Canoe / Kayak');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Cycling');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Equestrian');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Fencing');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Football');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Gymnastics');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Handball');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Hockey');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Judo');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Modern Pentathlon');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Rowing');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Sailing');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Shooting');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Table Tennis');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Taekwondo');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Tennis');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Triathlon');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Volleyball');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Weightlifting');
-INSERT INTO ioc_sports (category, sport) VALUES ('Summer', 'Wrestling');
+('Summer', 'Aquatics'),
+('Summer', 'Archery'),
+('Summer', 'Athletics'),
+('Summer', 'Badminton'),
+('Summer', 'Basketball'),
+('Summer', 'Boxing'),
+('Summer', 'Canoe / Kayak'),
+('Summer', 'Cycling'),
+('Summer', 'Equestrian'),
+('Summer', 'Fencing'),
+('Summer', 'Football'),
+('Summer', 'Gymnastics'),
+('Summer', 'Handball'),
+('Summer', 'Hockey'),
+('Summer', 'Judo'),
+('Summer', 'Modern Pentathlon'),
+('Summer', 'Rowing'),
+('Summer', 'Sailing'),
+('Summer', 'Shooting'),
+('Summer', 'Table Tennis'),
+('Summer', 'Taekwondo'),
+('Summer', 'Tennis'),
+('Summer', 'Triathlon'),
+('Summer', 'Volleyball'),
+('Summer', 'Weightlifting'),
+('Summer', 'Wrestling'),
 
 -- Winter sports:
 
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Biathlon');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Bobsleigh');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Curling');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Ice Hockey');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Luge');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Skating');
-INSERT INTO ioc_sports (category, sport) VALUES ('Winter', 'Skiing');
+('Winter', 'Biathlon'),
+('Winter', 'Bobsleigh'),
+('Winter', 'Curling'),
+('Winter', 'Ice Hockey'),
+('Winter', 'Luge'),
+('Winter', 'Skating'),
+('Winter', 'Skiing');
 
 
 
@@ -112,10 +115,10 @@ SELECT ioc_insert_discipline('Skiing',       'Nordic Combined');
 SELECT ioc_insert_discipline('Skiing',       'Ski Jumping');
 SELECT ioc_insert_discipline('Skiing',       'Snowboard');
 
-SELECT * 
-  FROM ioc_sports S
-       NATURAL JOIN 
-       ioc_disciplines D;
+ -- SELECT *
+ --   FROM ioc_sports S
+ --        NATURAL JOIN
+ --        ioc_disciplines D;
 
 
 
@@ -656,15 +659,15 @@ SELECT ioc_insert_event('Cross Country Skiing', 'Combined 7.5 + 7.5km mass star 
 SELECT ioc_insert_event('Cross Country Skiing', '20km Women');
 
 -- added for 2006 Turin games
-SELECT ioc_insert_event('Cross Country Skiing', 
+SELECT ioc_insert_event('Cross Country Skiing',
                              'combined 15 + 15km mass start Men');
-SELECT ioc_insert_event('Cross Country Skiing', 
+SELECT ioc_insert_event('Cross Country Skiing',
                              'combined 15 + 15km mass start Women');
-SELECT ioc_insert_event('Cross Country Skiing', 
+SELECT ioc_insert_event('Cross Country Skiing',
                              'combined 7.5 + 7.5km mass start Women');
-SELECT ioc_insert_event('Cross Country Skiing', 
+SELECT ioc_insert_event('Cross Country Skiing',
                              'team sprint Men');
-SELECT ioc_insert_event('Cross Country Skiing', 
+SELECT ioc_insert_event('Cross Country Skiing',
                              'team sprint Women');
 SELECT ioc_insert_event('Nordic Combined', 'individual sprint Men');
 
@@ -861,7 +864,7 @@ SELECT ioc_insert_event('Diving',   'plain high diving Men');
 
 SELECT ioc_insert_event('Synchronized Swimming', 'solo Women');
 
--- Skiing 
+-- Skiing
 
 SELECT ioc_insert_event('Cross Country Skiing', '18km Men');
 
@@ -870,14 +873,14 @@ SELECT ioc_insert_event('Cross Country Skiing', '18km Men');
 -- ******  update disciplines and events of discontinued sports  ******
 -- ********************************************************************
 
-UPDATE ioc_disciplines SET status_code = 0 
- WHERE sport_id IN (SELECT sport_id 
+UPDATE ioc_disciplines SET status_code = 0
+ WHERE sport_id IN (SELECT sport_id
                       FROM ioc_sports
                      WHERE status_code = 0);
-                               
-UPDATE ioc_events SET status_code = 0 
- WHERE discipline_id IN (SELECT discipline_id 
+
+UPDATE ioc_events SET status_code = 0
+ WHERE discipline_id IN (SELECT discipline_id
                            FROM ioc_disciplines
                           WHERE status_code = 0);
-                               
 
+COMMIT;

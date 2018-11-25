@@ -10,6 +10,5 @@ EXTRA_DIST = cs.sqltutor.sql \
 install: $(CLEANFILES)
 
 .sql.lock:
-	psql  $(SQLTUTOR_DATABASE) < $<
+	$(PSQL)  $(SQLTUTOR_DATABASE) < $<
 	touch $@
-

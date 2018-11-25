@@ -10,339 +10,348 @@
 
 SET search_path TO sqltutor_data;
 
-INSERT INTO ioc_codes  VALUES ( 'AFG', 'Afghanistan');
-INSERT INTO ioc_codes  VALUES ( 'AHO', 'Netherlands Antilles');
-INSERT INTO ioc_obsolete_codes VALUES ( 'AHO', 'ATO', '1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'AHO', 'NAN', '1964');
-INSERT INTO ioc_codes  VALUES ( 'ALB', 'Albania');
-INSERT INTO ioc_codes  VALUES ( 'ALG', 'Algeria');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ALG', 'AGR', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ALG', 'AGL', '1968 S');
-INSERT INTO ioc_codes  VALUES ( 'AND', 'Andorra');
-INSERT INTO ioc_codes  VALUES ( 'ANG', 'Angola');
-INSERT INTO ioc_codes  VALUES ( 'ANT', 'Antigua and Barbuda');
-INSERT INTO ioc_codes  VALUES ( 'ARG', 'Argentina');
-INSERT INTO ioc_codes  VALUES ( 'ARM', 'Armenia');
-INSERT INTO ioc_codes  VALUES ( 'ARU', 'Aruba');
-INSERT INTO ioc_codes  VALUES ( 'ASA', 'American Samoa');
-INSERT INTO ioc_codes  VALUES ( 'AUS', 'Australia');
-INSERT INTO ioc_codes  VALUES ( 'AUT', 'Austria');
-INSERT INTO ioc_codes  VALUES ( 'AZE', 'Azerbaijan');
-INSERT INTO ioc_codes  VALUES ( 'BAH', 'Bahamas');
-INSERT INTO ioc_codes  VALUES ( 'BAN', 'Bangladesh');
-INSERT INTO ioc_codes  VALUES ( 'BAR', 'Barbados');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BAR', 'BAD', '1964');
-INSERT INTO ioc_codes  VALUES ( 'BDI', 'Burundi');
-INSERT INTO ioc_codes  VALUES ( 'BEL', 'Belgium');
-INSERT INTO ioc_codes  VALUES ( 'BEN', 'Benin');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BEN', 'DAY', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BEN', 'DAH', '1968–1976');
-INSERT INTO ioc_codes  VALUES ( 'BER', 'Bermuda');
-INSERT INTO ioc_codes  VALUES ( 'BHU', 'Bhutan');
-INSERT INTO ioc_codes  VALUES ( 'BIH', 'Bosnia and Herzegovina');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BIH', 'BSH', '1992 S');
-INSERT INTO ioc_codes  VALUES ( 'BIZ', 'Belize');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BIZ', 'HBR', '1968–1972');
-INSERT INTO ioc_codes  VALUES ( 'BLR', 'Belarus');
-INSERT INTO ioc_codes  VALUES ( 'BOL', 'Bolivia');
-INSERT INTO ioc_codes  VALUES ( 'BOT', 'Botswana');
-INSERT INTO ioc_codes  VALUES ( 'BRA', 'Brazil');
-INSERT INTO ioc_codes  VALUES ( 'BRN', 'Bahrain');
-INSERT INTO ioc_codes  VALUES ( 'BRU', 'Brunei');
-INSERT INTO ioc_codes  VALUES ( 'BUL', 'Bulgaria');
-INSERT INTO ioc_codes  VALUES ( 'BUR', 'Burkina Faso');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BUR', 'VOL', '1972–1984');
-INSERT INTO ioc_codes  VALUES ( 'CAF', 'Central African Republic');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CAF', 'AFC', '1968');
-INSERT INTO ioc_codes  VALUES ( 'CAM', 'Cambodia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CAM', 'CAB', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CAM', 'KHM', '1972–1976');
-INSERT INTO ioc_codes  VALUES ( 'CAN', 'Canada');
-INSERT INTO ioc_codes  VALUES ( 'CAY', 'Cayman Islands');
-INSERT INTO ioc_codes  VALUES ( 'CGO', 'Congo');
-INSERT INTO ioc_codes  VALUES ( 'CHA', 'Chad');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CHA', 'CHD', '1964');
-INSERT INTO ioc_codes  VALUES ( 'CHI', 'Chile');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CHI', 'CIL', '1956 W, 1960 S');
-INSERT INTO ioc_codes  VALUES ( 'CHN', 'China');
-INSERT INTO ioc_codes  VALUES ( 'CIV', 'Côte d''Ivoire');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CIV', 'IVC', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CIV', 'CML', '1968');
-INSERT INTO ioc_codes  VALUES ( 'CMR', 'Cameroon');
-INSERT INTO ioc_codes  VALUES ( 'COD', 'DR Congo');
-INSERT INTO ioc_obsolete_codes VALUES ( 'COD', 'COK', '1968');
-INSERT INTO ioc_obsolete_codes VALUES ( 'COD', 'ZAI', '1972–1996');
-INSERT INTO ioc_codes  VALUES ( 'COK', 'Cook Islands');
-INSERT INTO ioc_codes  VALUES ( 'COL', 'Colombia');
-INSERT INTO ioc_codes  VALUES ( 'COM', 'Comoros');
-INSERT INTO ioc_codes  VALUES ( 'CPV', 'Cape Verde');
-INSERT INTO ioc_codes  VALUES ( 'CRC', 'Costa Rica');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CRC', 'COS', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'CRC', 'CTC', '1984 W');
-INSERT INTO ioc_codes  VALUES ( 'CRO', 'Croatia');
-INSERT INTO ioc_codes  VALUES ( 'CUB', 'Cuba');
-INSERT INTO ioc_codes  VALUES ( 'CYP', 'Cyprus');
-INSERT INTO ioc_codes  VALUES ( 'CZE', 'Czech Republic');
-INSERT INTO ioc_codes  VALUES ( 'DEN', 'Denmark');
-INSERT INTO ioc_obsolete_codes VALUES ( 'DEN', 'DAN', '1960 S, 1968 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'DEN', 'DIN', '1968 S');
-INSERT INTO ioc_codes  VALUES ( 'DJI', 'Djibouti');
-INSERT INTO ioc_codes  VALUES ( 'DMA', 'Dominica');
-INSERT INTO ioc_codes  VALUES ( 'DOM', 'Dominican Republic');
-INSERT INTO ioc_codes  VALUES ( 'ECU', 'Ecuador');
-INSERT INTO ioc_codes  VALUES ( 'EGY', 'Egypt');
-INSERT INTO ioc_obsolete_codes VALUES ( 'EGY', 'RAU', '1960, 1968');
-INSERT INTO ioc_obsolete_codes VALUES ( 'EGY', 'UAR', '1964');
-INSERT INTO ioc_codes  VALUES ( 'ERI', 'Eritrea');
-INSERT INTO ioc_codes  VALUES ( 'ESA', 'El Salvador');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ESA', 'SAL', '1964–1976');
-INSERT INTO ioc_codes  VALUES ( 'ESP', 'Spain');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ESP', 'SPA', '1956–1964, 1968 W');
-INSERT INTO ioc_codes  VALUES ( 'EST', 'Estonia');
-INSERT INTO ioc_codes  VALUES ( 'ETH', 'Ethiopia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ETH', 'ETI', '1960, 1968');
-INSERT INTO ioc_codes  VALUES ( 'FIJ', 'Fiji');
-INSERT INTO ioc_obsolete_codes VALUES ( 'FIJ', 'FIG', '1960');
-INSERT INTO ioc_codes  VALUES ( 'FIN', 'Finland');
-INSERT INTO ioc_codes  VALUES ( 'FRA', 'France');
-INSERT INTO ioc_codes  VALUES ( 'FSM', 'Micronesia');
-INSERT INTO ioc_codes  VALUES ( 'GAB', 'Gabon');
-INSERT INTO ioc_codes  VALUES ( 'GAM', 'Gambia');
-INSERT INTO ioc_codes  VALUES ( 'GBR', 'Great Britain');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GBR', 'GRB', '1956 W–1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GBR', 'GBI', '1964');
-INSERT INTO ioc_codes  VALUES ( 'GBS', 'Guinea-Bissau');
-INSERT INTO ioc_codes  VALUES ( 'GEO', 'Georgia');
-INSERT INTO ioc_codes  VALUES ( 'GEQ', 'Equatorial Guinea');
-INSERT INTO ioc_codes  VALUES ( 'GER', 'Germany');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GER', 'ALL', '1968 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GER', 'ALE', '1968 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GER', 'FRG', '1980–1988');
-INSERT INTO ioc_codes  VALUES ( 'GHA', 'Ghana');
-INSERT INTO ioc_codes  VALUES ( 'GRE', 'Greece');
-INSERT INTO ioc_codes  VALUES ( 'GRN', 'Grenada');
-INSERT INTO ioc_codes  VALUES ( 'GUA', 'Guatemala');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GUA', 'GUT', '1964');
-INSERT INTO ioc_codes  VALUES ( 'GUI', 'Guinea');
-INSERT INTO ioc_codes  VALUES ( 'GUM', 'Guam');
-INSERT INTO ioc_codes  VALUES ( 'GUY', 'Guyana');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GUY', 'GUA', '1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GUY', 'GUI', '1964');
-INSERT INTO ioc_codes  VALUES ( 'HAI', 'Haiti');
-INSERT INTO ioc_codes  VALUES ( 'HKG', 'Hong Kong');
-INSERT INTO ioc_obsolete_codes VALUES ( 'HKG', 'HOK', '1960–1968');
-INSERT INTO ioc_codes  VALUES ( 'HON', 'Honduras');
-INSERT INTO ioc_codes  VALUES ( 'HUN', 'Hungary');
-INSERT INTO ioc_obsolete_codes VALUES ( 'HUN', 'UNG', '1956 W, 1960 S');
-INSERT INTO ioc_codes  VALUES ( 'INA', 'Indonesia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'INA', 'INS', '1960');
-INSERT INTO ioc_codes  VALUES ( 'IND', 'India');
-INSERT INTO ioc_codes  VALUES ( 'IRI', 'Iran');
-INSERT INTO ioc_obsolete_codes VALUES ( 'IRI', 'IRN', '1956–1988');
-INSERT INTO ioc_obsolete_codes VALUES ( 'IRI', 'IRA', '1968 W');
-INSERT INTO ioc_codes  VALUES ( 'IRL', 'Ireland');
-INSERT INTO ioc_codes  VALUES ( 'IRQ', 'Iraq');
-INSERT INTO ioc_obsolete_codes VALUES ( 'IRQ', 'IRK', '1960, 1968');
-INSERT INTO ioc_codes  VALUES ( 'ISL', 'Iceland');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ISL', 'ICE', '1960 W, 1964 S');
-INSERT INTO ioc_codes  VALUES ( 'ISR', 'Israel');
-INSERT INTO ioc_codes  VALUES ( 'ISV', 'Virgin Islands');
-INSERT INTO ioc_codes  VALUES ( 'ITA', 'Italy');
-INSERT INTO ioc_codes  VALUES ( 'IVB', 'British Virgin Islands');
-INSERT INTO ioc_codes  VALUES ( 'JAM', 'Jamaica');
-INSERT INTO ioc_codes  VALUES ( 'JOR', 'Jordan');
-INSERT INTO ioc_codes  VALUES ( 'JPN', 'Japan');
-INSERT INTO ioc_obsolete_codes VALUES ( 'JPN', 'GIA', '1956 W, 1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'JPN', 'JAP', '1960 W');
-INSERT INTO ioc_codes  VALUES ( 'KAZ', 'Kazakhstan');
-INSERT INTO ioc_codes  VALUES ( 'KEN', 'Kenya');
-INSERT INTO ioc_codes  VALUES ( 'KGZ', 'Kyrgyzstan');
-INSERT INTO ioc_codes  VALUES ( 'KIR', 'Kiribati');
-INSERT INTO ioc_codes  VALUES ( 'KOR', 'South Korea');
-INSERT INTO ioc_obsolete_codes VALUES ( 'KOR', 'COR', '1956 W, 1960 S, 1968 S, 1972 S');
-INSERT INTO ioc_codes  VALUES ( 'KSA', 'Saudi Arabia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'KSA', 'ARS', '1968–1976');
-INSERT INTO ioc_obsolete_codes VALUES ( 'KSA', 'SAU', '1980–1984');
-INSERT INTO ioc_codes  VALUES ( 'KUW', 'Kuwait');
-INSERT INTO ioc_codes  VALUES ( 'LAO', 'Laos');
-INSERT INTO ioc_codes  VALUES ( 'LAT', 'Latvia');
-INSERT INTO ioc_codes  VALUES ( 'LBA', 'Libya');
-INSERT INTO ioc_obsolete_codes VALUES ( 'LBA', 'LYA', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'LBA', 'LBY', '1968 W');
-INSERT INTO ioc_codes  VALUES ( 'LBR', 'Liberia');
-INSERT INTO ioc_codes  VALUES ( 'LCA', 'Saint Lucia');
-INSERT INTO ioc_codes  VALUES ( 'LES', 'Lesotho');
-INSERT INTO ioc_codes  VALUES ( 'LIB', 'Lebanon');
-INSERT INTO ioc_obsolete_codes VALUES ( 'LIB', 'LEB', '1960 W, 1964 S');
-INSERT INTO ioc_codes  VALUES ( 'LIE', 'Liechtenstein');
-INSERT INTO ioc_obsolete_codes VALUES ( 'LIE', 'LIC', '1956 W, 1964 S, 1968 W');
-INSERT INTO ioc_codes  VALUES ( 'LTU', 'Lithuania');
-INSERT INTO ioc_obsolete_codes VALUES ( 'LTU', 'LIT', '1992 W');
-INSERT INTO ioc_codes  VALUES ( 'LUX', 'Luxembourg');
-INSERT INTO ioc_codes  VALUES ( 'MAD', 'Madagascar');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MAD', 'MAG', '1964');
-INSERT INTO ioc_codes  VALUES ( 'MAR', 'Morocco');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MAR', 'MRC', '1964');
-INSERT INTO ioc_codes  VALUES ( 'MAS', 'Malaysia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MAS', 'MAL', '1964–1988');
-INSERT INTO ioc_codes  VALUES ( 'MAW', 'Malawi');
-INSERT INTO ioc_codes  VALUES ( 'MDA', 'Moldova');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MDA', 'MLD', '1994');
-INSERT INTO ioc_codes  VALUES ( 'MDV', 'Maldives');
-INSERT INTO ioc_codes  VALUES ( 'MEX', 'Mexico');
-INSERT INTO ioc_codes  VALUES ( 'MGL', 'Mongolia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MGL', 'MON', '1968 W');
-INSERT INTO ioc_codes  VALUES ( 'MHL', 'Marshall Islands');
-INSERT INTO ioc_codes  VALUES ( 'MKD', 'FYR Macedonia');
-INSERT INTO ioc_codes  VALUES ( 'MLI', 'Mali');
-INSERT INTO ioc_codes  VALUES ( 'MLT', 'Malta');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MLT', 'MAT', '1960–1964');
-INSERT INTO ioc_codes  VALUES ( 'MNE', 'Montenegro');
-INSERT INTO ioc_codes  VALUES ( 'MON', 'Monaco');
-INSERT INTO ioc_codes  VALUES ( 'MOZ', 'Mozambique');
-INSERT INTO ioc_codes  VALUES ( 'MRI', 'Mauritius');
-INSERT INTO ioc_codes  VALUES ( 'MTN', 'Mauritania');
-INSERT INTO ioc_codes  VALUES ( 'MYA', 'Myanmar');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MYA', 'BIR', '1960, 1968–1988');
-INSERT INTO ioc_obsolete_codes VALUES ( 'MYA', 'BUR', '1964');
-INSERT INTO ioc_codes  VALUES ( 'NAM', 'Namibia');
-INSERT INTO ioc_codes  VALUES ( 'NCA', 'Nicaragua');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NCA', 'NCG', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NCA', 'NIC', '1968');
-INSERT INTO ioc_codes  VALUES ( 'NED', 'Netherlands');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NED', 'OLA', '1956 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NED', 'NET', '1960 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NED', 'PBA', '1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NED', 'NLD', '1964 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NED', 'HOL', '1968–1988');
-INSERT INTO ioc_codes  VALUES ( 'NEP', 'Nepal');
-INSERT INTO ioc_codes  VALUES ( 'NGR', 'Nigeria');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NGR', 'NGA', '1964');
-INSERT INTO ioc_codes  VALUES ( 'NIG', 'Niger');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NIG', 'NGR', '1964');
-INSERT INTO ioc_codes  VALUES ( 'NOR', 'Norway');
-INSERT INTO ioc_codes  VALUES ( 'NRU', 'Nauru');
-INSERT INTO ioc_codes  VALUES ( 'NZL', 'New Zealand');
-INSERT INTO ioc_obsolete_codes VALUES ( 'NZL', 'NZE', '1960, 1968 W');
-INSERT INTO ioc_codes  VALUES ( 'OMA', 'Oman');
-INSERT INTO ioc_codes  VALUES ( 'PAK', 'Pakistan');
-INSERT INTO ioc_codes  VALUES ( 'PAN', 'Panama');
-INSERT INTO ioc_codes  VALUES ( 'PAR', 'Paraguay');
-INSERT INTO ioc_codes  VALUES ( 'PER', 'Peru');
-INSERT INTO ioc_codes  VALUES ( 'PHI', 'Philippines');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PHI', 'FIL', '1960, 1968');
-INSERT INTO ioc_codes  VALUES ( 'PLE', 'Palestine');
-INSERT INTO ioc_codes  VALUES ( 'PLW', 'Palau');
-INSERT INTO ioc_codes  VALUES ( 'PNG', 'Papua New Guinea');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PNG', 'NGY', '1976–1980');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PNG', 'NGU', '1984–1988');
-INSERT INTO ioc_codes  VALUES ( 'POL', 'Poland');
-INSERT INTO ioc_codes  VALUES ( 'POR', 'Portugal');
-INSERT INTO ioc_codes  VALUES ( 'PRK', 'North Korea');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PRK', 'NKO', '1964 S, 1968 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PRK', 'CDN', '1968');
-INSERT INTO ioc_codes  VALUES ( 'PUR', 'Puerto Rico');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PUR', 'PRI', '1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'PUR', 'PRO', '1968');
-INSERT INTO ioc_codes  VALUES ( 'QAT', 'Qatar');
-INSERT INTO ioc_codes  VALUES ( 'ROU', 'Romania');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ROU', 'ROM', '1956–1960, 1972–2006');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ROU', 'RUM', '1964–1968');
-INSERT INTO ioc_codes  VALUES ( 'RSA', 'South Africa');
-INSERT INTO ioc_obsolete_codes VALUES ( 'RSA', 'SAF', '1960–1972');
-INSERT INTO ioc_codes  VALUES ( 'RUS', 'Russia');
-INSERT INTO ioc_codes  VALUES ( 'RWA', 'Rwanda');
-INSERT INTO ioc_codes  VALUES ( 'SAM', 'Samoa');
-INSERT INTO ioc_codes  VALUES ( 'SEN', 'Senegal');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SEN', 'SGL', '1964');
-INSERT INTO ioc_codes  VALUES ( 'SEY', 'Seychelles');
-INSERT INTO ioc_codes  VALUES ( 'SIN', 'Singapore');
-INSERT INTO ioc_codes  VALUES ( 'SKN', 'Saint Kitts and Nevis');
-INSERT INTO ioc_codes  VALUES ( 'SLE', 'Sierra Leone');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SLE', 'SLA', '1968');
-INSERT INTO ioc_codes  VALUES ( 'SLO', 'Slovenia');
-INSERT INTO ioc_codes  VALUES ( 'SMR', 'San Marino');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SMR', 'SMA', '1960–1964');
-INSERT INTO ioc_codes  VALUES ( 'SOL', 'Solomon Islands');
-INSERT INTO ioc_codes  VALUES ( 'SOM', 'Somalia');
-INSERT INTO ioc_codes  VALUES ( 'SRB', 'Serbia');
-INSERT INTO ioc_codes  VALUES ( 'SRI', 'Sri Lanka');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SRI', 'CEY', '1960–1972');
-INSERT INTO ioc_codes  VALUES ( 'STP', 'São Tomé and Príncipe');
-INSERT INTO ioc_codes  VALUES ( 'SUD', 'Sudan');
-INSERT INTO ioc_codes  VALUES ( 'SUI', 'Switzerland');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SUI', 'SVI', '1956 W, 1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SUI', 'SWI', '1960 W, 1964 S');
-INSERT INTO ioc_codes  VALUES ( 'SUR', 'Suriname');
-INSERT INTO ioc_codes  VALUES ( 'SVK', 'Slovakia');
-INSERT INTO ioc_codes  VALUES ( 'SWE', 'Sweden');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SWE', 'SVE', '1956 W, 1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SWE', 'SUE', '1968 S');
-INSERT INTO ioc_codes  VALUES ( 'SWZ', 'Swaziland');
-INSERT INTO ioc_codes  VALUES ( 'SYR', 'Syria');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SYR', 'RAU', '1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SYR', 'SIR', '1968');
-INSERT INTO ioc_codes  VALUES ( 'TAN', 'Tanzania');
-INSERT INTO ioc_codes  VALUES ( 'TGA', 'Tonga');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TGA', 'TON', '1984');
-INSERT INTO ioc_codes  VALUES ( 'THA', 'Thailand');
-INSERT INTO ioc_obsolete_codes VALUES ( 'THA', 'TAI', '1960, 1968');
-INSERT INTO ioc_codes  VALUES ( 'TJK', 'Tajikistan');
-INSERT INTO ioc_codes  VALUES ( 'TKM', 'Turkmenistan');
-INSERT INTO ioc_codes  VALUES ( 'TLS', 'Timor-Leste');
-INSERT INTO ioc_codes  VALUES ( 'TOG', 'Togo');
-INSERT INTO ioc_codes  VALUES ( 'TPE', 'Chinese Taipei');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TPE', 'RCF', '1960');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TPE', 'TWN', '1964–1968');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TPE', 'ROC', '1972–1976');
-INSERT INTO ioc_codes  VALUES ( 'TRI', 'Trinidad and Tobago');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TRI', 'TRT', '1964–1968');
-INSERT INTO ioc_codes  VALUES ( 'TUN', 'Tunisia');
-INSERT INTO ioc_codes  VALUES ( 'TUR', 'Turkey');
-INSERT INTO ioc_codes  VALUES ( 'TUV', 'Tuvalu');
-INSERT INTO ioc_codes  VALUES ( 'UAE', 'United Arab Emirates');
-INSERT INTO ioc_codes  VALUES ( 'UGA', 'Uganda');
-INSERT INTO ioc_codes  VALUES ( 'UKR', 'Ukraine');
-INSERT INTO ioc_codes  VALUES ( 'URU', 'Uruguay');
-INSERT INTO ioc_obsolete_codes VALUES ( 'URU', 'URG', '1968');
-INSERT INTO ioc_codes  VALUES ( 'USA', 'United States');
-INSERT INTO ioc_obsolete_codes VALUES ( 'USA', 'SUA', '1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'USA', 'EUA', '1968 S');
-INSERT INTO ioc_codes  VALUES ( 'UZB', 'Uzbekistan');
-INSERT INTO ioc_codes  VALUES ( 'VAN', 'Vanuatu');
-INSERT INTO ioc_codes  VALUES ( 'VEN', 'Venezuela');
-INSERT INTO ioc_codes  VALUES ( 'VIE', 'Vietnam');
-INSERT INTO ioc_obsolete_codes VALUES ( 'VIE', 'VET', '1964');
-INSERT INTO ioc_obsolete_codes VALUES ( 'VIE', 'VNM', '1968–1976');
-INSERT INTO ioc_codes  VALUES ( 'VIN', 'Saint Vincent and the Grenadines');
-INSERT INTO ioc_codes  VALUES ( 'YEM', 'Yemen');
-INSERT INTO ioc_codes  VALUES ( 'ZAM', 'Zambia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ZAM', 'NRH', '1964');
-INSERT INTO ioc_codes  VALUES ( 'ZIM', 'Zimbabwe');
-INSERT INTO ioc_obsolete_codes VALUES ( 'ZIM', 'RHO', '1960–1972');
-INSERT INTO ioc_codes  VALUES ( 'ANZ', 'Australasia');
-INSERT INTO ioc_codes  VALUES ( 'BOH', 'Bohemia');
-INSERT INTO ioc_codes  VALUES ( 'BWI', 'British West Indies');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BWI', 'ANT', '1960, 1968');
-INSERT INTO ioc_obsolete_codes VALUES ( 'BWI', 'WID', '1964');
-INSERT INTO ioc_codes  VALUES ( 'EUA', 'Flag of Germany United Team of Germany');
-INSERT INTO ioc_obsolete_codes VALUES ( 'EUA', 'GER', '1956–1964');
-INSERT INTO ioc_codes  VALUES ( 'EUN', 'Unified Team');
-INSERT INTO ioc_codes  VALUES ( 'FRG', 'West Germany');
-INSERT INTO ioc_obsolete_codes VALUES ( 'FRG', 'GER', '1972–1976');
-INSERT INTO ioc_codes  VALUES ( 'GDR', 'East Germany');
-INSERT INTO ioc_obsolete_codes VALUES ( 'GDR', 'ADE', '1968');
-INSERT INTO ioc_codes  VALUES ( 'SCG', 'Serbia and Montenegro');
-INSERT INTO ioc_obsolete_codes VALUES ( 'SCG', 'YUG', '1996 S-2002 W');
-INSERT INTO ioc_codes  VALUES ( 'TCH', 'Czechoslovakia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TCH', 'CSL', '1956 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TCH', 'CZE', '1960 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TCH', 'CSV', '1960 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TCH', 'CZS', '1964 S');
-INSERT INTO ioc_obsolete_codes VALUES ( 'TCH', 'CHE', '1968 S');
-INSERT INTO ioc_codes  VALUES ( 'URS', 'Soviet Union');
-INSERT INTO ioc_obsolete_codes VALUES ( 'URS', 'SOV', '1968 W');
-INSERT INTO ioc_codes  VALUES ( 'YUG', 'Yugoslavia');
-INSERT INTO ioc_obsolete_codes VALUES ( 'YUG', 'JUG', '1956–1960, 1968 W');
-INSERT INTO ioc_obsolete_codes VALUES ( 'YUG', 'YUS', '1964 S');
-INSERT INTO ioc_codes  VALUES ( 'ZZX', 'Mixed teams');
+BEGIN;
+
+INSERT INTO ioc_codes (country_code, country) VALUES
+( 'AFG', 'Afghanistan'),
+( 'AHO', 'Netherlands Antilles'),
+( 'ALB', 'Albania'),
+( 'ALG', 'Algeria'),
+( 'AND', 'Andorra'),
+( 'ANG', 'Angola'),
+( 'ANT', 'Antigua and Barbuda'),
+( 'ARG', 'Argentina'),
+( 'ARM', 'Armenia'),
+( 'ARU', 'Aruba'),
+( 'ASA', 'American Samoa'),
+( 'AUS', 'Australia'),
+( 'AUT', 'Austria'),
+( 'AZE', 'Azerbaijan'),
+( 'BAH', 'Bahamas'),
+( 'BAN', 'Bangladesh'),
+( 'BAR', 'Barbados'),
+( 'BDI', 'Burundi'),
+( 'BEL', 'Belgium'),
+( 'BEN', 'Benin'),
+( 'BER', 'Bermuda'),
+( 'BHU', 'Bhutan'),
+( 'BIH', 'Bosnia and Herzegovina'),
+( 'BIZ', 'Belize'),
+( 'BLR', 'Belarus'),
+( 'BOL', 'Bolivia'),
+( 'BOT', 'Botswana'),
+( 'BRA', 'Brazil'),
+( 'BRN', 'Bahrain'),
+( 'BRU', 'Brunei'),
+( 'BUL', 'Bulgaria'),
+( 'BUR', 'Burkina Faso'),
+( 'CAF', 'Central African Republic'),
+( 'CAM', 'Cambodia'),
+( 'CAN', 'Canada'),
+( 'CAY', 'Cayman Islands'),
+( 'CGO', 'Congo'),
+( 'CHA', 'Chad'),
+( 'CHI', 'Chile'),
+( 'CHN', 'China'),
+( 'CIV', 'Côte d''Ivoire'),
+( 'CMR', 'Cameroon'),
+( 'COD', 'DR Congo'),
+( 'COK', 'Cook Islands'),
+( 'COL', 'Colombia'),
+( 'COM', 'Comoros'),
+( 'CPV', 'Cape Verde'),
+( 'CRC', 'Costa Rica'),
+( 'CRO', 'Croatia'),
+( 'CUB', 'Cuba'),
+( 'CYP', 'Cyprus'),
+( 'CZE', 'Czech Republic'),
+( 'DEN', 'Denmark'),
+( 'DJI', 'Djibouti'),
+( 'DMA', 'Dominica'),
+( 'DOM', 'Dominican Republic'),
+( 'ECU', 'Ecuador'),
+( 'EGY', 'Egypt'),
+( 'ERI', 'Eritrea'),
+( 'ESA', 'El Salvador'),
+( 'ESP', 'Spain'),
+( 'EST', 'Estonia'),
+( 'ETH', 'Ethiopia'),
+( 'FIJ', 'Fiji'),
+( 'FIN', 'Finland'),
+( 'FRA', 'France'),
+( 'FSM', 'Micronesia'),
+( 'GAB', 'Gabon'),
+( 'GAM', 'Gambia'),
+( 'GBR', 'Great Britain'),
+( 'GBS', 'Guinea-Bissau'),
+( 'GEO', 'Georgia'),
+( 'GEQ', 'Equatorial Guinea'),
+( 'GER', 'Germany'),
+( 'GHA', 'Ghana'),
+( 'GRE', 'Greece'),
+( 'GRN', 'Grenada'),
+( 'GUA', 'Guatemala'),
+( 'GUI', 'Guinea'),
+( 'GUM', 'Guam'),
+( 'GUY', 'Guyana'),
+( 'HAI', 'Haiti'),
+( 'HKG', 'Hong Kong'),
+( 'HON', 'Honduras'),
+( 'HUN', 'Hungary'),
+( 'INA', 'Indonesia'),
+( 'IND', 'India'),
+( 'IRI', 'Iran'),
+( 'IRL', 'Ireland'),
+( 'IRQ', 'Iraq'),
+( 'ISL', 'Iceland'),
+( 'ISR', 'Israel'),
+( 'ISV', 'Virgin Islands'),
+( 'ITA', 'Italy'),
+( 'IVB', 'British Virgin Islands'),
+( 'JAM', 'Jamaica'),
+( 'JOR', 'Jordan'),
+( 'JPN', 'Japan'),
+( 'KAZ', 'Kazakhstan'),
+( 'KEN', 'Kenya'),
+( 'KGZ', 'Kyrgyzstan'),
+( 'KIR', 'Kiribati'),
+( 'KOR', 'South Korea'),
+( 'KSA', 'Saudi Arabia'),
+( 'KUW', 'Kuwait'),
+( 'LAO', 'Laos'),
+( 'LAT', 'Latvia'),
+( 'LBA', 'Libya'),
+( 'LBR', 'Liberia'),
+( 'LCA', 'Saint Lucia'),
+( 'LES', 'Lesotho'),
+( 'LIB', 'Lebanon'),
+( 'LIE', 'Liechtenstein'),
+( 'LTU', 'Lithuania'),
+( 'LUX', 'Luxembourg'),
+( 'MAD', 'Madagascar'),
+( 'MAR', 'Morocco'),
+( 'MAS', 'Malaysia'),
+( 'MAW', 'Malawi'),
+( 'MDA', 'Moldova'),
+( 'MDV', 'Maldives'),
+( 'MEX', 'Mexico'),
+( 'MGL', 'Mongolia'),
+( 'MHL', 'Marshall Islands'),
+( 'MKD', 'FYR Macedonia'),
+( 'MLI', 'Mali'),
+( 'MLT', 'Malta'),
+( 'MNE', 'Montenegro'),
+( 'MON', 'Monaco'),
+( 'MOZ', 'Mozambique'),
+( 'MRI', 'Mauritius'),
+( 'MTN', 'Mauritania'),
+( 'MYA', 'Myanmar'),
+( 'NAM', 'Namibia'),
+( 'NCA', 'Nicaragua'),
+( 'NED', 'Netherlands'),
+( 'NEP', 'Nepal'),
+( 'NGR', 'Nigeria'),
+( 'NIG', 'Niger'),
+( 'NOR', 'Norway'),
+( 'NRU', 'Nauru'),
+( 'NZL', 'New Zealand'),
+( 'OMA', 'Oman'),
+( 'PAK', 'Pakistan'),
+( 'PAN', 'Panama'),
+( 'PAR', 'Paraguay'),
+( 'PER', 'Peru'),
+( 'PHI', 'Philippines'),
+( 'PLE', 'Palestine'),
+( 'PLW', 'Palau'),
+( 'PNG', 'Papua New Guinea'),
+( 'POL', 'Poland'),
+( 'POR', 'Portugal'),
+( 'PRK', 'North Korea'),
+( 'PUR', 'Puerto Rico'),
+( 'QAT', 'Qatar'),
+( 'ROU', 'Romania'),
+( 'RSA', 'South Africa'),
+( 'RUS', 'Russia'),
+( 'RWA', 'Rwanda'),
+( 'SAM', 'Samoa'),
+( 'SEN', 'Senegal'),
+( 'SEY', 'Seychelles'),
+( 'SIN', 'Singapore'),
+( 'SKN', 'Saint Kitts and Nevis'),
+( 'SLE', 'Sierra Leone'),
+( 'SLO', 'Slovenia'),
+( 'SMR', 'San Marino'),
+( 'SOL', 'Solomon Islands'),
+( 'SOM', 'Somalia'),
+( 'SRB', 'Serbia'),
+( 'SRI', 'Sri Lanka'),
+( 'STP', 'São Tomé and Príncipe'),
+( 'SUD', 'Sudan'),
+( 'SUI', 'Switzerland'),
+( 'SUR', 'Suriname'),
+( 'SVK', 'Slovakia'),
+( 'SWE', 'Sweden'),
+( 'SWZ', 'Swaziland'),
+( 'SYR', 'Syria'),
+( 'TAN', 'Tanzania'),
+( 'TGA', 'Tonga'),
+( 'THA', 'Thailand'),
+( 'TJK', 'Tajikistan'),
+( 'TKM', 'Turkmenistan'),
+( 'TLS', 'Timor-Leste'),
+( 'TOG', 'Togo'),
+( 'TPE', 'Chinese Taipei'),
+( 'TRI', 'Trinidad and Tobago'),
+( 'TUN', 'Tunisia'),
+( 'TUR', 'Turkey'),
+( 'TUV', 'Tuvalu'),
+( 'UAE', 'United Arab Emirates'),
+( 'UGA', 'Uganda'),
+( 'UKR', 'Ukraine'),
+( 'URU', 'Uruguay'),
+( 'UZB', 'Uzbekistan'),
+( 'VAN', 'Vanuatu'),
+( 'VEN', 'Venezuela'),
+( 'VIE', 'Vietnam'),
+( 'VIN', 'Saint Vincent and the Grenadines'),
+( 'YEM', 'Yemen'),
+( 'ZAM', 'Zambia'),
+( 'USA', 'United States'),
+( 'ZIM', 'Zimbabwe'),
+( 'ANZ', 'Australasia'),
+( 'BOH', 'Bohemia'),
+( 'BWI', 'British West Indies'),
+( 'EUA', 'Flag of Germany United Team of Germany'),
+( 'EUN', 'Unified Team'),
+( 'FRG', 'West Germany'),
+( 'GDR', 'East Germany'),
+( 'SCG', 'Serbia and Montenegro'),
+( 'TCH', 'Czechoslovakia'),
+( 'URS', 'Soviet Union'),
+( 'YUG', 'Yugoslavia'),
+( 'ZZX', 'Mixed teams');
+
+
+
+INSERT INTO ioc_obsolete_codes (country_code, obsolete, period) VALUES
+( 'AHO', 'ATO', '1960'),
+( 'AHO', 'NAN', '1964'),
+( 'ALG', 'AGR', '1964'),
+( 'ALG', 'AGL', '1968 S'),
+( 'BAR', 'BAD', '1964'),
+( 'BEN', 'DAY', '1964'),
+( 'BEN', 'DAH', '1968–1976'),
+( 'BIH', 'BSH', '1992 S'),
+( 'BIZ', 'HBR', '1968–1972'),
+( 'BUR', 'VOL', '1972–1984'),
+( 'CAF', 'AFC', '1968'),
+( 'CAM', 'CAB', '1964'),
+( 'CAM', 'KHM', '1972–1976'),
+( 'CHA', 'CHD', '1964'),
+( 'CHI', 'CIL', '1956 W, 1960 S'),
+( 'CIV', 'IVC', '1964'),
+( 'CIV', 'CML', '1968'),
+( 'COD', 'COK', '1968'),
+( 'COD', 'ZAI', '1972–1996'),
+( 'CRC', 'COS', '1964'),
+( 'CRC', 'CTC', '1984 W'),
+( 'DEN', 'DAN', '1960 S, 1968 W'),
+( 'DEN', 'DIN', '1968 S'),
+( 'EGY', 'RAU', '1960, 1968'),
+( 'EGY', 'UAR', '1964'),
+( 'ESA', 'SAL', '1964–1976'),
+( 'ESP', 'SPA', '1956–1964, 1968 W'),
+( 'ETH', 'ETI', '1960, 1968'),
+( 'FIJ', 'FIG', '1960'),
+( 'GBR', 'GRB', '1956 W–1960'),
+( 'GBR', 'GBI', '1964'),
+( 'GER', 'ALL', '1968 W'),
+( 'GER', 'ALE', '1968 S'),
+( 'GER', 'FRG', '1980–1988'),
+( 'GUA', 'GUT', '1964'),
+( 'GUY', 'GUA', '1960'),
+( 'GUY', 'GUI', '1964'),
+( 'HKG', 'HOK', '1960–1968'),
+( 'HUN', 'UNG', '1956 W, 1960 S'),
+( 'INA', 'INS', '1960'),
+( 'IRI', 'IRN', '1956–1988'),
+( 'IRI', 'IRA', '1968 W'),
+( 'IRQ', 'IRK', '1960, 1968'),
+( 'ISL', 'ICE', '1960 W, 1964 S'),
+( 'JPN', 'GIA', '1956 W, 1960 S'),
+( 'JPN', 'JAP', '1960 W'),
+( 'KOR', 'COR', '1956 W, 1960 S, 1968 S, 1972 S'),
+( 'KSA', 'ARS', '1968–1976'),
+( 'KSA', 'SAU', '1980–1984'),
+( 'LBA', 'LYA', '1964'),
+( 'LBA', 'LBY', '1968 W'),
+( 'LIB', 'LEB', '1960 W, 1964 S'),
+( 'LIE', 'LIC', '1956 W, 1964 S, 1968 W'),
+( 'LTU', 'LIT', '1992 W'),
+( 'MAD', 'MAG', '1964'),
+( 'MAR', 'MRC', '1964'),
+( 'MAS', 'MAL', '1964–1988'),
+( 'MDA', 'MLD', '1994'),
+( 'MGL', 'MON', '1968 W'),
+( 'MLT', 'MAT', '1960–1964'),
+( 'MYA', 'BIR', '1960, 1968–1988'),
+( 'MYA', 'BUR', '1964'),
+( 'NCA', 'NCG', '1964'),
+( 'NCA', 'NIC', '1968'),
+( 'NED', 'OLA', '1956 W'),
+( 'NED', 'NET', '1960 W'),
+( 'NED', 'PBA', '1960 S'),
+( 'NED', 'NLD', '1964 S'),
+( 'NED', 'HOL', '1968–1988'),
+( 'NGR', 'NGA', '1964'),
+( 'NIG', 'NGR', '1964'),
+( 'NZL', 'NZE', '1960, 1968 W'),
+( 'PHI', 'FIL', '1960, 1968'),
+( 'PNG', 'NGY', '1976–1980'),
+( 'PNG', 'NGU', '1984–1988'),
+( 'PRK', 'NKO', '1964 S, 1968 W'),
+( 'PRK', 'CDN', '1968'),
+( 'PUR', 'PRI', '1960'),
+( 'PUR', 'PRO', '1968'),
+( 'ROU', 'ROM', '1956–1960, 1972–2006'),
+( 'ROU', 'RUM', '1964–1968'),
+( 'RSA', 'SAF', '1960–1972'),
+( 'SEN', 'SGL', '1964'),
+( 'SLE', 'SLA', '1968'),
+( 'SMR', 'SMA', '1960–1964'),
+( 'SRI', 'CEY', '1960–1972'),
+( 'SUI', 'SVI', '1956 W, 1960 S'),
+( 'SUI', 'SWI', '1960 W, 1964 S'),
+( 'SWE', 'SVE', '1956 W, 1960 S'),
+( 'SWE', 'SUE', '1968 S'),
+( 'SYR', 'RAU', '1960'),
+( 'SYR', 'SIR', '1968'),
+( 'TGA', 'TON', '1984'),
+( 'THA', 'TAI', '1960, 1968'),
+( 'TPE', 'RCF', '1960'),
+( 'TPE', 'TWN', '1964–1968'),
+( 'TPE', 'ROC', '1972–1976'),
+( 'TRI', 'TRT', '1964–1968'),
+( 'URU', 'URG', '1968'),
+( 'USA', 'SUA', '1960 S'),
+( 'USA', 'EUA', '1968 S'),
+( 'VIE', 'VET', '1964'),
+( 'VIE', 'VNM', '1968–1976'),
+( 'ZAM', 'NRH', '1964'),
+( 'ZIM', 'RHO', '1960–1972'),
+( 'BWI', 'ANT', '1960, 1968'),
+( 'BWI', 'WID', '1964'),
+( 'EUA', 'GER', '1956–1964'),
+( 'FRG', 'GER', '1972–1976'),
+( 'GDR', 'ADE', '1968'),
+( 'SCG', 'YUG', '1996 S-2002 W'),
+( 'TCH', 'CSL', '1956 W'),
+( 'TCH', 'CZE', '1960 W'),
+( 'TCH', 'CSV', '1960 S'),
+( 'TCH', 'CZS', '1964 S'),
+( 'TCH', 'CHE', '1968 S'),
+( 'URS', 'SOV', '1968 W'),
+( 'YUG', 'JUG', '1956–1960, 1968 W'),
+( 'YUG', 'YUS', '1964 S');
+
+COMMIT;

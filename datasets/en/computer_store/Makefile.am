@@ -8,7 +8,5 @@ install : $(CLEANFILES)
 cs.nobel_data.lock : cs.nobel.lock
 
 .sql.lock :
-	psql $(SQLTUTOR_DATABASE) < $(srcdir)/$< 
+	$(PSQL) $(SQLTUTOR_DATABASE) < $(srcdir)/$<
 	@touch $@
-
-

@@ -19,5 +19,5 @@ olympics_tables:
 install : olympics_tables $(CLEANFILES)
 
 .sql.lock :
-	psql $(SQLTUTOR_DATABASE) < $(srcdir)/$< 
+	$(PSQL) $(SQLTUTOR_DATABASE) < $(srcdir)/$<
 	@touch $@

@@ -31,5 +31,5 @@ all:
 install : $(CLEANFILES)
 
 .sql.lock :
-	psql $(SQLTUTOR_DATABASE) < $(srcdir)/$<
+	$(PSQL) $(SQLTUTOR_DATABASE) < $(srcdir)/$<
 	@touch $@

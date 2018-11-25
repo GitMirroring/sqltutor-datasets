@@ -6,5 +6,5 @@ all :
 install : $(CLEANFILES)
 
 .sql.lock :
-	@sed s/VERSION/$(VERSION)/g < $(srcdir)/$< | psql $(SQLTUTOR_DATABASE)
+	@sed s/VERSION/$(VERSION)/g < $(srcdir)/$< | $(PSQL) $(SQLTUTOR_DATABASE)
 	@touch $@

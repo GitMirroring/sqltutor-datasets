@@ -1,10 +1,10 @@
 CLEANFILES = twitter-create.lock  twitter-tutor.lock
-EXTRA_DIST = twitter-create.sql   twitter-tutor.sql 
+EXTRA_DIST = twitter-create.sql   twitter-tutor.sql
 
 all :
 
 install : $(CLEANFILES)
 
 .sql.lock :
-	psql $(SQLTUTOR_DATABASE) < $(srcdir)/$<
+	$(PSQL) $(SQLTUTOR_DATABASE) < $(srcdir)/$<
 	@touch $@

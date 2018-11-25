@@ -8,6 +8,8 @@
 
 SET search_path TO sqltutor_data;
 
+BEGIN;
+
 DROP TABLE IF EXISTS Pracoviste CASCADE;
 DROP TABLE IF EXISTS Zamestnanci CASCADE;
 DROP TABLE IF EXISTS Mzdy CASCADE;
@@ -32,48 +34,49 @@ CREATE TABLE Mzdy(
   castka NUMERIC(8,2) NOT NULL CHECK (castka > 0.0)
 );
 
-INSERT INTO Pracoviste VALUES('kc','Konstrukce');
-INSERT INTO Pracoviste VALUES('pr','Provoz');
-INSERT INTO Pracoviste VALUES('sk','Sekretariat');
-INSERT INTO Pracoviste VALUES('vy','Vyroba');
-INSERT INTO Pracoviste VALUES('it','Informatika');
+INSERT INTO Pracoviste VALUES
+('kc','Konstrukce'),
+('pr','Provoz'),
+('sk','Sekretariat'),
+('vy','Vyroba'),
+('it','Informatika');
 
--- SELECT * FROM Pracoviste;
 
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Pavel', 'Stehule', 'it',33);
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Radek', 'Hirjak', 'kc', 32);
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Jan', 'Pytel', 'it', 31);
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Zdenek', 'Stehule', 'vy', 28);
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Lucie', 'Kubikova', 'sk', 25);
-INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES('Tomas', 'Zezula', 'sk', 45);
+INSERT INTO Zamestnanci(jmeno, prijmeni, pracoviste_kod, vek) VALUES
+('Pavel', 'Stehule', 'it',33),
+('Radek', 'Hirjak', 'kc', 32),
+('Jan', 'Pytel', 'it', 31),
+('Zdenek', 'Stehule', 'vy', 28),
+('Lucie', 'Kubikova', 'sk', 25),
+('Tomas', 'Zezula', 'sk', 45);
 
--- SELECT * FROM Zamestnanci;
 
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 1, 30000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 2, 25000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 3, 28000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 4, 20000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 5, 18000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-01-01', 6, 50000);
+INSERT INTO Mzdy (id, vlozeno, zamestnanec_id, castka) VALUES
+(DEFAULT, '2007-01-01', 1, 30000),
+(DEFAULT, '2007-01-01', 2, 25000),
+(DEFAULT, '2007-01-01', 3, 28000),
+(DEFAULT, '2007-01-01', 4, 20000),
+(DEFAULT, '2007-01-01', 5, 18000),
+(DEFAULT, '2007-01-01', 6, 50000),
 
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 1, 30000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 2, 25000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 3, 30000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 4, 20000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 5, 18000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-02-01', 6, 50000);
+(DEFAULT, '2007-02-01', 1, 30000),
+(DEFAULT, '2007-02-01', 2, 25000),
+(DEFAULT, '2007-02-01', 3, 30000),
+(DEFAULT, '2007-02-01', 4, 20000),
+(DEFAULT, '2007-02-01', 5, 18000),
+(DEFAULT, '2007-02-01', 6, 50000),
 
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 1, 31000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 2, 26000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 3, 31000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 4, 20000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 5, 19000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-03-01', 6, 60000);
+(DEFAULT, '2007-03-01', 1, 31000),
+(DEFAULT, '2007-03-01', 2, 26000),
+(DEFAULT, '2007-03-01', 3, 31000),
+(DEFAULT, '2007-03-01', 4, 20000),
+(DEFAULT, '2007-03-01', 5, 19000),
+(DEFAULT, '2007-03-01', 6, 60000),
 
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-04-01', 1, 30500);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-04-01', 2, 25000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-04-01', 3, 28000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-04-01', 4, 20000);
-INSERT INTO Mzdy VALUES(DEFAULT, '2007-04-01', 6, 51000);
+(DEFAULT, '2007-04-01', 1, 30500),
+(DEFAULT, '2007-04-01', 2, 25000),
+(DEFAULT, '2007-04-01', 3, 28000),
+(DEFAULT, '2007-04-01', 4, 20000),
+(DEFAULT, '2007-04-01', 6, 51000);
 
--- SELECT * FROM Mzdy;
+COMMIT;

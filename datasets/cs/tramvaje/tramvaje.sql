@@ -186,8 +186,7 @@ SELECT insert_problem ('tramvaje', 311, 12, 'derivedtable');
 SELECT insert_question('tramvaje', 311, 1, 'cs', 
 'Které zastávky na tramvajových linkách jsou konečné (tj. zastávky,
 které mají pořadí 1 nebo maximální pořadí na dané lince)?  Uveďte
-číslo linky a konečnou zastávku. Poznámka: na některých linkách se
-konečné liší pro oba směry.
+číslo linky a konečnou zastávku.
 ');
 SELECT insert_answer  ('tramvaje', 311, 1,
 'SELECT DISTINCT linka, zastavka
@@ -203,6 +202,15 @@ SELECT insert_answer  ('tramvaje', 311, 1,
                                   GROUP BY linka, smer)
  ORDER BY linka, zastavka;
 ');
+SELECT insert_answer  ('tramvaje', 311, 2,
+$$
+select L.linka, Z.zastavka
+from   .linky as L
+       join .zastavky as Z
+       on L.zastavka_id=Z.id and L.poradi=1 -- and smer in (1,2)
+order by L.linka, L.smer;
+$$
+);
 
 COMMIT;
 
