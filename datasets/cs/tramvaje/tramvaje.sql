@@ -205,7 +205,7 @@ SELECT insert_answer  ('tramvaje', 311, 1,
 SELECT insert_answer  ('tramvaje', 311, 2,
 $$
 select L.linka, Z.zastavka
-from   .linky as L
+from   linky as L
        join .zastavky as Z
        on L.zastavka_id=Z.id and L.poradi=1 -- and smer in (1,2)
 order by L.linka, L.smer;
