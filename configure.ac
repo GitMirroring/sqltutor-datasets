@@ -9,6 +9,11 @@ AC_CONFIG_AUX_DIR([config.aux])
 
 AM_INIT_AUTOMAKE
 
+AC_PROG_CXX
+AC_CHECK_LIB([pqxx], [main])
+AC_SUBST(LIBPQXX_CFLAGS)
+AC_SUBST(LIBPQXX_LIBS)
+
 # Redirect stderr for sqltutor-installer.log
 AC_SUBST([PSQL], ["psql 2>&1"])
 
@@ -65,4 +70,7 @@ AC_OUTPUT([Makefile
            datasets/postgis/en.postgis_demo/Makefile
            datasets/postgis/cs.postgis_demo/Makefile
            datasets/postgis/tutorials/Makefile
+
+           tests/Makefile
+           tests/answers/Makefile
           ])
