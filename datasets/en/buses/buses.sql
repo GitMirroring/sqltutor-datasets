@@ -42,6 +42,7 @@ SELECT insert_answer  ('buses', 1507, 1,
     AND R1.stop=115 AND R2.stop=137;
 ');
 
+/*
 SELECT insert_problem ('buses', 1508, 5, 'selfjoin');
 SELECT insert_question('buses', 1508, 1, 'en', 
 'Give a list of the services which connect the stops ''Craiglockhart''
@@ -115,6 +116,7 @@ SELECT insert_answer  ('buses', 1512, 2,
        join stops Z
             on D.stop=Z.id AND Z.name=''Sighthill'';
 ');
+*/
 
 COMMIT;
 

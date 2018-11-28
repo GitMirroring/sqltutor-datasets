@@ -381,13 +381,13 @@ $$);
 
 select insert_answer('wein', 24, 1,
 $$
-SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr
+SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr a_KndNr
 FROM Kunde CROSS JOIN Auftrag
 $$);
 
 select insert_answer('wein', 24, 2,
 $$
-SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr
+SELECT Kunde.KndNr, Kunde.Name, Auftrag.AuftrNr, Auftrag.Datum, Auftrag.KndNr a_KndNr
 FROM Kunde, Auftrag
 $$);
 

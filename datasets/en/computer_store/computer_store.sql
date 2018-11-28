@@ -181,10 +181,10 @@ SELECT insert_answer  ('computer_store', 74, 1,
 'SELECT *
   FROM products INNER JOIN manufacturers
        ON products.manufacturer = manufacturers.code;');
-SELECT insert_answer  ('computer_store', 74, 2,
-'SELECT *
-  FROM products JOIN manufacturers
-       ON products.manufacturer = manufacturers.code;');
+-- SELECT insert_answer  ('computer_store', 74, 2,
+-- 'SELECT *
+--   FROM products JOIN manufacturers
+--        ON products.manufacturer = manufacturers.code;');
 
 SELECT insert_question('computer_store', 74, 1, 'cs',
                        'Vypište všechny údaje o všech produktech, včetně

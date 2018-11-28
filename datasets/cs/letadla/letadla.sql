@@ -122,11 +122,11 @@ SELECT insert_question('letadla', 608, 1, 'cs',
 definovanou hodnotu kapacity? 
 ');
 SELECT insert_answer  ('letadla', 608, 1,
-'SELECT COUNT(*), COUNT(*) - COUNT(kapacita)
+'SELECT COUNT(*) AS celkem, COUNT(*) - COUNT(kapacita)
   FROM dopravni_letadla;
 ');
 SELECT insert_answer  ('letadla', 608, 2,
-'SELECT (SELECT COUNT(*) FROM dopravni_letadla),
+'SELECT (SELECT COUNT(*) FROM dopravni_letadla) AS celkem,
        (SELECT COUNT(*) FROM dopravni_letadla 
                          WHERE kapacita IS NULL);    
 ');
