@@ -28,10 +28,10 @@ SELECT insert_question('vodocty', 803, 1, 'cs',
 'Jaké jsou denní průměry vodočtů na Dyji? 
 
 Uveďte název stanice, datum a průměrnou hodnotu vodočtu na
-stanici (zaokrouhlete na celé centimetry).
+stanici. Zaokrouhlete na celé centimetry pomocí funkce round().
 ');
 SELECT insert_answer  ('vodocty', 803, 1,
-'SELECT nazev, date(cas), avg(vodocet_cm)::numeric(8,0)
+'SELECT nazev, date(cas), round(avg(vodocet_cm))
 FROM   stanice s
        JOIN vodocty v ON s.id=v.stanice_id
        JOIN toky t ON v.tok_id=t.id
@@ -41,7 +41,7 @@ ORDER BY nazev, date(cas)
 ');
 SELECT insert_answer  ('vodocty', 803, 2,
 'SELECT nazev, date(cas) AS datum,
-       AVG(vodocet_cm)::numeric(8,0) AS prumer
+       round(AVG(vodocet_cm)) AS prumer
   FROM toky
        JOIN
        vodocty
