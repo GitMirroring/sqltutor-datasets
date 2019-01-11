@@ -434,9 +434,31 @@ SELECT insert_answer  ('letadla', 620, 1,
 
 SELECT insert_problem ('letadla', 621, 13, 'leftjoin');
 SELECT insert_question('letadla', 621, 1, 'cs', 
-'Uveďte všechny německé letecké společnosti a kolik mají Airbusů.
+'Uveďte všechny německé letecké společnosti a kolik mají Airbusů,
+u společností které Airbusy nemají uvádějte nulu - použijte funkci coalesce().
 ');
 SELECT insert_answer ('letadla', 621,1,
+$$WITH
+  nemecke_spolecnosti (spolecnost_id, spolecnost) AS (
+     SELECT id, spolecnost
+     FROM   letecke_spolecnosti
+     WHERE  zeme='Německo'
+  ),
+  airbusy (spolecnost_id, pocet) AS (
+     SELECT spolecnost_id, pocet_letadel
+     FROM   letecke_flotily
+            JOIN dopravni_letadla ON letadlo_id=id
+     WHERE  vyrobce='Airbus'
+)
+SELECT
+   spolecnost, COALESCE(SUM(pocet),0)
+FROM
+   nemecke_spolecnosti
+   LEFT JOIN airbusy USING (spolecnost_id)
+GROUP BY spolecnost_id, spolecnost;
+$$);
+
+SELECT insert_answer ('letadla', 621,2,
 $$SELECT spolecnost, coalesce(sum(pocet_letadel),0)
   FROM (SELECT id, spolecnost
           FROM letecke_spolecnosti
@@ -452,7 +474,7 @@ $$SELECT spolecnost, coalesce(sum(pocet_letadel),0)
  GROUP BY spolecnost;
 $$);
 
-SELECT insert_answer ('letadla', 621,2,
+SELECT insert_answer ('letadla', 621,3,
 $$SELECT spolecnost, coalesce(sum(x.pocet_letadel),0) 
   FROM letecke_spolecnosti
        LEFT JOIN
