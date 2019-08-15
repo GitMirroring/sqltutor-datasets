@@ -158,7 +158,7 @@ Geben Sie das Jahr an und den prozentualen Anteil an der Gesamtzahl der Bücher
 (gerundet auf 2 Stellen nach dem Komma).
 $$);
 
-select insert_answer('literatur', 6, 1,
+select insert_answer('literatur', 7, 1,
 $$
 SELECT Jahr, round(count (*)*100.0/(SELECT count(*) FROM Buch),2)
   AS "Anteil in Proz"
@@ -190,16 +190,16 @@ select insert_problem ('literatur', 9, 8, 'select');
 select insert_question('literatur', 9, 1, 'de',
 $$
 Erstellen Sie eine Liste, aus welcher hervorgeht, welcher 
-Autor (Name und Vorname) wieviele Bücher geschrieben hat.
-Geben Sie auch die Autoren aus, die keine Nücher geschrieben
+Autor (AId, Name und Vorname) wieviele Bücher geschrieben hat.
+Geben Sie auch die Autoren aus, die keine Bücher geschrieben
 haben.
 $$);
 
 select insert_answer('literatur', 9, 1,
 $$
-SELECT Name, Vorname, count(BId) AS anzahl
+SELECT Aid, Name, Vorname, count(BId) AS anzahl
 FROM Autor LEFT OUTER JOIN BA USING (AId)
-GROUP BY Name, Vorname
+GROUP BY AId, Name, Vorname
 ORDER BY Name, Vorname
 $$);
 
