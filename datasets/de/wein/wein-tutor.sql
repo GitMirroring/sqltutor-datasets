@@ -2,10 +2,8 @@
    International License.
 
    ---------------------------------------------------------------------------
-   Copyright (c) 2017 - 2018 by Burkhardt Renz. All rights reserved.
+   Copyright (c) 2017 - 2019 by Burkhardt Renz. All rights reserved.
    Database Wein with SQLTutor
-	 2017-12-06 first revision
-	 2018-05-25 bug fixes
    ---------------------------------------------------------------------------
 */
 
